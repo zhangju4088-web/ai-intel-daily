@@ -1,6 +1,6 @@
 {
-  "digest_date": "2026-12-04",
-  "generated_at": "2026-12-04T01:05:56.001265+00:00",
+  "digest_date": "2026-12-05",
+  "generated_at": "2026-12-05T07:47:04.277155+00:00",
   "generated_by": "intelhub-local-pipeline",
   "settings": {
     "per_source": 5,
@@ -10,19 +10,19 @@
     "summarize_with": "deepseek"
   },
   "stats": {
-    "fetched_candidate_count": 155,
-    "unique_candidate_count": 144,
-    "analysis_count": 144,
+    "fetched_candidate_count": 145,
+    "unique_candidate_count": 133,
+    "analysis_count": 133,
     "deepseek_analysis_count": 0,
-    "local_analysis_count": 144,
+    "local_analysis_count": 133,
     "extracted_text_count": 16,
     "extraction_error_count": 0,
-    "event_count": 142,
+    "event_count": 131,
     "selected_event_count": 60,
-    "fetch_error_count": 5,
+    "fetch_error_count": 4,
     "title_localized_count": 0,
     "supporting_link_count": 0,
-    "multi_source_event_count": 0,
+    "multi_source_event_count": 1,
     "tag_count": 13
   },
   "fetch_errors": [
@@ -35,11 +35,6 @@
       "source_id": "bls_news",
       "source_name": "U.S. Bureau of Labor Statistics",
       "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source_id": "runway_news",
-      "source_name": "Runway News",
-      "error": "<urlopen error operation timed out after 12s>"
     },
     {
       "source_id": "perplexity_hub",
@@ -55,8 +50,61 @@
   "categories": {
     "大模型动态": [
       {
-        "id": "605a8406-2e12-51fe-959f-9fad9af09bba",
-        "event_date": "2026-12-04",
+        "id": "e13d03ea-ede2-5cb7-b178-ce1f882fd760",
+        "event_date": "2026-12-05",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Expanding AI access for Califo...",
+        "one_sentence_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%...",
+        "detailed_summary": "Expanding AI access for California’s public servants | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 4, 2026 Global Affairs Expanding AI access for California’s public servants A new statewide agreement makes OpenAI’s technology available to state and...",
+        "key_points": [
+          "Expanding AI access for California’s public servants | OpenAI Skip to main content Research Products Business Develop...",
+          "Share Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools...",
+          "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less tim...",
+          "California is where OpenAI was founded and where we’re headquartered today.",
+          "We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies..."
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Expanding AI access for California’s public servants",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 89.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息",
+          "编程工具",
+          "产品更新",
+          "商业化",
+          "论文研究"
+        ],
+        "signal_strength": 71.52,
+        "reading_links": [
+          {
+            "source_id": "openai_news",
+            "source_name": "OpenAI News",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Expanding AI access for California’s public servants",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+            "link_label": "OpenAI News",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "a0d4010e-692a-546c-99ae-deb23aa78374",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
         "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -108,59 +156,8 @@
         ]
       },
       {
-        "id": "66d2ef38-da56-5149-8b21-196f0e01eab3",
-        "event_date": "2026-12-04",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Language models as blind estim...",
-        "one_sentence_summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative...",
-        "detailed_summary": "[2612.02538] Language models as blind estimators of real-world health data Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.02538 (cs) [Submitted on 1 Dec 2026] Title: Language models as blind estimators of real-world health data Authors: Kevin Perez View a PDF of the paper titled Language models as blind estimators of real-world health data, by Kevin Perez View PDF Abstract: Large langu...",
-        "key_points": [
-          "[2612.02538] Language models as blind estimators of real-world health data Skip to main content Search Submit Donate...",
-          "We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether th...",
-          "We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, e...",
-          "Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April...",
-          "The primary outcome was an error ratio: each answer's error relative to the typical error on the same question (1 = t..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Language models as blind estimators of real-world health data",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 88.0,
-        "confidence": 0.55,
-        "tags": [
-          "模型发布",
-          "编程工具",
-          "论文研究"
-        ],
-        "signal_strength": 64.34,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_ai",
-            "source_name": "arXiv cs.AI",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Language models as blind estimators of real-world health data",
-            "url": "https://arxiv.org/abs/2612.02538",
-            "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "b4567d03-e13a-5f31-8ece-3a19a3546280",
-        "event_date": "2026-12-04",
+        "id": "de219f16-4789-5062-bf14-8e114b38bded",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜How we contAIn Claude across p...",
         "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
@@ -213,8 +210,8 @@
         ]
       },
       {
-        "id": "988c8561-10dc-55aa-938d-c6dce177cfac",
-        "event_date": "2026-12-04",
+        "id": "2dcfb7cd-6e2e-5b90-805f-089a3010abcb",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Build intelligent agents",
         "one_sentence_summary": "�\b\u0000\u0000\u0000\u0000\u0000\u0002���v�Ȓ-��>\u0005Z}�S��\u0002E\u0000 �Mu�� WI�d�.��ņHp�@�\u0006H >��ꇸ����|{G\"1p�H�v\u0015O S\u0018\u0012���\u0011����\u0011��� ��\u0017#��\u0007��c�\u001a-ߍ�F��Fn�h�c��\u0007...",
@@ -263,8 +260,8 @@
         ]
       },
       {
-        "id": "19b7e90e-4468-5c60-8a4a-c1879067763b",
-        "event_date": "2026-12-04",
+        "id": "bc54689e-0711-5c61-8de2-17ae9a977bfe",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Omni Create anything fr...",
         "one_sentence_summary": "Gemini Omni Create anything from anything",
@@ -308,8 +305,8 @@
         ]
       },
       {
-        "id": "75c9d625-1ca9-59ac-8652-0c376cb8782f",
-        "event_date": "2026-12-04",
+        "id": "1260b27e-3f2c-5ff6-b88c-f67a334b0ebf",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Audio Talk, create and...",
         "one_sentence_summary": "Gemini Audio Talk, create and control audio",
@@ -353,60 +350,8 @@
         ]
       },
       {
-        "id": "21c05df6-ff63-5163-889a-3d6f114e2cd5",
-        "event_date": "2026-12-04",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Born Attention is Linear: Exac...",
-        "one_sentence_summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponen...",
-        "detailed_summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities |<Q_k,K_j>|^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since |<Q_k,K_j>|^2 = tr(rho_Q rho_K). As the complex degree-two case of pol...",
-        "key_points": [
-          "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponen...",
-          "We observe that Born-rule attention, whose weights are quantum-measurement probabilities |<Q_k,K_j>|^2 over complex q...",
-          "As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence a...",
-          "On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashA...",
-          "Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a rea..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 82.0,
-        "confidence": 0.55,
-        "tags": [
-          "编程工具",
-          "产品更新",
-          "国际金融",
-          "论文研究"
-        ],
-        "signal_strength": 61.76,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_lg",
-            "source_name": "arXiv cs.LG",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-            "url": "https://arxiv.org/abs/2612.02459",
-            "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.LG",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "814241c3-285e-5581-8d58-3213be23286f",
-        "event_date": "2026-12-04",
+        "id": "b2395a97-3c3c-57d2-9b66-29f44b4fa775",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini models",
         "one_sentence_summary": "Gemini models",
@@ -450,18 +395,14 @@
         ]
       },
       {
-        "id": "4eae6bcf-1291-5437-9afc-65803e72412e",
-        "event_date": "2026-12-04",
+        "id": "5cf8619a-465a-527d-9844-93b881b9ceb0",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜Language Models Under False Le...",
-        "one_sentence_summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface disp...",
-        "detailed_summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission.",
+        "ai_title": "大模型动态｜Welcome Qwen 4: Cutting-edge i...",
+        "one_sentence_summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "detailed_summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
         "key_points": [
-          "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface disp...",
-          "We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model d...",
-          "Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candi...",
-          "We measure the first decision separately from the correctness of the final submission.",
-          "In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41."
+          "Welcome Qwen 4: Cutting-edge intelligence on-device"
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -470,26 +411,23 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "topic_angle": "从能力、成本和生态角度解读：Welcome Qwen 4: Cutting-edge intelligence on-device",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 77.0,
+        "priority_score": 78.0,
         "confidence": 0.55,
-        "tags": [
-          "国际金融",
-          "论文研究"
-        ],
-        "signal_strength": 55.36,
+        "tags": [],
+        "signal_strength": 53.04,
         "reading_links": [
           {
-            "source_id": "arxiv_cs_ai",
-            "source_name": "arXiv cs.AI",
+            "source_id": "huggingface_blog",
+            "source_name": "Hugging Face Blog",
             "source_type": "research",
             "source_role": "primary",
-            "original_title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-            "url": "https://arxiv.org/abs/2612.02471",
-            "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.AI",
+            "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+            "url": "https://huggingface.co/blog/qwen4",
+            "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+            "link_label": "Hugging Face Blog",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -500,18 +438,14 @@
         ]
       },
       {
-        "id": "c27d1fa8-be9e-5b08-929a-ce8f199d5806",
-        "event_date": "2026-12-04",
+        "id": "d3ab3d6f-0de9-55f4-a912-99a75ca02cc1",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜Dissociating word retrieval fr...",
-        "one_sentence_summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same sema...",
-        "detailed_summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention h...",
+        "ai_title": "大模型动态｜Sierra completes 3 months of w...",
+        "one_sentence_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,...",
+        "detailed_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
         "key_points": [
-          "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same sema...",
-          "We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3...",
-          "Removing seven experts and one attention head lowered the probability of the correct name, given the concept's defini...",
-          "Removing four attention heads impaired choosing which of two words goes with a probe word when the wrong word was clo...",
-          "Applied only where the model writes its answer, this lesion made misleading cues more costly while correct cues helpe..."
+          "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings,..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -520,71 +454,26 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：Dissociating word retrieval from semantic control in lesioned language models",
+        "topic_angle": "从能力、成本和生态角度解读：Sierra completes 3 months of work in 2 days with Codex",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 76.0,
+        "priority_score": 70.0,
         "confidence": 0.55,
         "tags": [
+          "官方消息",
           "编程工具",
-          "产品更新",
-          "论文研究"
+          "产品更新"
         ],
-        "signal_strength": 56.18,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_cl",
-            "source_name": "arXiv cs.CL",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Dissociating word retrieval from semantic control in lesioned language models",
-            "url": "https://arxiv.org/abs/2612.02466",
-            "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.CL",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "cb05d378-8ece-5eac-bbd0-f8fdb9dbe38a",
-        "event_date": "2026-12-04",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Intuit and OpenAI build NightF...",
-        "one_sentence_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide...",
-        "detailed_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "key_points": [
-          "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 75.0,
-        "confidence": 0.55,
-        "tags": [
-          "官方消息"
-        ],
-        "signal_strength": 57.5,
+        "signal_strength": 57.1,
         "reading_links": [
           {
             "source_id": "openai_news",
             "source_name": "OpenAI News",
             "source_type": "official",
             "source_role": "primary",
-            "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-            "url": "https://openai.com/business/customer-stories/intuit",
-            "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+            "original_title": "Sierra completes 3 months of work in 2 days with Codex",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+            "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
             "link_label": "OpenAI News",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -596,8 +485,8 @@
         ]
       },
       {
-        "id": "8d612b72-0f3d-5717-a7da-35e565415ecb",
-        "event_date": "2026-12-04",
+        "id": "c2f3b26b-c97e-5cb0-b6d7-cad1688f8783",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜How we measure alignment",
         "one_sentence_summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We ex...",
@@ -616,13 +505,13 @@
         "topic_angle": "从能力、成本和生态角度解读：How we measure alignment",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 73.0,
+        "priority_score": 70.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
           "产品更新"
         ],
-        "signal_strength": 57.64,
+        "signal_strength": 55.6,
         "reading_links": [
           {
             "source_id": "openai_news",
@@ -643,8 +532,53 @@
         ]
       },
       {
-        "id": "7f42dcf1-e344-53c8-8c26-7b1b6d7e825b",
-        "event_date": "2026-12-04",
+        "id": "7ecbad32-b11d-51ed-9af1-6029cce460ff",
+        "event_date": "2026-12-05",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Intuit and OpenAI build NightF...",
+        "one_sentence_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide...",
+        "detailed_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "key_points": [
+          "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide..."
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 70.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 54.1,
+        "reading_links": [
+          {
+            "source_id": "openai_news",
+            "source_name": "OpenAI News",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+            "url": "https://openai.com/business/customer-stories/intuit",
+            "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+            "link_label": "OpenAI News",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "0f9cbf4e-77df-5253-b8b3-e7d71973f5b7",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Pillsbury is rethinking access...",
         "one_sentence_summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal jud...",
@@ -662,12 +596,12 @@
         "topic_angle": "从能力、成本和生态角度解读：Pillsbury is rethinking access to its collective legal knowledge",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 73.0,
+        "priority_score": 70.0,
         "confidence": 0.55,
         "tags": [
           "官方消息"
         ],
-        "signal_strength": 56.14,
+        "signal_strength": 54.1,
         "reading_links": [
           {
             "source_id": "openai_news",
@@ -688,14 +622,14 @@
         ]
       },
       {
-        "id": "3e44ce58-e399-55e8-acef-4a31b50e488f",
-        "event_date": "2026-12-04",
+        "id": "cdedbb15-a660-5857-88d0-88c4f75cd9a0",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜The demand for frontier intell...",
-        "one_sentence_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros...",
-        "detailed_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "ai_title": "大模型动态｜Announcements",
+        "one_sentence_summary": "Announcements",
+        "detailed_summary": "Announcements",
         "key_points": [
-          "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acros..."
+          "Announcements"
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -704,26 +638,25 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：The demand for frontier intelligence",
+        "topic_angle": "从能力、成本和生态角度解读：Announcements",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 70.0,
+        "priority_score": 65.0,
         "confidence": 0.55,
         "tags": [
-          "官方消息",
-          "论文研究"
+          "官方消息"
         ],
-        "signal_strength": 55.6,
+        "signal_strength": 50.7,
         "reading_links": [
           {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
+            "source_id": "anthropic_news",
+            "source_name": "Anthropic News",
             "source_type": "official",
             "source_role": "primary",
-            "original_title": "The demand for frontier intelligence",
-            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-            "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-            "link_label": "OpenAI News",
+            "original_title": "Announcements",
+            "url": "https://www.anthropic.com/news/announcements",
+            "published_at": null,
+            "link_label": "Anthropic News",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -734,15 +667,14 @@
         ]
       },
       {
-        "id": "ff3b0cf3-eac4-5a2d-a68a-2b06cd4bc86a",
-        "event_date": "2026-12-04",
+        "id": "0804b8be-d5c9-5158-bfcd-4e8bdb4f973b",
+        "event_date": "2026-12-05",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜How Leave a Nest’s CIO caught...",
-        "one_sentence_summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot...",
-        "detailed_summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "ai_title": "大模型动态｜Investing in the public benefi...",
+        "one_sentence_summary": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund...",
+        "detailed_summary": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
         "key_points": [
-          "The day before a seminar, George Yoshida’s dot spotted an outdated slide.",
-          "The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+          "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -751,25 +683,71 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "topic_angle": "从能力、成本和生态角度解读：Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 70.0,
+        "priority_score": 65.0,
         "confidence": 0.55,
         "tags": [
           "官方消息"
         ],
-        "signal_strength": 54.1,
+        "signal_strength": 50.7,
         "reading_links": [
           {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
+            "source_id": "anthropic_news",
+            "source_name": "Anthropic News",
             "source_type": "official",
             "source_role": "primary",
-            "original_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-            "url": "https://openai.com/business/customer-stories/leave-a-nest",
-            "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-            "link_label": "OpenAI News",
+            "original_title": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+            "url": "https://www.anthropic.com/news/public-benefit-fund",
+            "published_at": null,
+            "link_label": "Anthropic News",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "32ddf5ec-afee-57d8-8860-c435029cea22",
+        "event_date": "2026-12-05",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Anthropic files S-1 with the S...",
+        "one_sentence_summary": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration stat...",
+        "detailed_summary": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial pub",
+        "key_points": [
+          "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration stat...",
+          "Securities and Exchange Commission relating to its proposed initial pub"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial pub",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.7,
+        "reading_links": [
+          {
+            "source_id": "anthropic_news",
+            "source_name": "Anthropic News",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial pub",
+            "url": "https://www.anthropic.com/news/s1-sec",
+            "published_at": null,
+            "link_label": "Anthropic News",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -782,18 +760,18 @@
     ],
     "AI行业资讯": [
       {
-        "id": "6e5e623b-e261-59db-89cb-131e3f654b55",
-        "event_date": "2026-12-04",
+        "id": "9e5885db-263f-5dfd-997d-dc121e3d716d",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
-        "ai_title": "NVIDIA’s Sam Stanwyck: Super Intelli...",
-        "one_sentence_summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of...",
-        "detailed_summary": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline | NVIDIA Blog Skip to content NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline December 3, 2026 by Matthew Leib 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve som...",
+        "ai_title": "AI行业资讯｜Jensen Huang says AI chips we...",
+        "one_sentence_summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chines...",
+        "detailed_summary": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & C...",
         "key_points": [
-          "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timel...",
-          "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of...",
-          "At NVIDIA GTC Washington, D.C.",
-          "on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better q...",
-          "“The good news here is there’s tremendous potential to compress this timeline in both directions,” he said."
+          "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content...",
+          "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the...",
+          "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but a...",
+          "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the h...",
+          "The biggest revelations of Jensen Huang's week in Washington Published 5 hours ago In an interview during the hearing..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -802,40 +780,37 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 76.0,
+        "priority_score": 73.0,
         "confidence": 0.55,
         "tags": [
-          "官方消息",
-          "产品更新",
-          "算力芯片",
-          "国际金融"
+          "算力芯片"
         ],
-        "signal_strength": 62.68,
+        "signal_strength": 51.14,
         "reading_links": [
           {
-            "source_id": "nvidia_blog",
-            "source_name": "NVIDIA Blog",
-            "source_type": "official",
+            "source_id": "bbc_technology",
+            "source_name": "BBC Technology",
+            "source_type": "media",
             "source_role": "primary",
-            "original_title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-            "published_at": "Thu, 03 Dec 2026 17:43:50 +0000",
-            "link_label": "NVIDIA Blog",
+            "original_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 04 Dec 2026 12:41:08 GMT",
+            "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
           }
         ],
         "source_count": 1,
         "source_types": [
-          "official"
+          "media"
         ]
       },
       {
-        "id": "2e78e774-c895-5e6c-b7c4-0ecbcf8dd3da",
-        "event_date": "2026-12-04",
+        "id": "e5aaf366-3625-5391-a118-ca6eece9d16a",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜‘What Matters Is Doing It’: U...",
         "one_sentence_summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of...",
@@ -857,13 +832,13 @@
         "topic_angle": "从商业化和产业竞争角度解读：‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 75.5,
+        "priority_score": 72.5,
         "confidence": 0.55,
         "tags": [
           "官方消息",
           "算力芯片"
         ],
-        "signal_strength": 59.34,
+        "signal_strength": 57.3,
         "reading_links": [
           {
             "source_id": "nvidia_blog",
@@ -884,8 +859,60 @@
         ]
       },
       {
-        "id": "5da87da9-99ea-535d-b09a-0405ecb77e87",
-        "event_date": "2026-12-04",
+        "id": "52fc8b0f-7a67-5a80-af58-5be1eb7646ba",
+        "event_date": "2026-12-05",
+        "category": "AI行业资讯",
+        "ai_title": "NVIDIA’s Sam Stanwyck: Super Intelli...",
+        "one_sentence_summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of...",
+        "detailed_summary": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline | NVIDIA Blog Skip to content NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline December 3, 2026 by Matthew Leib 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve som...",
+        "key_points": [
+          "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timel...",
+          "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of...",
+          "At NVIDIA GTC Washington, D.C.",
+          "on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better q...",
+          "“The good news here is there’s tremendous potential to compress this timeline in both directions,” he said."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 71.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息",
+          "产品更新",
+          "算力芯片",
+          "国际金融"
+        ],
+        "signal_strength": 59.28,
+        "reading_links": [
+          {
+            "source_id": "nvidia_blog",
+            "source_name": "NVIDIA Blog",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+            "published_at": "Thu, 03 Dec 2026 17:43:50 +0000",
+            "link_label": "NVIDIA Blog",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "ad554d63-462e-5149-b8ed-b7b4d0ff38fb",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA’s Gilad ShAIner: The N...",
         "one_sentence_summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligenc...",
@@ -907,14 +934,14 @@
         "topic_angle": "从商业化和产业竞争角度解读：NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 74.0,
+        "priority_score": 69.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
           "产品更新",
           "算力芯片"
         ],
-        "signal_strength": 59.82,
+        "signal_strength": 56.42,
         "reading_links": [
           {
             "source_id": "nvidia_blog",
@@ -935,18 +962,16 @@
         ]
       },
       {
-        "id": "c86bba12-3432-5485-bb0b-9e9e59511195",
-        "event_date": "2026-12-04",
+        "id": "2480d495-9d6d-5f72-96fc-fd088992f56d",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Light Switch to Dimmer: NVIDI...",
         "one_sentence_summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice preside...",
-        "detailed_summary": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid | NVIDIA Blog Skip to content Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid December 3, 2026 by Brian Caulfield 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligenc...",
+        "detailed_summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
         "key_points": [
-          "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid | NVIDIA Bl...",
           "The grid is built for rush hour.",
           "Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) fac...",
-          "The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing...",
-          "Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible..."
+          "The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -958,13 +983,13 @@
         "topic_angle": "从商业化和产业竞争角度解读：Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 74.0,
+        "priority_score": 69.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
           "算力芯片"
         ],
-        "signal_strength": 58.32,
+        "signal_strength": 54.92,
         "reading_links": [
           {
             "source_id": "nvidia_blog",
@@ -985,8 +1010,8 @@
         ]
       },
       {
-        "id": "26738d34-895c-535a-99d5-7e6003c679aa",
-        "event_date": "2026-12-04",
+        "id": "d5e881f7-79a3-544f-b055-f93181cb08ac",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA’s Rory Kelleher: In He...",
         "one_sentence_summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence...",
@@ -1005,14 +1030,14 @@
         "topic_angle": "从商业化和产业竞争角度解读：NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 74.0,
+        "priority_score": 69.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
           "智能体",
           "算力芯片"
         ],
-        "signal_strength": 59.82,
+        "signal_strength": 56.42,
         "reading_links": [
           {
             "source_id": "nvidia_blog",
@@ -1033,14 +1058,15 @@
         ]
       },
       {
-        "id": "6902bfa7-4ca6-59e5-85cc-1edaca5583bb",
-        "event_date": "2026-12-04",
+        "id": "946aa10d-ff3f-5f56-91a5-456726c0cef8",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Nvidia CEO Jensen Huang’s cre...",
-        "one_sentence_summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China,...",
-        "detailed_summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "ai_title": "AI行业资讯｜TSMC adds $100B to Arizona fa...",
+        "one_sentence_summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "detailed_summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
         "key_points": [
-          "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China,..."
+          "You want chips?",
+          "TSMC is going to pour another $100 billion into its new Arizona chip factory."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1049,81 +1075,24 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "topic_angle": "从商业化和产业竞争角度解读：TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 73.5,
+        "priority_score": 68.0,
         "confidence": 0.55,
         "tags": [
           "算力芯片"
         ],
-        "signal_strength": 51.48,
+        "signal_strength": 47.74,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-            "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-            "published_at": "Fri, 04 Dec 2026 00:35:52 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          },
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "supporting",
-            "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-            "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-            "published_at": "Thu, 03 Dec 2026 19:52:11 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": false,
-            "display_order": 2
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "78f7ba24-44d7-52bd-9b0f-0e80f22361da",
-        "event_date": "2026-12-04",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜The most important indicator...",
-        "one_sentence_summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-        "detailed_summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-        "key_points": [
-          "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：The most important indicator in AI hasn’t turned red yet",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 67.0,
-        "confidence": 0.55,
-        "tags": [
-          "算力芯片"
-        ],
-        "signal_strength": 47.06,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "The most important indicator in AI hasn’t turned red yet",
-            "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-            "published_at": "Thu, 03 Dec 2026 19:59:55 +0000",
+            "original_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "published_at": "Fri, 04 Dec 2026 22:07:35 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1135,8 +1104,53 @@
         ]
       },
       {
-        "id": "bc5745ac-05f5-52c9-b562-cb0bb39c9399",
-        "event_date": "2026-12-04",
+        "id": "d9a1b59d-83ba-599e-8bbf-c879f094e243",
+        "event_date": "2026-12-05",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Jensen Huang’s testimony has...",
+        "one_sentence_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "detailed_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+        "key_points": [
+          "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 66.5,
+        "confidence": 0.55,
+        "tags": [
+          "算力芯片"
+        ],
+        "signal_strength": 46.72,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+            "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+            "published_at": "Fri, 04 Dec 2026 18:52:15 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "c1b0014c-0d7b-56d9-9746-7d626eb724af",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Microsoft On The Issues",
         "one_sentence_summary": "Microsoft On The Issues",
@@ -1180,14 +1194,15 @@
         ]
       },
       {
-        "id": "7ca9240e-b371-5467-b02a-1f95c69f0d3d",
-        "event_date": "2026-12-04",
+        "id": "8cd7fbed-6e2f-58f8-a66e-a8299992bf41",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Jensen Huang lied to Congress...",
-        "one_sentence_summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice...",
-        "detailed_summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "ai_title": "AI行业资讯｜Show HN: Pulse – Give your AI...",
+        "one_sentence_summary": "<p>I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built...",
+        "detailed_summary": "<p>I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly.</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770648\">https://news.ycombinator.com/item?id=50770648</a></p> <p>Points: 3</p> <p># Comments: 1</p>",
         "key_points": [
-          "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice..."
+          "<p>I'm a broke student with ~$50/month spread across random-ass AI plans.",
+          "I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work acco..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1196,22 +1211,71 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "topic_angle": "从商业化和产业竞争角度解读：Show HN: Pulse – Give your AI harnesses subscription usage context",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 63.5,
+        "priority_score": 64.0,
         "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 43.18,
+        "tags": [
+          "社区讨论",
+          "智能体",
+          "商业化"
+        ],
+        "signal_strength": 52.02,
+        "reading_links": [
+          {
+            "source_id": "hackernews_ai",
+            "source_name": "Hacker News AI",
+            "source_type": "social",
+            "source_role": "primary",
+            "original_title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+            "url": "https://github.com/ashwnn/pulse",
+            "published_at": "Sat, 05 Dec 2026 05:36:30 +0000",
+            "link_label": "Hacker News AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "social"
+        ]
+      },
+      {
+        "id": "105d5e43-a9cb-56b4-adde-fc6af92e078c",
+        "event_date": "2026-12-05",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜OpenAI’s annualized revenue r...",
+        "one_sentence_summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier m...",
+        "detailed_summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "key_points": [
+          "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier m..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：OpenAI’s annualized revenue reportedly hovers at $50B",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 62.0,
+        "confidence": 0.55,
+        "tags": [
+          "商业化"
+        ],
+        "signal_strength": 43.66,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-            "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-            "published_at": "Fri, 04 Dec 2026 00:14:12 +0000",
+            "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "published_at": "Sat, 05 Dec 2026 00:14:47 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1223,14 +1287,14 @@
         ]
       },
       {
-        "id": "ba69f35c-9c80-52db-842f-dda437adcf48",
-        "event_date": "2026-12-04",
+        "id": "c72871d2-dc22-5ee0-b656-8d4afb382490",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜China seeks to regulate relat...",
-        "one_sentence_summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-        "detailed_summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "ai_title": "AI行业资讯｜In new SEC filing, Nvidia fau...",
+        "one_sentence_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "detailed_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
         "key_points": [
-          "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+          "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1239,22 +1303,112 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：China seeks to regulate relationships between humans and robots",
+        "topic_angle": "从商业化和产业竞争角度解读：In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 62.5,
+        "priority_score": 60.0,
+        "confidence": 0.55,
+        "tags": [
+          "算力芯片"
+        ],
+        "signal_strength": 42.3,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+            "published_at": "Sat, 05 Dec 2026 01:29:08 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "05100ed3-8054-5128-9da9-b57d59e71559",
+        "event_date": "2026-12-05",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜OpenAI is restricting its ind...",
+        "one_sentence_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "detailed_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+        "key_points": [
+          "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 60.0,
+        "confidence": 0.55,
+        "tags": [
+          "论文研究"
+        ],
+        "signal_strength": 42.3,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+            "published_at": "Fri, 04 Dec 2026 21:02:42 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "6a757abb-9ee5-5a68-9bdb-006400c30394",
+        "event_date": "2026-12-05",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Keep AI under human control o...",
+        "one_sentence_summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extincti...",
+        "detailed_summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+        "key_points": [
+          "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extincti..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Keep AI under human control or risk extinction, Anthropic investor warns",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 59.0,
         "confidence": 0.55,
         "tags": [],
-        "signal_strength": 42.5,
+        "signal_strength": 40.12,
         "reading_links": [
           {
             "source_id": "bbc_technology",
             "source_name": "BBC Technology",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "China seeks to regulate relationships between humans and robots",
-            "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 18:53:03 GMT",
+            "original_title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sat, 05 Dec 2026 06:57:02 GMT",
             "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1266,8 +1420,8 @@
         ]
       },
       {
-        "id": "26543936-f8eb-5967-a90a-f5d33668105c",
-        "event_date": "2026-12-04",
+        "id": "ebc6327f-40fe-59d9-8289-721c95441114",
+        "event_date": "2026-12-05",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜The biggest revelations of Je...",
         "one_sentence_summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -1299,7 +1453,7 @@
             "source_role": "primary",
             "original_title": "The biggest revelations of Jensen Huang's week in Washington",
             "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 22:51:27 GMT",
+            "published_at": "Sat, 05 Dec 2026 02:08:26 GMT",
             "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1308,200 +1462,23 @@
         "source_count": 1,
         "source_types": [
           "media"
-        ]
-      },
-      {
-        "id": "3ef5c5b5-727e-589d-9f92-2834c6033b13",
-        "event_date": "2026-12-04",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Vibe-coding startups look to...",
-        "one_sentence_summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to...",
-        "detailed_summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "key_points": [
-          "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "编程工具",
-          "产品更新"
-        ],
-        "signal_strength": 41.76,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-            "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-            "published_at": "Thu, 03 Dec 2026 22:22:38 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "03e8ac5c-0413-5359-89cc-b19abde2c6d0",
-        "event_date": "2026-12-04",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Why people see totally differ...",
-        "one_sentence_summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-        "detailed_summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-        "key_points": [
-          "Why do Facebook and Instagram show different comments to different people and does it matter?"
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Why people see totally different social media comments",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.08,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Why people see totally different social media comments",
-            "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 04 Dec 2026 00:14:54 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "444dacd0-8dc7-5107-81e7-5fab1d0aea93",
-        "event_date": "2026-12-04",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜What is the threat to online...",
-        "one_sentence_summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-        "detailed_summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-        "key_points": [
-          "The US government warns firms should upgrade their cyber-security in response to advances in technology."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：What is the threat to online security and how worried should we be?",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.08,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "What is the threat to online security and how worried should we be?",
-            "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 17:33:59 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "072f255f-8a4e-533c-a8d7-8bb4d017228e",
-        "event_date": "2026-12-04",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜I Quit Big Tech to Build with...",
-        "one_sentence_summary": "<p>Article URL: <a href=\"https://drawsolve.com/blog/building-with-ai\">https://drawsolve.com/blog/building-with-ai</a>...",
-        "detailed_summary": "<p>Article URL: <a href=\"https://drawsolve.com/blog/building-with-ai\">https://drawsolve.com/blog/building-with-ai</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754860\">https://news.ycombinator.com/item?id=50754860</a></p> <p>Points: 3</p> <p># Comments: 1</p>",
-        "key_points": [
-          "<p>Article URL: <a href=\"https://drawsolve.com/blog/building-with-ai\">https://drawsolve.com/blog/building-with-ai</a>..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": false,
-        "priority_score": 51.0,
-        "confidence": 0.55,
-        "tags": [
-          "社区讨论"
-        ],
-        "signal_strength": 40.18,
-        "reading_links": [
-          {
-            "source_id": "hackernews_ai",
-            "source_name": "Hacker News AI",
-            "source_type": "social",
-            "source_role": "primary",
-            "original_title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-            "url": "https://drawsolve.com/blog/building-with-ai",
-            "published_at": "Fri, 04 Dec 2026 00:55:48 +0000",
-            "link_label": "Hacker News AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "social"
         ]
       }
     ],
     "国际形势影响": [
       {
-        "id": "695ccfa3-b162-5644-8ea3-770c41f76992",
-        "event_date": "2026-12-04",
+        "id": "d6a947f1-06cc-5b22-bd64-c964dc681d77",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Jensen Huang says AI chips we...",
-        "one_sentence_summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chines...",
-        "detailed_summary": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & C...",
+        "ai_title": "国际形势影响｜US Ambassador to UN Mike Walt...",
+        "one_sentence_summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a se...",
+        "detailed_summary": "US Ambassador to UN Mike Waltz named as new White House press secretary - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & Canada...",
         "key_points": [
-          "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content...",
-          "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the...",
-          "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but a...",
-          "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the h...",
-          "In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could \"very e..."
+          "US Ambassador to UN Mike Waltz named as new White House press secretary - BBC News BBC Homepage Skip to content Acces...",
+          "Trump announced the appointment on his Truth Social platform late on Friday night, seven weeks after Katie Zacharia r...",
+          "Her tenure lasted five days.",
+          "He said that Waltz would start on 1 January.",
+          "It was unclear who would serve as press secretary until then."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1510,98 +1487,60 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：US Ambassador to UN Mike Waltz named as new White House press secretary",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 76.0,
+        "priority_score": 68.5,
         "confidence": 0.55,
         "tags": [
-          "算力芯片",
+          "产品更新",
           "地缘影响"
         ],
-        "signal_strength": 54.68,
+        "signal_strength": 57.08,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 23:02:31 GMT",
+            "original_title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+            "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sat, 05 Dec 2026 05:25:10 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "31f36e26-b723-5b2e-a336-230c98edc0df",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Iran war live: Tehran clAIms...",
-        "one_sentence_summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-        "detailed_summary": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz | US-Israel war on Iran News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to searc...",
-        "key_points": [
-          "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz | US-Israel war on Iran News | Al Jazeera Ski...",
-          "Why have strikes resumed?",
-          "Al Jazeera Originals News Live updates Live updates, Iran war live: Tehran claims more tankers hitting naval mines in...",
-          "Video Duration 01 minutes 30 seconds 01:30 Iran says US naval blockade is worse than military conflict By Mahmoud Say...",
-          "Jawad Published On 4 Dec 2026 4 Dec 2026 Save Share Iran claims more oil tankers hit sea mines in Hormuz despite US p..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 69.0,
-        "confidence": 0.55,
-        "tags": [
-          "产品更新",
-          "地缘影响"
-        ],
-        "signal_strength": 49.92,
-        "reading_links": [
+          },
           {
             "source_id": "aljazeera_all",
             "source_name": "Al Jazeera",
             "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-            "published_at": "Fri, 04 Dec 2026 00:00:00 +0000",
+            "source_role": "supporting",
+            "original_title": "Trump names UN envoy Mike Waltz as White House press secretary",
+            "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+            "published_at": "Sat, 05 Dec 2026 06:59:57 +0000",
             "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
+            "is_primary_reading_link": false,
+            "display_order": 2
           }
         ],
-        "source_count": 1,
+        "source_count": 2,
         "source_types": [
           "media"
         ]
       },
       {
-        "id": "efd29212-7285-547b-a2f4-c2b1c8f9ab66",
-        "event_date": "2026-12-04",
+        "id": "875120a1-e7b2-5e13-9e3d-59cb03c6f141",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Ethiopia backs plans for Prim...",
-        "one_sentence_summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-        "detailed_summary": "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa...",
+        "ai_title": "国际形势影响｜Ex-Trump adviser John Bolton...",
+        "one_sentence_summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level bri...",
+        "detailed_summary": "Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & Canada...",
         "key_points": [
-          "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president - BBC News BBC Homepage Skip to content Access...",
-          "The 50-year-old, who has been prime minister since 2018, would become president next April under the constitutional c...",
-          "Writing on X after the vote, Abiy said his country had gone through \"rapid and diverse changes\" since the constitutio...",
-          "Supporters believe the new role could be unifying, but critics say it allows Abiy to consolidate power.",
-          "Abiy's Prosperity Party won a landslide victory at elections in June although the poll was marred by conflict, accusa..."
+          "Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC News BBC Homepage Skip to content Acces...",
+          "Bolton, 78, who served as national security adviser during President Donald Trump's first term but was fired in 2019,...",
+          "This sentence is on top of a previously agreed $2.25m (£1.73m) fine.",
+          "Bolton was accused of sending diary-style reflections of his time at the White House - which contained top-secret inf...",
+          "Iran-linked actors later hacked Bolton's accounts."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1610,7 +1549,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Ethiopia backs plans for Prime Minister Abiy to become president",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Ex-Trump adviser John Bolton jailed for mishandling classified material",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 63.5,
@@ -1625,9 +1564,9 @@
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-            "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 18:50:25 GMT",
+            "original_title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+            "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sat, 05 Dec 2026 03:48:08 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1639,18 +1578,18 @@
         ]
       },
       {
-        "id": "aea81306-4134-5902-aae4-8a4462ef5ac0",
-        "event_date": "2026-12-04",
+        "id": "500ea5ac-ff02-5a57-9d3a-6649b9fa970c",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Carney abandons 2030 climate...",
-        "one_sentence_summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major p...",
-        "detailed_summary": "Carney admits Canada will miss climate targets as major projects Bill C-39 passes in the House - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verif...",
+        "ai_title": "国际形势影响｜Why Europe is struggling to c...",
+        "one_sentence_summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+        "detailed_summary": "Why Europe is struggling to contain the rise of the far right | The Far Right | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation me...",
         "key_points": [
-          "Carney admits Canada will miss climate targets as major projects Bill C-39 passes in the House - BBC News BBC Homepag...",
-          "\"We don't get to where we need to be by simply banning gas powered cars or by raising costs for Canadian families and...",
-          "Instead, he said Canada will focus on working towards a \"sustainable economy\" by supporting an energy transition away...",
-          "His remarks came the same day his government narrowly passed a controversial bill in the House that would fast-track...",
-          "Bill C-39, which is now headed to the Senate, proposes an accelerated, one-year federal approval review timeline for..."
+          "Why Europe is struggling to contain the rise of the far right | The Far Right | Al Jazeera Skip links Skip to Content...",
+          "By Dimitar Bechev Senior Fellow at Carnegie Europe.",
+          "Published On 5 Dec 2026 5 Dec 2026 Listen (7 mins) Save Share Why Europe is struggling to contain the rise of the far...",
+          "The People's Party has claimed an election victory with a right-wing majority set to oust Prime Minister Pedro Sánchez.",
+          "Sánchez called a snap General Election in which all 350 seats in the Congress of Deputies and 209 of the 267 seats in..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1659,26 +1598,118 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Carney abandons 2030 climate target as his major projects bill advances",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Why Europe is struggling to contain the rise of the far right",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 62.5,
+        "confidence": 0.55,
+        "tags": [
+          "产品更新",
+          "地缘影响"
+        ],
+        "signal_strength": 45.5,
+        "reading_links": [
+          {
+            "source_id": "aljazeera_all",
+            "source_name": "Al Jazeera",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Why Europe is struggling to contain the rise of the far right",
+            "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+            "published_at": "Sat, 05 Dec 2026 06:08:25 +0000",
+            "link_label": "Al Jazeera",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "7e8eb6c6-c40a-53fd-b9fc-5cf2c567cbc3",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Huang sAId 'I do not recall'...",
+        "one_sentence_summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times du...",
+        "detailed_summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "key_points": [
+          "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times du..."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 60.0,
+        "confidence": 0.55,
+        "tags": [
+          "模型发布",
+          "算力芯片",
+          "地缘影响"
+        ],
+        "signal_strength": 45.3,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sat, 05 Dec 2026 03:44:06 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "bfd3c4f7-2c75-5e26-87a8-ca62cc402ea1",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Pilot rescued after US fighte...",
+        "one_sentence_summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "detailed_summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "key_points": [
+          "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 57.0,
         "confidence": 0.55,
         "tags": [
           "产品更新",
-          "国际金融",
           "地缘影响"
         ],
-        "signal_strength": 43.26,
+        "signal_strength": 41.76,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Carney abandons 2030 climate target as his major projects bill advances",
-            "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 22:01:10 GMT",
+            "original_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sat, 05 Dec 2026 03:57:42 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1690,14 +1721,15 @@
         ]
       },
       {
-        "id": "082d38bf-21b0-58fb-afbd-31a94d692a87",
-        "event_date": "2026-12-04",
+        "id": "9c15c6f9-367a-50be-9068-102d9946c0e5",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Russia strikes shopping centr...",
-        "one_sentence_summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-        "detailed_summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "ai_title": "国际形势影响｜Massive fire engulfs St. Loui...",
+        "one_sentence_summary": "Massive fire engulfs St. Louis warehouse in US",
+        "detailed_summary": "Massive fire engulfs St. Louis warehouse in US",
         "key_points": [
-          "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+          "Massive fire engulfs St.",
+          "Louis warehouse in US"
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1706,24 +1738,159 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Massive fire engulfs St. Louis warehouse in US",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 57.0,
+        "priority_score": 56.0,
         "confidence": 0.55,
         "tags": [
           "地缘影响"
         ],
-        "signal_strength": 40.26,
+        "signal_strength": 39.58,
+        "reading_links": [
+          {
+            "source_id": "aljazeera_all",
+            "source_name": "Al Jazeera",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Massive fire engulfs St. Louis warehouse in US",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+            "published_at": "Sat, 05 Dec 2026 07:31:48 +0000",
+            "link_label": "Al Jazeera",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "33bc80ce-3178-557a-b837-a797da43c3cb",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Wembanyama shines agAIn as Sp...",
+        "one_sentence_summary": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+        "detailed_summary": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+        "key_points": [
+          "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 56.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 39.58,
+        "reading_links": [
+          {
+            "source_id": "aljazeera_all",
+            "source_name": "Al Jazeera",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+            "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+            "published_at": "Sat, 05 Dec 2026 06:59:50 +0000",
+            "link_label": "Al Jazeera",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "7ad9ae06-e667-589c-af3e-3c57633bff2c",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜The peril of affordability po...",
+        "one_sentence_summary": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+        "detailed_summary": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+        "key_points": [
+          "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：The peril of affordability politics",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 56.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 39.58,
+        "reading_links": [
+          {
+            "source_id": "aljazeera_all",
+            "source_name": "Al Jazeera",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "The peril of affordability politics",
+            "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+            "published_at": "Sat, 05 Dec 2026 06:16:32 +0000",
+            "link_label": "Al Jazeera",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "095717f7-8383-5ce1-9f21-df1fd7325a63",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜She spent millions on her ex-...",
+        "one_sentence_summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+        "detailed_summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+        "key_points": [
+          "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：She spent millions on her ex-husband and his family - then they brutally killed her",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-            "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 22:21:29 GMT",
+            "original_title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+            "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 04 Dec 2026 19:02:19 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1735,233 +1902,8 @@
         ]
       },
       {
-        "id": "551bac6e-cfca-5765-b183-75e843490eaf",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Naval chief was killed during...",
-        "one_sentence_summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two...",
-        "detailed_summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-        "key_points": [
-          "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 40.26,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-            "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 03 Dec 2026 19:10:57 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "bcf35f61-67d3-59ee-8a1a-b59e524e8fa2",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Can Ghana turn its raw commod...",
-        "one_sentence_summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-        "detailed_summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-        "key_points": [
-          "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?"
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Can Ghana turn its raw commodities into industrial wealth?",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 39.58,
-        "reading_links": [
-          {
-            "source_id": "aljazeera_all",
-            "source_name": "Al Jazeera",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Can Ghana turn its raw commodities into industrial wealth?",
-            "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-            "published_at": "Fri, 04 Dec 2026 00:48:55 +0000",
-            "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "b12cf116-0c1f-51ce-b070-c22829ee8d63",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Clashes in Beirut as Hezbolla...",
-        "one_sentence_summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-        "detailed_summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-        "key_points": [
-          "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Clashes in Beirut as Hezbollah protests enter third day",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 39.58,
-        "reading_links": [
-          {
-            "source_id": "aljazeera_all",
-            "source_name": "Al Jazeera",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Clashes in Beirut as Hezbollah protests enter third day",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
-            "published_at": "Fri, 04 Dec 2026 00:35:06 +0000",
-            "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "a74e6627-580e-56d8-85fb-47a4c187afbc",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Trump signs permitting bill f...",
-        "one_sentence_summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-        "detailed_summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-        "key_points": [
-          "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Trump signs permitting bill for development despite environment concerns",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 39.58,
-        "reading_links": [
-          {
-            "source_id": "aljazeera_all",
-            "source_name": "Al Jazeera",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Trump signs permitting bill for development despite environment concerns",
-            "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-            "published_at": "Thu, 03 Dec 2026 23:54:34 +0000",
-            "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "34585515-817c-5d74-a28e-a3c3a7308f46",
-        "event_date": "2026-12-04",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Zelenskyy pushes for intercep...",
-        "one_sentence_summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-        "detailed_summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-        "key_points": [
-          "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Zelenskyy pushes for interceptors as Russian attacks intensify",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 39.58,
-        "reading_links": [
-          {
-            "source_id": "aljazeera_all",
-            "source_name": "Al Jazeera",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-            "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-            "published_at": "Thu, 03 Dec 2026 23:53:49 +0000",
-            "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "b1a21a32-e480-5c05-922d-6b7c5ef3892c",
-        "event_date": "2026-12-04",
+        "id": "ee09570d-ea3c-5d76-be15-af28f0277869",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Support CFR",
         "one_sentence_summary": "Support CFR",
@@ -2005,8 +1947,8 @@
         ]
       },
       {
-        "id": "581698c4-8e2a-50c5-944b-25611f5ce2f8",
-        "event_date": "2026-12-04",
+        "id": "790503c0-eea0-5a6d-bd9d-7fc2b4cd7109",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Member Login",
         "one_sentence_summary": "Member Login",
@@ -2050,8 +1992,8 @@
         ]
       },
       {
-        "id": "6609cb32-c751-5743-9adf-1c47d987deac",
-        "event_date": "2026-12-04",
+        "id": "ee88cca2-e894-54b5-9590-af500e68c616",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Regions",
         "one_sentence_summary": "Regions",
@@ -2095,8 +2037,8 @@
         ]
       },
       {
-        "id": "ab5550fb-6bee-569a-a40d-501cee646962",
-        "event_date": "2026-12-04",
+        "id": "7aebf2bb-c680-583f-a611-4168db79dba4",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Topics",
         "one_sentence_summary": "Topics",
@@ -2140,8 +2082,8 @@
         ]
       },
       {
-        "id": "5812d4b9-71b3-58e2-87e6-d561eeaa3621",
-        "event_date": "2026-12-04",
+        "id": "d29c10f3-4ff7-566c-921c-0304fe9bc694",
+        "event_date": "2026-12-05",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Research",
         "one_sentence_summary": "Research",
@@ -2184,12 +2126,57 @@
         "source_types": [
           "media"
         ]
+      },
+      {
+        "id": "27eb65db-70f5-5ecc-bbd8-308f0c7f811e",
+        "event_date": "2026-12-05",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Experts",
+        "one_sentence_summary": "Experts",
+        "detailed_summary": "Experts",
+        "key_points": [
+          "Experts"
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Experts",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": false,
+        "priority_score": 48.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 34.14,
+        "reading_links": [
+          {
+            "source_id": "csis",
+            "source_name": "CSIS",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Experts",
+            "url": "https://www.csis.org/experts",
+            "published_at": null,
+            "link_label": "CSIS",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
       }
     ],
     "国际金融": [
       {
-        "id": "c280fdbc-6c7d-54b8-9a6f-2c9c63f5684e",
-        "event_date": "2026-12-04",
+        "id": "bf0fc733-074c-5fe3-aa5a-832c6e93907e",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Executive...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Executive...",
@@ -2249,8 +2236,57 @@
         ]
       },
       {
-        "id": "02cd5242-07aa-5b0d-8054-c0954b3a0ebb",
-        "event_date": "2026-12-04",
+        "id": "4a88f878-4579-57ce-95d1-82eed71be5ba",
+        "event_date": "2026-12-05",
+        "category": "国际金融",
+        "ai_title": "国际金融｜The Trump Administration Congra...",
+        "one_sentence_summary": "国际金融｜The Trump Administration Congra...",
+        "detailed_summary": "国际金融｜The Trump Administration Congra...。该条来自U.S. Treasury Press Releases，建议结合原文关注其对利率、汇率、风险资产和科技股估值的影响。",
+        "key_points": [
+          "国际金融｜The Trump Administration Congra...",
+          "原文为英文，发布前需复核具体日期、金额和政策表述。"
+        ],
+        "why_it_matters": "可能影响美元利率、风险资产、科技股估值或全球资金流向。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "",
+          "finance": "可关注利率、汇率、商品、科技股和风险偏好的变化。"
+        },
+        "topic_angle": "从国际金融变量对 AI 与科技股的影响解读：The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 59.5,
+        "confidence": 0.55,
+        "tags": [
+          "模型发布",
+          "融资并购",
+          "政策监管",
+          "国际金融"
+        ],
+        "signal_strength": 46.46,
+        "reading_links": [
+          {
+            "source_id": "us_treasury_press",
+            "source_name": "U.S. Treasury Press Releases",
+            "source_type": "finance",
+            "source_role": "primary",
+            "original_title": "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
+            "url": "https://home.treasury.gov/news/press-releases/sb0704/",
+            "published_at": null,
+            "link_label": "U.S. Treasury Press Releases",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "finance"
+        ]
+      },
+      {
+        "id": "6fa08b58-02d9-5bca-be8e-22e67bff96a3",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "READOUT: Secretary of the 美国财政部 Scot...",
         "one_sentence_summary": "READOUT: Secretary of the 美国财政部 Scot...",
@@ -2298,8 +2334,8 @@
         ]
       },
       {
-        "id": "783874cf-8fd4-516f-a5d5-c389adac7090",
-        "event_date": "2026-12-04",
+        "id": "c28a7c55-9bc4-570c-87dc-7ae8635a114d",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "Operation 经济 Outcast Targets UAE Bra...",
         "one_sentence_summary": "Operation 经济 Outcast Targets UAE Bra...",
@@ -2347,8 +2383,8 @@
         ]
       },
       {
-        "id": "2c1e9ed0-fbee-5174-a41b-6341a4cae70a",
-        "event_date": "2026-12-04",
+        "id": "d1216730-0f25-5c65-92a0-c20cb1955376",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "100 Days of Operation 经济 Outcast: Th...",
         "one_sentence_summary": "100 Days of Operation 经济 Outcast: Th...",
@@ -2396,8 +2432,8 @@
         ]
       },
       {
-        "id": "d1adb33a-08d6-5fdd-bf22-53662ff3699e",
-        "event_date": "2026-12-04",
+        "id": "b19536ed-5d37-5736-8414-71406122888a",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜READOUT: Secretary Bessent’s Me...",
         "one_sentence_summary": "国际金融｜READOUT: Secretary Bessent’s Me...",
@@ -2445,57 +2481,8 @@
         ]
       },
       {
-        "id": "c955d1e5-883d-5284-946a-b473dfe36145",
-        "event_date": "2026-12-04",
-        "category": "国际金融",
-        "ai_title": "Operation 经济 Outcast Disrupts Iran’s...",
-        "one_sentence_summary": "Operation 经济 Outcast Disrupts Iran’s...",
-        "detailed_summary": "Operation 经济 Outcast Disrupts Iran’s...。该条来自U.S. Treasury Press Releases，建议结合原文关注其对利率、汇率、风险资产和科技股估值的影响。",
-        "key_points": [
-          "Operation 经济 Outcast Disrupts Iran’s...",
-          "原文为英文，发布前需复核具体日期、金额和政策表述。"
-        ],
-        "why_it_matters": "可能影响美元利率、风险资产、科技股估值或全球资金流向。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "",
-          "finance": "可关注利率、汇率、商品、科技股和风险偏好的变化。"
-        },
-        "topic_angle": "从国际金融变量对 AI 与科技股的影响解读：Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 59.5,
-        "confidence": 0.55,
-        "tags": [
-          "模型发布",
-          "融资并购",
-          "政策监管",
-          "国际金融"
-        ],
-        "signal_strength": 46.46,
-        "reading_links": [
-          {
-            "source_id": "us_treasury_press",
-            "source_name": "U.S. Treasury Press Releases",
-            "source_type": "finance",
-            "source_role": "primary",
-            "original_title": "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-            "url": "https://home.treasury.gov/news/press-releases/sb0699/",
-            "published_at": null,
-            "link_label": "U.S. Treasury Press Releases",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "finance"
-        ]
-      },
-      {
-        "id": "7193593a-bfe9-5318-82c0-d0a71572729d",
-        "event_date": "2026-12-04",
+        "id": "347797cd-305c-533a-88df-387f0b9fa9f7",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜GDP by County and Personal Inco...",
         "one_sentence_summary": "国际金融｜GDP by County and Personal Inco...",
@@ -2543,8 +2530,8 @@
         ]
       },
       {
-        "id": "5ba2d867-deaa-51f8-bc68-91bde206e22b",
-        "event_date": "2026-12-04",
+        "id": "44d37728-d3b8-5ee9-8ad3-28c4be1e6cd8",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "美国一季度GDP二次估算和企业利润公布",
         "one_sentence_summary": "美国一季度GDP二次估算和企业利润公布",
@@ -2593,8 +2580,8 @@
         ]
       },
       {
-        "id": "f6f68394-2b51-5b4a-9297-b8cf8080b118",
-        "event_date": "2026-12-04",
+        "id": "2aa9fffe-4e6b-5906-bdf5-9d3fd1b0d456",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "欧洲央行启动保密统计数据研究访问试点",
         "one_sentence_summary": "欧洲央行启动保密统计数据研究访问试点",
@@ -2643,8 +2630,8 @@
         ]
       },
       {
-        "id": "5d40cba8-3eae-555f-9ce1-d9d7869455da",
-        "event_date": "2026-12-04",
+        "id": "c831a851-1651-56e8-bd32-684152a745e5",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "美国4月个人收入和支出数据发布",
         "one_sentence_summary": "美国4月个人收入和支出数据发布",
@@ -2693,8 +2680,8 @@
         ]
       },
       {
-        "id": "99ad3af6-b586-50ff-8a62-2482d72e990c",
-        "event_date": "2026-12-04",
+        "id": "8c12357a-a446-5974-950c-ec1b3c07af59",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜Activities of U.S. Multinationa...",
         "one_sentence_summary": "国际金融｜Activities of U.S. Multinationa...",
@@ -2743,8 +2730,8 @@
         ]
       },
       {
-        "id": "cd9fcba5-d0dd-57a1-ab80-a339c3764e44",
-        "event_date": "2026-12-04",
+        "id": "7d94234e-1553-5d65-8f31-2368a8b37019",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "Outdoor Recreation 经济 Statistics, U....",
         "one_sentence_summary": "Outdoor Recreation 经济 Statistics, U....",
@@ -2792,8 +2779,8 @@
         ]
       },
       {
-        "id": "7c84fd2a-f106-5fed-9da8-511572594c1c",
-        "event_date": "2026-12-04",
+        "id": "5ff82474-79b2-5ee5-baac-f4010092ce22",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜October 7, 2026Coming Soon: 202...",
         "one_sentence_summary": "国际金融｜October 7, 2026Coming Soon: 202...",
@@ -2841,8 +2828,8 @@
         ]
       },
       {
-        "id": "bc160d02-5552-5b17-a47e-743e0bec40d3",
-        "event_date": "2026-12-04",
+        "id": "75279061-a19b-5be4-b0a0-be1ca5c65dce",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜October 1, 2026Managing Directo...",
         "one_sentence_summary": "国际金融｜October 1, 2026Managing Directo...",
@@ -2890,8 +2877,8 @@
         ]
       },
       {
-        "id": "398b8999-9537-55d3-941b-6a7f33144bdf",
-        "event_date": "2026-12-04",
+        "id": "44efd043-58c6-51e4-afdc-e9c9854d0212",
+        "event_date": "2026-12-05",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Staff Con...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Staff Con...",
@@ -2942,8 +2929,61 @@
   },
   "top10": [
     {
-      "id": "605a8406-2e12-51fe-959f-9fad9af09bba",
-      "event_date": "2026-12-04",
+      "id": "e13d03ea-ede2-5cb7-b178-ce1f882fd760",
+      "event_date": "2026-12-05",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Expanding AI access for Califo...",
+      "one_sentence_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%...",
+      "detailed_summary": "Expanding AI access for California’s public servants | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 4, 2026 Global Affairs Expanding AI access for California’s public servants A new statewide agreement makes OpenAI’s technology available to state and...",
+      "key_points": [
+        "Expanding AI access for California’s public servants | OpenAI Skip to main content Research Products Business Develop...",
+        "Share Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools...",
+        "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less tim...",
+        "California is where OpenAI was founded and where we’re headquartered today.",
+        "We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Expanding AI access for California’s public servants",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 89.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息",
+        "编程工具",
+        "产品更新",
+        "商业化",
+        "论文研究"
+      ],
+      "signal_strength": 71.52,
+      "reading_links": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "link_label": "OpenAI News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
+    },
+    {
+      "id": "a0d4010e-692a-546c-99ae-deb23aa78374",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
       "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -2995,59 +3035,8 @@
       ]
     },
     {
-      "id": "66d2ef38-da56-5149-8b21-196f0e01eab3",
-      "event_date": "2026-12-04",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Language models as blind estim...",
-      "one_sentence_summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative...",
-      "detailed_summary": "[2612.02538] Language models as blind estimators of real-world health data Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.02538 (cs) [Submitted on 1 Dec 2026] Title: Language models as blind estimators of real-world health data Authors: Kevin Perez View a PDF of the paper titled Language models as blind estimators of real-world health data, by Kevin Perez View PDF Abstract: Large langu...",
-      "key_points": [
-        "[2612.02538] Language models as blind estimators of real-world health data Skip to main content Search Submit Donate...",
-        "We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether th...",
-        "We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, e...",
-        "Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April...",
-        "The primary outcome was an error ratio: each answer's error relative to the typical error on the same question (1 = t..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Language models as blind estimators of real-world health data",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 88.0,
-      "confidence": 0.55,
-      "tags": [
-        "模型发布",
-        "编程工具",
-        "论文研究"
-      ],
-      "signal_strength": 64.34,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Language models as blind estimators of real-world health data",
-          "url": "https://arxiv.org/abs/2612.02538",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "b4567d03-e13a-5f31-8ece-3a19a3546280",
-      "event_date": "2026-12-04",
+      "id": "de219f16-4789-5062-bf14-8e114b38bded",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜How we contAIn Claude across p...",
       "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
@@ -3100,8 +3089,8 @@
       ]
     },
     {
-      "id": "988c8561-10dc-55aa-938d-c6dce177cfac",
-      "event_date": "2026-12-04",
+      "id": "2dcfb7cd-6e2e-5b90-805f-089a3010abcb",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini Build intelligent agents",
       "one_sentence_summary": "�\b\u0000\u0000\u0000\u0000\u0000\u0002���v�Ȓ-��>\u0005Z}�S��\u0002E\u0000 �Mu�� WI�d�.��ņHp�@�\u0006H >��ꇸ����|{G\"1p�H�v\u0015O S\u0018\u0012���\u0011����\u0011��� ��\u0017#��\u0007��c�\u001a-ߍ�F��Fn�h�c��\u0007...",
@@ -3150,8 +3139,8 @@
       ]
     },
     {
-      "id": "19b7e90e-4468-5c60-8a4a-c1879067763b",
-      "event_date": "2026-12-04",
+      "id": "bc54689e-0711-5c61-8de2-17ae9a977bfe",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini Omni Create anything fr...",
       "one_sentence_summary": "Gemini Omni Create anything from anything",
@@ -3195,8 +3184,8 @@
       ]
     },
     {
-      "id": "75c9d625-1ca9-59ac-8652-0c376cb8782f",
-      "event_date": "2026-12-04",
+      "id": "1260b27e-3f2c-5ff6-b88c-f67a334b0ebf",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini Audio Talk, create and...",
       "one_sentence_summary": "Gemini Audio Talk, create and control audio",
@@ -3240,60 +3229,8 @@
       ]
     },
     {
-      "id": "21c05df6-ff63-5163-889a-3d6f114e2cd5",
-      "event_date": "2026-12-04",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Born Attention is Linear: Exac...",
-      "one_sentence_summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponen...",
-      "detailed_summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities |<Q_k,K_j>|^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since |<Q_k,K_j>|^2 = tr(rho_Q rho_K). As the complex degree-two case of pol...",
-      "key_points": [
-        "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponen...",
-        "We observe that Born-rule attention, whose weights are quantum-measurement probabilities |<Q_k,K_j>|^2 over complex q...",
-        "As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence a...",
-        "On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashA...",
-        "Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a rea..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 82.0,
-      "confidence": 0.55,
-      "tags": [
-        "编程工具",
-        "产品更新",
-        "国际金融",
-        "论文研究"
-      ],
-      "signal_strength": 61.76,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_lg",
-          "source_name": "arXiv cs.LG",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-          "url": "https://arxiv.org/abs/2612.02459",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.LG",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "814241c3-285e-5581-8d58-3213be23286f",
-      "event_date": "2026-12-04",
+      "id": "b2395a97-3c3c-57d2-9b66-29f44b4fa775",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini models",
       "one_sentence_summary": "Gemini models",
@@ -3337,18 +3274,14 @@
       ]
     },
     {
-      "id": "4eae6bcf-1291-5437-9afc-65803e72412e",
-      "event_date": "2026-12-04",
+      "id": "5cf8619a-465a-527d-9844-93b881b9ceb0",
+      "event_date": "2026-12-05",
       "category": "大模型动态",
-      "ai_title": "大模型动态｜Language Models Under False Le...",
-      "one_sentence_summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface disp...",
-      "detailed_summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission.",
+      "ai_title": "大模型动态｜Welcome Qwen 4: Cutting-edge i...",
+      "one_sentence_summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "detailed_summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "key_points": [
-        "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface disp...",
-        "We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model d...",
-        "Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candi...",
-        "We measure the first decision separately from the correctness of the final submission.",
-        "In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41."
+        "Welcome Qwen 4: Cutting-edge intelligence on-device"
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3357,26 +3290,23 @@
         "policy": "",
         "finance": ""
       },
-      "topic_angle": "从能力、成本和生态角度解读：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "topic_angle": "从能力、成本和生态角度解读：Welcome Qwen 4: Cutting-edge intelligence on-device",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 77.0,
+      "priority_score": 78.0,
       "confidence": 0.55,
-      "tags": [
-        "国际金融",
-        "论文研究"
-      ],
-      "signal_strength": 55.36,
+      "tags": [],
+      "signal_strength": 53.04,
       "reading_links": [
         {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
+          "source_id": "huggingface_blog",
+          "source_name": "Hugging Face Blog",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-          "url": "https://arxiv.org/abs/2612.02471",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
+          "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "link_label": "Hugging Face Blog",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3387,63 +3317,152 @@
       ]
     },
     {
-      "id": "c27d1fa8-be9e-5b08-929a-ce8f199d5806",
-      "event_date": "2026-12-04",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Dissociating word retrieval fr...",
-      "one_sentence_summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same sema...",
-      "detailed_summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention h...",
+      "id": "9e5885db-263f-5dfd-997d-dc121e3d716d",
+      "event_date": "2026-12-05",
+      "category": "AI行业资讯",
+      "ai_title": "AI行业资讯｜Jensen Huang says AI chips we...",
+      "one_sentence_summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chines...",
+      "detailed_summary": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & C...",
       "key_points": [
-        "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same sema...",
-        "We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3...",
-        "Removing seven experts and one attention head lowered the probability of the correct name, given the concept's defini...",
-        "Removing four attention heads impaired choosing which of two words goes with a probe word when the wrong word was clo...",
-        "Applied only where the model writes its answer, this lesion made misleading cues more costly while correct cues helpe..."
+        "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC News BBC Homepage Skip to content...",
+        "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the...",
+        "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but a...",
+        "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the h...",
+        "The biggest revelations of Jensen Huang's week in Washington Published 5 hours ago In an interview during the hearing..."
       ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
       "impact_analysis": {
         "technology": "需结合原文判断技术路线和能力边界。",
         "business": "可关注对企业采购、产品竞争和商业模式的影响。",
         "policy": "",
         "finance": ""
       },
-      "topic_angle": "从能力、成本和生态角度解读：Dissociating word retrieval from semantic control in lesioned language models",
+      "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 76.0,
+      "priority_score": 73.0,
       "confidence": 0.55,
       "tags": [
-        "编程工具",
-        "产品更新",
-        "论文研究"
+        "算力芯片"
       ],
-      "signal_strength": 56.18,
+      "signal_strength": 51.14,
       "reading_links": [
         {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
+          "source_id": "bbc_technology",
+          "source_name": "BBC Technology",
+          "source_type": "media",
           "source_role": "primary",
-          "original_title": "Dissociating word retrieval from semantic control in lesioned language models",
-          "url": "https://arxiv.org/abs/2612.02466",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
+          "original_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 04 Dec 2026 12:41:08 GMT",
+          "link_label": "BBC Technology",
           "is_primary_reading_link": true,
           "display_order": 1
         }
       ],
       "source_count": 1,
       "source_types": [
-        "research"
+        "media"
+      ]
+    },
+    {
+      "id": "e5aaf366-3625-5391-a118-ca6eece9d16a",
+      "event_date": "2026-12-05",
+      "category": "AI行业资讯",
+      "ai_title": "AI行业资讯｜‘What Matters Is Doing It’: U...",
+      "one_sentence_summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of...",
+      "detailed_summary": "'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year | NVIDIA Blog Skip to content ‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year December 2, 2026 by Brian Caulfield 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of...",
+      "key_points": [
+        "'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year...",
+        "In just one year, the U.S.",
+        "Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusio...",
+        "Darío Gil, under secretary for science at the U.S.",
+        "DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis M..."
+      ],
+      "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从商业化和产业竞争角度解读：‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 72.5,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息",
+        "算力芯片"
+      ],
+      "signal_strength": 57.3,
+      "reading_links": [
+        {
+          "source_id": "nvidia_blog",
+          "source_name": "NVIDIA Blog",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "published_at": "Wed, 02 Dec 2026 21:58:18 +0000",
+          "link_label": "NVIDIA Blog",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
       ]
     }
   ],
   "topic_pool": [
     {
       "rank": 1,
+      "title": "从能力、成本和生态角度解读：Expanding AI access for California’s public servants",
+      "source_event_ids": [
+        "e13d03ea-ede2-5cb7-b178-ce1f882fd760"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息",
+        "编程工具",
+        "产品更新",
+        "商业化",
+        "论文研究"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 71.52,
+      "recommendation_reason": "含官方来源；标签：官方消息、编程工具、产品更新",
+      "reading_links": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "link_label": "OpenAI News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "从能力、成本和生态角度解读：Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
       "source_event_ids": [
-        "605a8406-2e12-51fe-959f-9fad9af09bba"
+        "a0d4010e-692a-546c-99ae-deb23aa78374"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -3481,49 +3500,10 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "从能力、成本和生态角度解读：Language models as blind estimators of real-world health data",
-      "source_event_ids": [
-        "66d2ef38-da56-5149-8b21-196f0e01eab3"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "模型发布",
-        "编程工具",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.AI"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 64.34,
-      "recommendation_reason": "标签：模型发布、编程工具、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Language models as blind estimators of real-world health data",
-          "url": "https://arxiv.org/abs/2612.02538",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
       "rank": 3,
       "title": "从能力、成本和生态角度解读：How we contain Claude across products",
       "source_event_ids": [
-        "b4567d03-e13a-5f31-8ece-3a19a3546280"
+        "de219f16-4789-5062-bf14-8e114b38bded"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
@@ -3565,7 +3545,7 @@
       "rank": 4,
       "title": "从能力、成本和生态角度解读：Gemini Build intelligent agents",
       "source_event_ids": [
-        "988c8561-10dc-55aa-938d-c6dce177cfac"
+        "2dcfb7cd-6e2e-5b90-805f-089a3010abcb"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "�\b\u0000\u0000\u0000\u0000\u0000\u0002���v�Ȓ-��>\u0005Z}�S��\u0002E\u0000 �Mu�� WI�d�.��ņHp�@�\u0006H >��ꇸ����|{G\"1p�H�v\u0015O S\u0018\u0012���\u0011����\u0011��� ��\u0017#��\u0007��c�\u001a-ߍ�F��Fn�h�c��\u0007...",
@@ -3603,7 +3583,7 @@
       "rank": 5,
       "title": "从能力、成本和生态角度解读：Gemini Omni Create anything from anything",
       "source_event_ids": [
-        "19b7e90e-4468-5c60-8a4a-c1879067763b"
+        "bc54689e-0711-5c61-8de2-17ae9a977bfe"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini Omni Create anything from anything",
@@ -3640,7 +3620,7 @@
       "rank": 6,
       "title": "从能力、成本和生态角度解读：Gemini Audio Talk, create and control audio",
       "source_event_ids": [
-        "75c9d625-1ca9-59ac-8652-0c376cb8782f"
+        "1260b27e-3f2c-5ff6-b88c-f67a334b0ebf"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini Audio Talk, create and control audio",
@@ -3675,49 +3655,9 @@
     },
     {
       "rank": 7,
-      "title": "从能力、成本和生态角度解读：Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "source_event_ids": [
-        "21c05df6-ff63-5163-889a-3d6f114e2cd5"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponen...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "编程工具",
-        "产品更新",
-        "国际金融",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.LG"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 61.76,
-      "recommendation_reason": "标签：编程工具、产品更新、国际金融",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_lg",
-          "source_name": "arXiv cs.LG",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-          "url": "https://arxiv.org/abs/2612.02459",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.LG",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "从能力、成本和生态角度解读：Gemini models",
       "source_event_ids": [
-        "814241c3-285e-5581-8d58-3213be23286f"
+        "b2395a97-3c3c-57d2-9b66-29f44b4fa775"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini models",
@@ -3751,38 +3691,72 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "从能力、成本和生态角度解读：Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "rank": 8,
+      "title": "从能力、成本和生态角度解读：Welcome Qwen 4: Cutting-edge intelligence on-device",
       "source_event_ids": [
-        "4eae6bcf-1291-5437-9afc-65803e72412e"
+        "5cf8619a-465a-527d-9844-93b881b9ceb0"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface disp...",
+      "why_today": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "国际金融",
-        "论文研究"
-      ],
+      "tags": [],
       "source_count": 1,
       "source_names": [
-        "arXiv cs.AI"
+        "Hugging Face Blog"
       ],
       "source_types": [
         "research"
       ],
-      "signal_strength": 55.36,
-      "recommendation_reason": "标签：国际金融、论文研究",
+      "signal_strength": 53.04,
+      "recommendation_reason": "评分较高，适合继续核验",
       "reading_links": [
         {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
+          "source_id": "huggingface_blog",
+          "source_name": "Hugging Face Blog",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-          "url": "https://arxiv.org/abs/2612.02471",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
+          "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "link_label": "Hugging Face Blog",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "从商业化和产业竞争角度解读：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "source_event_ids": [
+        "9e5885db-263f-5dfd-997d-dc121e3d716d"
+      ],
+      "core_argument": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+      "why_today": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chines...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "算力芯片"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "BBC Technology"
+      ],
+      "source_types": [
+        "media"
+      ],
+      "signal_strength": 51.14,
+      "recommendation_reason": "标签：算力芯片",
+      "reading_links": [
+        {
+          "source_id": "bbc_technology",
+          "source_name": "BBC Technology",
+          "source_type": "media",
+          "source_role": "primary",
+          "original_title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "Fri, 04 Dec 2026 12:41:08 GMT",
+          "link_label": "BBC Technology",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3790,38 +3764,37 @@
     },
     {
       "rank": 10,
-      "title": "从能力、成本和生态角度解读：Dissociating word retrieval from semantic control in lesioned language models",
+      "title": "从商业化和产业竞争角度解读：‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "source_event_ids": [
-        "c27d1fa8-be9e-5b08-929a-ce8f199d5806"
+        "e5aaf366-3625-5391-a118-ca6eece9d16a"
       ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same sema...",
+      "core_argument": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+      "why_today": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of...",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
-        "编程工具",
-        "产品更新",
-        "论文研究"
+        "官方消息",
+        "算力芯片"
       ],
       "source_count": 1,
       "source_names": [
-        "arXiv cs.CL"
+        "NVIDIA Blog"
       ],
       "source_types": [
-        "research"
+        "official"
       ],
-      "signal_strength": 56.18,
-      "recommendation_reason": "标签：编程工具、产品更新、论文研究",
+      "signal_strength": 57.3,
+      "recommendation_reason": "含官方来源；标签：官方消息、算力芯片",
       "reading_links": [
         {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
+          "source_id": "nvidia_blog",
+          "source_name": "NVIDIA Blog",
+          "source_type": "official",
           "source_role": "primary",
-          "original_title": "Dissociating word retrieval from semantic control in lesioned language models",
-          "url": "https://arxiv.org/abs/2612.02466",
-          "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
+          "original_title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "published_at": "Wed, 02 Dec 2026 21:58:18 +0000",
+          "link_label": "NVIDIA Blog",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3829,6 +3802,15 @@
     }
   ],
   "archive_entries": [
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T07:47:04.277155+00:00",
+      "selected_event_count": 60,
+      "event_count": 131,
+      "top10_count": 10,
+      "url": "archive/2026-12-05/",
+      "json_url": "archive/2026-12-05/daily-digest.json"
+    },
     {
       "date": "2026-12-04",
       "generated_at": "2026-12-04T01:05:56.001265+00:00",
