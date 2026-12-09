@@ -1,6 +1,6 @@
 {
-  "digest_date": "2026-12-09",
-  "generated_at": "2026-12-09T11:22:46.388888+00:00",
+  "digest_date": "2026-12-10",
+  "generated_at": "2026-12-09T17:54:20.780136+00:00",
   "generated_by": "intelhub-local-pipeline",
   "settings": {
     "per_source": 5,
@@ -23,7 +23,7 @@
     "title_localized_count": 0,
     "supporting_link_count": 0,
     "multi_source_event_count": 0,
-    "tag_count": 13
+    "tag_count": 14
   },
   "fetch_errors": [
     {
@@ -50,8 +50,8 @@
   "categories": {
     "大模型动态": [
       {
-        "id": "e0e28110-d5c1-53c9-8a74-2b316880e362",
-        "event_date": "2026-12-09",
+        "id": "109c0911-b528-52b8-870e-4bd56c8a99e5",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜ResRound: Improving Native NVF...",
         "one_sentence_summary": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly...",
@@ -73,14 +73,14 @@
         "topic_angle": "从能力、成本和生态角度解读：ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 91.0,
+        "priority_score": 89.0,
         "confidence": 0.55,
         "tags": [
           "模型发布",
           "产品更新",
           "论文研究"
         ],
-        "signal_strength": 66.38,
+        "signal_strength": 65.02,
         "reading_links": [
           {
             "source_id": "arxiv_cs_lg",
@@ -101,111 +101,8 @@
         ]
       },
       {
-        "id": "d9505d03-55c9-5dbe-992c-8b26b59495bc",
-        "event_date": "2026-12-09",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Trustworthy LLMs for Healthcar...",
-        "one_sentence_summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
-        "detailed_summary": "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.11759 (cs) [Submitted on 9 Nov 2026] Title: Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Authors: Jikesh Thapa , Yazan Otoum , Wenjun Lin View a PDF of the paper titled Trustworthy LLMs for Healthcar...",
-        "key_points": [
-          "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main cont...",
-          "However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with...",
-          "To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework.",
-          "Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary...",
-          "We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5)..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 90.0,
-        "confidence": 0.55,
-        "tags": [
-          "评测榜单",
-          "产品更新",
-          "融资并购",
-          "论文研究"
-        ],
-        "signal_strength": 67.2,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_ai",
-            "source_name": "arXiv cs.AI",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-            "url": "https://arxiv.org/abs/2612.11759",
-            "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "574b5243-4a9d-5240-a0d5-0a359b8c2933",
-        "event_date": "2026-12-09",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜The Statistical Complexity of...",
-        "one_sentence_summary": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
-        "detailed_summary": "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Machine Learning arXiv:2612.11727 (cs) [Submitted on 12 Aug 2026] Title: The Statistical Complexity of Selective State-Space Models Authors: Akmal Xodarev View a PDF of the paper titled The Statistical Complexity of Selective State-Space Models, by Akmal Xodarev View PDF HTML (experimental) Abstract: Se...",
-        "key_points": [
-          "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log...",
-          "The depth-$M$ recurrence is a feature map of known per-level rank $2^M$; a risk bound also needs a certified singular...",
-          "That decay gives a distribution-dependent minimax characterization (C2): near-parametric $N^{-1+o(1)}$ on the feature...",
-          "At fixed state size a non-selective linear recurrence keeps a positive excess-risk floor on Levy-area targets that a...",
-          "Random read-outs of width $N^{o(1)}$ reach that rate, leverage regularity proved rather than assumed (C4), and for fe..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 90.0,
-        "confidence": 0.55,
-        "tags": [
-          "产品更新",
-          "国际金融",
-          "论文研究"
-        ],
-        "signal_strength": 65.7,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_lg",
-            "source_name": "arXiv cs.LG",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "The Statistical Complexity of Selective State-Space Models",
-            "url": "https://arxiv.org/abs/2612.11727",
-            "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.LG",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "126f30b9-4e36-54f4-a782-7b568cf55f9b",
-        "event_date": "2026-12-09",
+        "id": "80def462-085c-5dd2-a398-91712543d767",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
         "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -257,18 +154,18 @@
         ]
       },
       {
-        "id": "86582dac-cd0b-5f2c-bc07-ba7590fc54bc",
-        "event_date": "2026-12-09",
+        "id": "928384c6-59e2-55db-a960-f57035f7702e",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜Decomposing Where IC3 Gets Stu...",
-        "one_sentence_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
-        "detailed_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again.",
+        "ai_title": "大模型动态｜Trustworthy LLMs for Healthcar...",
+        "one_sentence_summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
+        "detailed_summary": "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.11759 (cs) [Submitted on 9 Nov 2026] Title: Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Authors: Jikesh Thapa , Yazan Otoum , Wenjun Lin View a PDF of the paper titled Trustworthy LLMs for Healthcar...",
         "key_points": [
-          "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame.",
-          "We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck.",
-          "An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties.",
-          "These auxiliaries guide the search of IC3 so that it makes progress again.",
-          "In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-..."
+          "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main cont...",
+          "However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with...",
+          "To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework.",
+          "Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary...",
+          "We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5)..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -277,25 +174,26 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "topic_angle": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 85.0,
+        "priority_score": 88.0,
         "confidence": 0.55,
         "tags": [
-          "智能体",
-          "编程工具",
+          "评测榜单",
+          "产品更新",
+          "融资并购",
           "论文研究"
         ],
-        "signal_strength": 62.3,
+        "signal_strength": 65.84,
         "reading_links": [
           {
             "source_id": "arxiv_cs_ai",
             "source_name": "arXiv cs.AI",
             "source_type": "research",
             "source_role": "primary",
-            "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-            "url": "https://arxiv.org/abs/2612.11771",
+            "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+            "url": "https://arxiv.org/abs/2612.11759",
             "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
             "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
@@ -308,8 +206,59 @@
         ]
       },
       {
-        "id": "7d2186b7-07cc-5049-99c9-b8ad4a176f11",
-        "event_date": "2026-12-09",
+        "id": "d0cae1a4-bc84-5cc8-b5a9-52fe3097a6ba",
+        "event_date": "2026-12-10",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜The Statistical Complexity of...",
+        "one_sentence_summary": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
+        "detailed_summary": "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Machine Learning arXiv:2612.11727 (cs) [Submitted on 12 Aug 2026] Title: The Statistical Complexity of Selective State-Space Models Authors: Akmal Xodarev View a PDF of the paper titled The Statistical Complexity of Selective State-Space Models, by Akmal Xodarev View PDF HTML (experimental) Abstract: Se...",
+        "key_points": [
+          "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log...",
+          "The depth-$M$ recurrence is a feature map of known per-level rank $2^M$; a risk bound also needs a certified singular...",
+          "That decay gives a distribution-dependent minimax characterization (C2): near-parametric $N^{-1+o(1)}$ on the feature...",
+          "At fixed state size a non-selective linear recurrence keeps a positive excess-risk floor on Levy-area targets that a...",
+          "Random read-outs of width $N^{o(1)}$ reach that rate, leverage regularity proved rather than assumed (C4), and for fe..."
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 88.0,
+        "confidence": 0.55,
+        "tags": [
+          "产品更新",
+          "国际金融",
+          "论文研究"
+        ],
+        "signal_strength": 64.34,
+        "reading_links": [
+          {
+            "source_id": "arxiv_cs_lg",
+            "source_name": "arXiv cs.LG",
+            "source_type": "research",
+            "source_role": "primary",
+            "original_title": "The Statistical Complexity of Selective State-Space Models",
+            "url": "https://arxiv.org/abs/2612.11727",
+            "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+            "link_label": "arXiv cs.LG",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "research"
+        ]
+      },
+      {
+        "id": "956b0138-03be-5d63-8f9c-85c1c4f4dae5",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Perplexity builds and secures...",
         "one_sentence_summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi...",
@@ -354,8 +303,8 @@
         ]
       },
       {
-        "id": "182c00ad-49e9-59c8-b7be-4df85e6d6369",
-        "event_date": "2026-12-09",
+        "id": "9f050fec-fc94-5dac-ae2a-19411d1e0282",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Millennium expands access to O...",
         "one_sentence_summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki...",
@@ -402,18 +351,18 @@
         ]
       },
       {
-        "id": "c5e32131-89f6-5aab-9553-50f6a746a095",
-        "event_date": "2026-12-09",
+        "id": "25754cf5-f00b-5c47-ad3b-6b356f8c5762",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜Where Decisions End and Genera...",
-        "one_sentence_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
-        "detailed_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such step pays for the generation and then parses the text back into a choice. We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list o...",
+        "ai_title": "大模型动态｜Decomposing Where IC3 Gets Stu...",
+        "one_sentence_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
+        "detailed_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again.",
         "key_points": [
-          "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
-          "Each such step pays for the generation and then parses the text back into a choice.",
-          "We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list of options supp...",
-          "We test this in medicine, where we identify nine recurring steps and introduce MedDecisionBench, 18 tracks (9,310 ite...",
-          "Jev is statistically equivalent to the LLM on four tracks (three evidence-relation tracks and one relevance track) an..."
+          "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame.",
+          "We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck.",
+          "An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties.",
+          "These auxiliaries guide the search of IC3 so that it makes progress again.",
+          "In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -422,27 +371,27 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+        "topic_angle": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 84.0,
+        "priority_score": 83.0,
         "confidence": 0.55,
         "tags": [
-          "模型发布",
           "智能体",
+          "编程工具",
           "论文研究"
         ],
-        "signal_strength": 61.62,
+        "signal_strength": 60.94,
         "reading_links": [
           {
-            "source_id": "arxiv_cs_cl",
-            "source_name": "arXiv cs.CL",
+            "source_id": "arxiv_cs_ai",
+            "source_name": "arXiv cs.AI",
             "source_type": "research",
             "source_role": "primary",
-            "original_title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-            "url": "https://arxiv.org/abs/2612.11744",
+            "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+            "url": "https://arxiv.org/abs/2612.11771",
             "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.CL",
+            "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -453,8 +402,8 @@
         ]
       },
       {
-        "id": "dc396c8e-e386-5512-bad8-169cec75a4d7",
-        "event_date": "2026-12-09",
+        "id": "d833760d-8f5a-5d97-a8e9-d1ccff55d7a4",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜How we contAIn Claude across p...",
         "one_sentence_summary": "How we contain Claude across products",
@@ -499,8 +448,8 @@
         ]
       },
       {
-        "id": "758323d1-8fe7-5d16-ae3b-5efc5d44a76e",
-        "event_date": "2026-12-09",
+        "id": "6e65190a-3cfb-520a-9bb7-5ac7ab5299c2",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Build intelligent agents",
         "one_sentence_summary": "Gemini Build intelligent agents",
@@ -545,8 +494,8 @@
         ]
       },
       {
-        "id": "9e6b969a-684b-500b-b3f6-8077e37bd74e",
-        "event_date": "2026-12-09",
+        "id": "02017f07-0bfc-5559-a82b-7f6ed20c3509",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Omni Create anything fr...",
         "one_sentence_summary": "Gemini Omni Create anything from anything",
@@ -590,8 +539,8 @@
         ]
       },
       {
-        "id": "98aff766-2758-5588-a856-fefd0b362191",
-        "event_date": "2026-12-09",
+        "id": "8a8578c1-12d6-5fed-8df2-6704ef077b1f",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini Audio Talk, create and...",
         "one_sentence_summary": "Gemini Audio Talk, create and control audio",
@@ -635,15 +584,18 @@
         ]
       },
       {
-        "id": "f53caf16-0288-5296-95da-d90462eb8aa5",
-        "event_date": "2026-12-09",
+        "id": "1b19b23c-23a5-59b4-ab76-e756a78749f1",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
-        "ai_title": "大模型动态｜Expanding AI access for Califo...",
-        "one_sentence_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%...",
-        "detailed_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "ai_title": "大模型动态｜Where Decisions End and Genera...",
+        "one_sentence_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
+        "detailed_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such step pays for the generation and then parses the text back into a choice. We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list o...",
         "key_points": [
-          "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50%...",
-          "Learn how to request a quote."
+          "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
+          "Each such step pays for the generation and then parses the text back into a choice.",
+          "We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list of options supp...",
+          "We test this in medicine, where we identify nine recurring steps and introduce MedDecisionBench, 18 tracks (9,310 ite...",
+          "Jev is statistically equivalent to the LLM on four tracks (three evidence-relation tracks and one relevance track) an..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -652,39 +604,39 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从能力、成本和生态角度解读：Expanding AI access for California’s public servants",
+        "topic_angle": "从能力、成本和生态角度解读：Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 79.0,
+        "priority_score": 82.0,
         "confidence": 0.55,
         "tags": [
-          "官方消息",
-          "产品更新",
-          "商业化"
+          "模型发布",
+          "智能体",
+          "论文研究"
         ],
-        "signal_strength": 63.22,
+        "signal_strength": 60.26,
         "reading_links": [
           {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
-            "source_type": "official",
+            "source_id": "arxiv_cs_cl",
+            "source_name": "arXiv cs.CL",
+            "source_type": "research",
             "source_role": "primary",
-            "original_title": "Expanding AI access for California’s public servants",
-            "url": "https://openai.com/index/expanding-ai-access-california-government",
-            "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
-            "link_label": "OpenAI News",
+            "original_title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+            "url": "https://arxiv.org/abs/2612.11744",
+            "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+            "link_label": "arXiv cs.CL",
             "is_primary_reading_link": true,
             "display_order": 1
           }
         ],
         "source_count": 1,
         "source_types": [
-          "official"
+          "research"
         ]
       },
       {
-        "id": "08033ad8-8d7d-58f6-980b-a09ad945d5d8",
-        "event_date": "2026-12-09",
+        "id": "9f1f5f19-2fba-5447-a751-785b80106d4f",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini models",
         "one_sentence_summary": "Gemini models",
@@ -728,8 +680,8 @@
         ]
       },
       {
-        "id": "9e6e2b7b-3971-5fde-8abb-a9b550371cab",
-        "event_date": "2026-12-09",
+        "id": "05f006fa-a2dc-5fa4-ac6f-5abea206e8b6",
+        "event_date": "2026-12-10",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Agent-Driven RTL Optimization...",
         "one_sentence_summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6...",
@@ -751,14 +703,14 @@
         "topic_angle": "从能力、成本和生态角度解读：Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 78.0,
+        "priority_score": 76.0,
         "confidence": 0.55,
         "tags": [
           "智能体",
           "融资并购",
           "论文研究"
         ],
-        "signal_strength": 57.54,
+        "signal_strength": 56.18,
         "reading_links": [
           {
             "source_id": "arxiv_cs_ai",
@@ -777,65 +729,59 @@
         "source_types": [
           "research"
         ]
-      }
-    ],
-    "AI行业资讯": [
+      },
       {
-        "id": "cc5ca8ce-f1a8-55af-8e7d-f7d60d2ef679",
-        "event_date": "2026-12-09",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Anthropic bans use of Claude...",
-        "one_sentence_summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used e...",
-        "detailed_summary": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption | TechCrunch TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Search Submit Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Micr...",
+        "id": "ecf5c3be-b38b-5d48-8a79-f228d371add5",
+        "event_date": "2026-12-10",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜How Mazda and OpenAI are rethi...",
+        "one_sentence_summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodyn...",
+        "detailed_summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
         "key_points": [
-          "Anthropic bans use of Claude to research vulnerabilities in widely used encryption | TechCrunch TechCrunch Desktop Lo...",
-          "The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply...",
-          "The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security...",
-          "“These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on...",
-          "Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematica..."
+          "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodyn..."
         ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
           "technology": "需结合原文判断技术路线和能力边界。",
           "business": "可关注对企业采购、产品竞争和商业模式的影响。",
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "topic_angle": "从能力、成本和生态角度解读：How Mazda and OpenAI are rethinking automotive design with Astra",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 75.0,
         "confidence": 0.55,
         "tags": [
-          "模型发布",
-          "产品更新",
-          "商业化",
-          "政策监管",
+          "官方消息",
+          "智能体",
           "论文研究"
         ],
-        "signal_strength": 57.0,
+        "signal_strength": 60.5,
         "reading_links": [
           {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
+            "source_id": "openai_news",
+            "source_name": "OpenAI News",
+            "source_type": "official",
             "source_role": "primary",
-            "original_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-            "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-            "published_at": "Tue, 08 Dec 2026 19:45:07 +0000",
-            "link_label": "TechCrunch AI",
+            "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
+            "link_label": "OpenAI News",
             "is_primary_reading_link": true,
             "display_order": 1
           }
         ],
         "source_count": 1,
         "source_types": [
-          "media"
+          "official"
         ]
-      },
+      }
+    ],
+    "AI行业资讯": [
       {
-        "id": "c855c6bf-27ff-51cd-8bfe-a24df104c6a0",
-        "event_date": "2026-12-09",
+        "id": "d391a232-bd38-51a1-8ad9-0fa0bccd3940",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "Perplexity Computer Runs on NVIDIA A...",
         "one_sentence_summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accel...",
@@ -857,7 +803,7 @@
         "topic_angle": "从商业化和产业竞争角度解读：Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 74.0,
+        "priority_score": 71.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
@@ -866,7 +812,7 @@
           "算力芯片",
           "国际金融"
         ],
-        "signal_strength": 61.32,
+        "signal_strength": 59.28,
         "reading_links": [
           {
             "source_id": "nvidia_blog",
@@ -887,8 +833,8 @@
         ]
       },
       {
-        "id": "210cfea3-bedc-5065-a91f-64b300a43332",
-        "event_date": "2026-12-09",
+        "id": "d3f6e451-a46d-5480-ba8e-e85aab6aa8c1",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜American Manufacturing Needs...",
         "one_sentence_summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulati...",
@@ -938,8 +884,8 @@
         ]
       },
       {
-        "id": "0531e590-69d5-533f-ab88-da9cb4a60a5d",
-        "event_date": "2026-12-09",
+        "id": "1196110d-81ab-56cf-b259-9d8e5066635f",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA Open Models Invite Res...",
         "one_sentence_summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world...",
@@ -990,15 +936,18 @@
         ]
       },
       {
-        "id": "ad66b7a3-7010-5b71-a289-707c27df43f1",
-        "event_date": "2026-12-09",
+        "id": "a98a6b32-bdf5-5c59-9afb-3a232d5fd726",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Microsoft calls for AI laws,...",
-        "one_sentence_summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to c...",
-        "detailed_summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+        "ai_title": "AI行业资讯｜ChatGPT is once agAIn Apple’s...",
+        "one_sentence_summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+        "detailed_summary": "ChatGPT is once again Apple's most downloaded free iPhone app in the US | TechCrunch TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Search Submit Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Priva...",
         "key_points": [
-          "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to c...",
-          "It is calling for immediate regulation of AI labs building dangerous models."
+          "ChatGPT is once again Apple's most downloaded free iPhone app in the US | TechCrunch TechCrunch Desktop Logo TechCrun...",
+          "It’s the second year in a row that the AI chatbot has come out on top.",
+          "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+          "Google Gemini made the biggest leap among the top 10, climbing from tenth place last year to second, while TikTok mov...",
+          "Threads went from second to sixth place, while YouTube remained in seventh."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1007,25 +956,26 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Microsoft calls for AI laws, warning that agents are slipping out of human control",
+        "topic_angle": "从商业化和产业竞争角度解读：ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 64.5,
+        "priority_score": 68.0,
         "confidence": 0.55,
         "tags": [
-          "智能体",
+          "产品更新",
+          "商业化",
           "政策监管"
         ],
-        "signal_strength": 46.86,
+        "signal_strength": 50.74,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-            "published_at": "Tue, 08 Dec 2026 23:06:51 +0000",
+            "original_title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+            "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+            "published_at": "Wed, 09 Dec 2026 17:47:47 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1037,53 +987,8 @@
         ]
       },
       {
-        "id": "3968897f-bf69-55b8-972b-e08a9c805fb2",
-        "event_date": "2026-12-09",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Interesting fact: Nvidia took...",
-        "one_sentence_summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting inte...",
-        "detailed_summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-        "key_points": [
-          "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting inte..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Interesting fact: Nvidia took Enron’s place on the S&P 500",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 64.5,
-        "confidence": 0.55,
-        "tags": [
-          "算力芯片"
-        ],
-        "signal_strength": 45.36,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-            "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-            "published_at": "Tue, 08 Dec 2026 20:08:46 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "40a2a69d-02ab-587a-9ca2-585b00933390",
-        "event_date": "2026-12-09",
+        "id": "5d10b11b-ac75-5b92-9853-d7a17f762f6a",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Microsoft On The Issues",
         "one_sentence_summary": "Microsoft On The Issues",
@@ -1127,8 +1032,8 @@
         ]
       },
       {
-        "id": "65c3b811-4c54-5573-8de5-043361d39620",
-        "event_date": "2026-12-09",
+        "id": "fa169144-54d0-5238-ae32-f12ca94d3089",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜AI warning from doctors as fa...",
         "one_sentence_summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
@@ -1158,7 +1063,7 @@
             "source_role": "primary",
             "original_title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
             "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 06:45:37 GMT",
+            "published_at": "Wed, 09 Dec 2026 13:09:45 GMT",
             "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1170,8 +1075,8 @@
         ]
       },
       {
-        "id": "a18972ee-17c6-5144-8f5a-bc1ac27d9201",
-        "event_date": "2026-12-09",
+        "id": "c94fa24c-9bcf-52cc-96f0-ef29424ca465",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA’s Gilad ShAIner: The N...",
         "one_sentence_summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligenc...",
@@ -1217,8 +1122,8 @@
         ]
       },
       {
-        "id": "6dcd062a-9b6f-5131-9fbe-79807eaedc35",
-        "event_date": "2026-12-09",
+        "id": "86caaa46-8609-58e9-9a1a-3321235d9bec",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Light Switch to Dimmer: NVIDI...",
         "one_sentence_summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice preside...",
@@ -1265,15 +1170,14 @@
         ]
       },
       {
-        "id": "74e18a21-1ee3-5340-ab0c-12720bdebdf8",
-        "event_date": "2026-12-09",
+        "id": "7c81e6b7-c5db-5a9f-9b35-507a34579156",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Elon Musk’s Tesla-SpaceX mega...",
-        "one_sentence_summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-        "detailed_summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "ai_title": "AI行业资讯｜BillionAIre investor Chamath...",
+        "one_sentence_summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrast...",
+        "detailed_summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
         "key_points": [
-          "A whole list of reasons killed the merger.",
-          "Even so, these companies will continue to get closer."
+          "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrast..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1282,22 +1186,162 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "topic_angle": "从商业化和产业竞争角度解读：Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 59.0,
+        "confidence": 0.55,
+        "tags": [
+          "算力芯片"
+        ],
+        "signal_strength": 41.62,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+            "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+            "published_at": "Wed, 09 Dec 2026 16:30:00 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "e34ae77d-0dcf-5aa2-b07b-7def1a4bcbe1",
+        "event_date": "2026-12-10",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Businesses told to patch syst...",
+        "one_sentence_summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+        "detailed_summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+        "key_points": [
+          "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Businesses told to patch systems over vulnerability in Microsoft software",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 59.0,
+        "confidence": 0.55,
+        "tags": [
+          "编程工具"
+        ],
+        "signal_strength": 41.62,
+        "reading_links": [
+          {
+            "source_id": "bbc_technology",
+            "source_name": "BBC Technology",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Businesses told to patch systems over vulnerability in Microsoft software",
+            "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+            "published_at": "Wed, 09 Dec 2026 17:45:07 GMT",
+            "link_label": "BBC Technology",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "31a2de7c-57c2-5a1a-a75f-ce8b61b8fcf9",
+        "event_date": "2026-12-10",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Is Apple the right anti-AI st...",
+        "one_sentence_summary": "<p>Article URL: <a href=\"https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-18...",
+        "detailed_summary": "<p>Article URL: <a href=\"https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-183743155.html\">https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-183743155.html</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50825674\">https://news.ycombinator.com/item?id=50825674</a></p> <p>Points: 1</p> <p># Comments: 0</p>",
+        "key_points": [
+          "<p>Article URL: <a href=\"https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-18..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Is Apple the right anti-AI stock for investors to 'hide' in?",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.5,
+        "confidence": 0.55,
+        "tags": [
+          "社区讨论",
+          "产品更新"
+        ],
+        "signal_strength": 46.1,
+        "reading_links": [
+          {
+            "source_id": "hackernews_ai",
+            "source_name": "Hacker News AI",
+            "source_type": "social",
+            "source_role": "primary",
+            "original_title": "Is Apple the right anti-AI stock for investors to 'hide' in?",
+            "url": "https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-183743155.html",
+            "published_at": "Wed, 09 Dec 2026 17:33:51 +0000",
+            "link_label": "Hacker News AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "social"
+        ]
+      },
+      {
+        "id": "b8f07ca7-622c-54aa-a412-fc5776f1fe6c",
+        "event_date": "2026-12-10",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜As Google launches its AI age...",
+        "one_sentence_summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+        "detailed_summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+        "key_points": [
+          "Meta's Muse is now available in Messenger's app and in Messenger on Facebook."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 57.0,
         "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.76,
+        "tags": [
+          "模型发布",
+          "智能体",
+          "产品更新"
+        ],
+        "signal_strength": 43.26,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-            "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-            "published_at": "Tue, 08 Dec 2026 23:54:44 +0000",
+            "original_title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "published_at": "Wed, 09 Dec 2026 17:50:19 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1309,14 +1353,14 @@
         ]
       },
       {
-        "id": "13eb9c3f-8a01-5a06-80c8-84c4147a9d53",
-        "event_date": "2026-12-09",
+        "id": "0cc2fb40-e967-563b-9b93-9c8c3f70184e",
+        "event_date": "2026-12-10",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜TikTok first company to be fi...",
-        "one_sentence_summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-        "detailed_summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+        "ai_title": "AI行业资讯｜Founder who sold Fig to Amazo...",
+        "one_sentence_summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generat...",
+        "detailed_summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
         "key_points": [
-          "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+          "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generat..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1325,155 +1369,116 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：TikTok first company to be fined under Australia's social media ban",
+        "topic_angle": "从商业化和产业竞争角度解读：Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.08,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "TikTok first company to be fined under Australia's social media ban",
-            "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 11:01:36 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "7e0fd0f7-3d58-5357-b3c0-119d70c5fb0d",
-        "event_date": "2026-12-09",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Hacking suspects face online...",
-        "one_sentence_summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part...",
-        "detailed_summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-        "key_points": [
-          "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Hacking suspects face online curbs in UK cyber crime action plan",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.08,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Hacking suspects face online curbs in UK cyber crime action plan",
-            "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 10:44:41 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "733483d8-f302-5189-b82f-0b9b0e2b8363",
-        "event_date": "2026-12-09",
-        "category": "AI行业资讯",
-        "ai_title": "'No timeline' for return of online s...",
-        "one_sentence_summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-        "detailed_summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-        "key_points": [
-          "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.08,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-            "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 06:25:30 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "a9d94af6-b02f-5ea2-826b-80af80b40156",
-        "event_date": "2026-12-09",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Concept rAIses $18M to teach...",
-        "one_sentence_summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, an...",
-        "detailed_summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-        "key_points": [
-          "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, an...",
-          "“And we think that's a huge missing link within agents today”"
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Concept raises $18M to teach AI agents how to be good coworkers",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 55.0,
+        "priority_score": 57.0,
         "confidence": 0.55,
         "tags": [
-          "智能体"
+          "编程工具",
+          "产品更新",
+          "国际金融"
         ],
-        "signal_strength": 38.9,
+        "signal_strength": 43.26,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Concept raises $18M to teach AI agents how to be good coworkers",
-            "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-            "published_at": "Tue, 08 Dec 2026 20:32:13 +0000",
+            "original_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+            "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
             "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "edd6310b-defd-51d3-b963-416d6b772cbb",
+        "event_date": "2026-12-10",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜AgentPhone rAIses $4.5M to gi...",
+        "one_sentence_summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging p...",
+        "detailed_summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+        "key_points": [
+          "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging p..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.0,
+        "confidence": 0.55,
+        "tags": [
+          "智能体",
+          "产品更新"
+        ],
+        "signal_strength": 41.76,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "published_at": "Wed, 09 Dec 2026 15:25:26 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "6f4ce690-3ef9-5eeb-8fc6-49acf25a16ad",
+        "event_date": "2026-12-10",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜NI numbers stolen in Hargreav...",
+        "one_sentence_summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+        "detailed_summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+        "key_points": [
+          "Other personal information including names and dates of birth have been compromised in the incident."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：NI numbers stolen in Hargreaves Lansdown cyber attack",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 56.0,
+        "confidence": 0.55,
+        "tags": [],
+        "signal_strength": 38.08,
+        "reading_links": [
+          {
+            "source_id": "bbc_technology",
+            "source_name": "BBC Technology",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Wed, 09 Dec 2026 16:59:42 GMT",
+            "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -1486,8 +1491,8 @@
     ],
     "国际形势影响": [
       {
-        "id": "f0cfda32-25b9-558c-8149-bd8f01932585",
-        "event_date": "2026-12-09",
+        "id": "509dd345-2d9c-5dda-b7cf-cc7e236afefb",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Anthropic tries to block Clau...",
         "one_sentence_summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
@@ -1523,7 +1528,7 @@
             "source_role": "primary",
             "original_title": "Anthropic tries to block Claude AI from being used to crack security systems",
             "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 09:49:37 GMT",
+            "published_at": "Wed, 09 Dec 2026 13:08:04 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1535,18 +1540,18 @@
         ]
       },
       {
-        "id": "e1c5c6a7-5ce0-5749-8804-4f41c308b0f4",
-        "event_date": "2026-12-09",
+        "id": "58f4b754-7a6c-5965-8044-2868793bbe12",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜New US sanctions on Iran’s oi...",
-        "one_sentence_summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
-        "detailed_summary": "New US sanctions on Iran’s oil trade: What are they, whom do they target? | US-Israel war on Iran News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to sea...",
+        "ai_title": "The 1980s in the Arab World: Politic...",
+        "one_sentence_summary": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
+        "detailed_summary": "The 1980s in the Arab World: Politics, Economy and Society | Documentary | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation menu US...",
         "key_points": [
-          "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-          "| US-Israel war on Iran News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news...",
-          "Why have strikes resumed?",
-          "Al Jazeera Originals News EXPLAINER News | US-Israel war on Iran New US sanctions on Iran’s oil trade: What are they,...",
-          "Washington has identified a shipping network it says smuggled Iranian oil past its blockade."
+          "The 1980s in the Arab World: Politics, Economy and Society | Documentary | Al Jazeera Skip links Skip to Content Live...",
+          "Read more The 1980s were a historic and pivotal decade for the Arab world.",
+          "This two-part series explores how war, political upheaval and economic volatility reshaped the region.",
+          "Episode 1 – Politics A decade of change, as wars in Lebanon and the Gulf, the First Intifada and new Islamic movement...",
+          "The first episode traces the impact of the Camp David Accords, the 1979 Iranian Revolution, the Iran-Iraq War, Israel..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1555,25 +1560,25 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：The 1980s in the Arab World: Politics, Economy and Society",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 69.0,
+        "priority_score": 62.5,
         "confidence": 0.55,
         "tags": [
           "产品更新",
-          "政策监管"
+          "地缘影响"
         ],
-        "signal_strength": 49.92,
+        "signal_strength": 45.5,
         "reading_links": [
           {
             "source_id": "aljazeera_all",
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-            "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-            "published_at": "Wed, 09 Dec 2026 10:46:41 +0000",
+            "original_title": "The 1980s in the Arab World: Politics, Economy and Society",
+            "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+            "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1585,18 +1590,18 @@
         ]
       },
       {
-        "id": "49f5c1de-e40b-594e-8b8e-922c3e49fdc6",
-        "event_date": "2026-12-09",
+        "id": "f5f1b8d7-ae02-53d7-a93c-ff4edb8e8dd5",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Far right takes power in Germ...",
-        "one_sentence_summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anh...",
-        "detailed_summary": "Far right takes power in German state for first time since World War Two - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Afric...",
+        "ai_title": "国际形势影响｜Israel's Eisenkot expands coa...",
+        "one_sentence_summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime...",
+        "detailed_summary": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Ne...",
         "key_points": [
-          "Far right takes power in German state for first time since World War Two - BBC News BBC Homepage Skip to content Acce...",
-          "Ulrich Siegmund was sworn in after winning 44 votes, securing the support of five MPs outside his party.",
-          "Chancellor Friedrich Merz warned of a \"profound turning-point\".",
-          "Mainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took...",
-          "AfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republ..."
+          "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party - BBC News BBC Homepage Sk...",
+          "Eisenkot's centre-right Yashar party said all coalition deals with factions in his so-called Change bloc would be pre...",
+          "With the addition of UTJ's seven seats, the former military chief now controls 54 seats in the 120-seat Knesset.",
+          "Crucially, he will have a majority of Jewish lawmakers who want to see the back of veteran Prime Minister Benjamin Ne...",
+          "Eisenkot only needs a simple majority in a confidence vote currently scheduled for 15:30 local time (13:30 GMT) on Th..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1605,25 +1610,24 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Far right takes power in German state for first time since World War Two",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 61.5,
+        "priority_score": 57.0,
         "confidence": 0.55,
         "tags": [
-          "国际金融",
           "地缘影响"
         ],
-        "signal_strength": 44.82,
+        "signal_strength": 40.26,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Far right takes power in German state for first time since World War Two",
-            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Tue, 08 Dec 2026 16:56:50 GMT",
+            "original_title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+            "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Wed, 09 Dec 2026 15:39:22 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1635,8 +1639,8 @@
         ]
       },
       {
-        "id": "a0f1ae42-dc78-5e61-bd15-5e59e5dd55a4",
-        "event_date": "2026-12-09",
+        "id": "3925240c-c2cd-54ab-b168-3267daf4617b",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Iran in public shutdown over...",
         "one_sentence_summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
@@ -1672,7 +1676,7 @@
             "source_role": "primary",
             "original_title": "Iran in public shutdown over flu outbreak and gas shortages",
             "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 07:55:55 GMT",
+            "published_at": "Wed, 09 Dec 2026 12:49:43 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1684,8 +1688,53 @@
         ]
       },
       {
-        "id": "bedd0a2f-8789-5907-a72e-9facd37b3908",
-        "event_date": "2026-12-09",
+        "id": "724cf260-3c97-5df6-816f-41920612d5b3",
+        "event_date": "2026-12-10",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Germany's Merz heavily critic...",
+        "one_sentence_summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+        "detailed_summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+        "key_points": [
+          "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 40.26,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+            "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Wed, 09 Dec 2026 15:45:58 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "a5996945-64b2-5557-9423-3335b70f7fdd",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Houthi projectile hits Riyadh...",
         "one_sentence_summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday...",
@@ -1729,14 +1778,14 @@
         ]
       },
       {
-        "id": "ccf5f7c4-1c8c-5eed-9a1f-83ed70a5cbbb",
-        "event_date": "2026-12-09",
+        "id": "6f2a4576-2bb3-5828-9ec4-dfef0b81fd54",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Nurses, rescuers and a librar...",
-        "one_sentence_summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-        "detailed_summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+        "ai_title": "国际形势影响｜Saudi-led coalition, Yemeni g...",
+        "one_sentence_summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+        "detailed_summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
         "key_points": [
-          "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
+          "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1745,52 +1794,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 40.26,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-            "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Wed, 09 Dec 2026 05:54:58 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "eaa33e52-9e41-5450-accd-e4a1396ab501",
-        "event_date": "2026-12-09",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜RSF warns 20-year low in jour...",
-        "one_sentence_summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
-        "detailed_summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
-        "key_points": [
-          "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：RSF warns 20-year low in journalist deaths hides growing global risks",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1805,9 +1809,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "RSF warns 20-year low in journalist deaths hides growing global risks",
-            "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
-            "published_at": "Wed, 09 Dec 2026 10:49:38 +0000",
+            "original_title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+            "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+            "published_at": "Wed, 09 Dec 2026 17:40:01 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1819,14 +1823,14 @@
         ]
       },
       {
-        "id": "a135e910-85d2-5070-958c-31295270fb13",
-        "event_date": "2026-12-09",
+        "id": "851d5b81-1eed-562e-954f-07e678a4ca0d",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Dengue outbreak strAIns hospi...",
-        "one_sentence_summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
-        "detailed_summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+        "ai_title": "国际形势影响｜Child among two killed in Isr...",
+        "one_sentence_summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+        "detailed_summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
         "key_points": [
-          "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year."
+          "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1835,7 +1839,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Child among two killed in Israeli drone attack on northern Gaza",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1850,9 +1854,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
-            "published_at": "Wed, 09 Dec 2026 10:38:43 +0000",
+            "original_title": "Child among two killed in Israeli drone attack on northern Gaza",
+            "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+            "published_at": "Wed, 09 Dec 2026 17:28:18 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1864,14 +1868,14 @@
         ]
       },
       {
-        "id": "919ec2a0-377c-5cbc-833b-480f02bb981d",
-        "event_date": "2026-12-09",
+        "id": "542bca57-8925-5442-a1d2-78271298cc57",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Damage seen at Saudi Arabia’s...",
-        "one_sentence_summary": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
-        "detailed_summary": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
+        "ai_title": "国际形势影响｜Civilians wounded in strikes...",
+        "one_sentence_summary": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
+        "detailed_summary": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
         "key_points": [
-          "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis."
+          "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1880,7 +1884,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Civilians wounded in strikes on eastern DRC",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1895,9 +1899,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-            "published_at": "Wed, 09 Dec 2026 10:33:41 +0000",
+            "original_title": "Civilians wounded in strikes on eastern DRC",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+            "published_at": "Wed, 09 Dec 2026 17:18:52 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1909,14 +1913,14 @@
         ]
       },
       {
-        "id": "473462a6-2468-56ac-8dfc-bae05e33a364",
-        "event_date": "2026-12-09",
+        "id": "6b813a6e-135c-5472-9e2a-ded06c0abb4c",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Cricket Australia will consid...",
-        "one_sentence_summary": "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal.",
-        "detailed_summary": "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal.",
+        "ai_title": "国际形势影响｜Arsenal vs Real Madrid LIVE:...",
+        "one_sentence_summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.",
+        "detailed_summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.",
         "key_points": [
-          "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal."
+          "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1925,13 +1929,13 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Cricket Australia will consider apologising for Sandpapergate punishments",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Arsenal vs Real Madrid LIVE: UEFA Champions League",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
         "confidence": 0.55,
         "tags": [
-          "论文研究",
+          "产品更新",
           "地缘影响"
         ],
         "signal_strength": 41.08,
@@ -1941,9 +1945,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Cricket Australia will consider apologising for Sandpapergate punishments",
-            "url": "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss",
-            "published_at": "Wed, 09 Dec 2026 10:31:46 +0000",
+            "original_title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+            "published_at": "Wed, 09 Dec 2026 16:59:56 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1955,8 +1959,8 @@
         ]
       },
       {
-        "id": "e1a0a1c8-08fe-52db-87ad-ec6a65db5550",
-        "event_date": "2026-12-09",
+        "id": "7f3e83a8-9f04-54b8-96f0-d068510b13c5",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Support CFR",
         "one_sentence_summary": "Support CFR",
@@ -2000,8 +2004,8 @@
         ]
       },
       {
-        "id": "7504323c-5b03-5993-8778-d246cd746e29",
-        "event_date": "2026-12-09",
+        "id": "fd579560-7d0e-5ba3-b97a-a9d36d408c2d",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Member Login",
         "one_sentence_summary": "Member Login",
@@ -2045,8 +2049,8 @@
         ]
       },
       {
-        "id": "898bf387-62e1-56cf-8ce5-6d1ceeee2615",
-        "event_date": "2026-12-09",
+        "id": "1724e486-e802-5243-b9c4-403a6eb8b2d5",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Regions",
         "one_sentence_summary": "Regions",
@@ -2090,8 +2094,8 @@
         ]
       },
       {
-        "id": "60cb2c37-7188-5bd8-9880-56035c7348c3",
-        "event_date": "2026-12-09",
+        "id": "e6ce3486-1fd3-5b28-935c-842a66b2d2ab",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Topics",
         "one_sentence_summary": "Topics",
@@ -2135,8 +2139,8 @@
         ]
       },
       {
-        "id": "f9df1373-fca8-53ec-8fc5-a469b96d6e52",
-        "event_date": "2026-12-09",
+        "id": "92967457-60ff-5041-8b0a-0eaeb8105efd",
+        "event_date": "2026-12-10",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Research",
         "one_sentence_summary": "Research",
@@ -2183,8 +2187,8 @@
     ],
     "国际金融": [
       {
-        "id": "859e027e-6bb8-5c0b-87cb-a91dc6de049a",
-        "event_date": "2026-12-09",
+        "id": "e7cbc78f-5f8f-5e78-9585-4484a8699fb0",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "美国财政部 Announces Fourth Round of Sanc...",
         "one_sentence_summary": "美国财政部 Announces Fourth Round of Sanc...",
@@ -2232,8 +2236,8 @@
         ]
       },
       {
-        "id": "ed9c8bbf-d7d2-5472-9a84-dde63acc6296",
-        "event_date": "2026-12-09",
+        "id": "c7235fd2-8a45-5b81-8625-f0dba804bb37",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "Operation 经济 Outcast Targets Major O...",
         "one_sentence_summary": "Operation 经济 Outcast Targets Major O...",
@@ -2281,8 +2285,8 @@
         ]
       },
       {
-        "id": "063353a5-30b6-5132-8c0c-a43e817e2dd9",
-        "event_date": "2026-12-09",
+        "id": "59ee7d3b-123e-584e-9b06-8a5547242f3b",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Executive...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Executive...",
@@ -2342,8 +2346,57 @@
         ]
       },
       {
-        "id": "52edb2d2-13de-55a2-9950-ca5de99be9e2",
-        "event_date": "2026-12-09",
+        "id": "86d87cdb-8093-599e-b932-27df9617c7a7",
+        "event_date": "2026-12-10",
+        "category": "国际金融",
+        "ai_title": "美国财政部 Targets Senior Cartel de Jalis...",
+        "one_sentence_summary": "美国财政部 Targets Senior Cartel de Jalis...",
+        "detailed_summary": "美国财政部 Targets Senior Cartel de Jalis...。该条来自U.S. Treasury Press Releases，建议结合原文关注其对利率、汇率、风险资产和科技股估值的影响。",
+        "key_points": [
+          "美国财政部 Targets Senior Cartel de Jalis...",
+          "原文为英文，发布前需复核具体日期、金额和政策表述。"
+        ],
+        "why_it_matters": "可能影响美元利率、风险资产、科技股估值或全球资金流向。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "",
+          "finance": "可关注利率、汇率、商品、科技股和风险偏好的变化。"
+        },
+        "topic_angle": "从国际金融变量对 AI 与科技股的影响解读：Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 59.5,
+        "confidence": 0.55,
+        "tags": [
+          "模型发布",
+          "融资并购",
+          "政策监管",
+          "国际金融"
+        ],
+        "signal_strength": 46.46,
+        "reading_links": [
+          {
+            "source_id": "us_treasury_press",
+            "source_name": "U.S. Treasury Press Releases",
+            "source_type": "finance",
+            "source_role": "primary",
+            "original_title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
+            "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+            "published_at": null,
+            "link_label": "U.S. Treasury Press Releases",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "finance"
+        ]
+      },
+      {
+        "id": "e02f72d6-1ac8-5cc2-a7ec-deb7168ce73e",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "Remarks from Secretary of the 美国财政部...",
         "one_sentence_summary": "Remarks from Secretary of the 美国财政部...",
@@ -2391,8 +2444,8 @@
         ]
       },
       {
-        "id": "2bea5e23-009f-58ec-9097-717f3711188d",
-        "event_date": "2026-12-09",
+        "id": "82514679-f1ed-5dcb-bde6-259b38f3363e",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜The Trump Administration Congra...",
         "one_sentence_summary": "国际金融｜The Trump Administration Congra...",
@@ -2440,57 +2493,8 @@
         ]
       },
       {
-        "id": "8a1d90ad-468c-56b2-87d9-24f40ac46781",
-        "event_date": "2026-12-09",
-        "category": "国际金融",
-        "ai_title": "READOUT: Secretary of the 美国财政部 Scot...",
-        "one_sentence_summary": "READOUT: Secretary of the 美国财政部 Scot...",
-        "detailed_summary": "READOUT: Secretary of the 美国财政部 Scot...。该条来自U.S. Treasury Press Releases，建议结合原文关注其对利率、汇率、风险资产和科技股估值的影响。",
-        "key_points": [
-          "READOUT: Secretary of the 美国财政部 Scot...",
-          "原文为英文，发布前需复核具体日期、金额和政策表述。"
-        ],
-        "why_it_matters": "可能影响美元利率、风险资产、科技股估值或全球资金流向。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "",
-          "finance": "可关注利率、汇率、商品、科技股和风险偏好的变化。"
-        },
-        "topic_angle": "从国际金融变量对 AI 与科技股的影响解读：READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 59.5,
-        "confidence": 0.55,
-        "tags": [
-          "模型发布",
-          "融资并购",
-          "政策监管",
-          "国际金融"
-        ],
-        "signal_strength": 46.46,
-        "reading_links": [
-          {
-            "source_id": "us_treasury_press",
-            "source_name": "U.S. Treasury Press Releases",
-            "source_type": "finance",
-            "source_role": "primary",
-            "original_title": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
-            "url": "https://home.treasury.gov/news/press-releases/sb0703/",
-            "published_at": null,
-            "link_label": "U.S. Treasury Press Releases",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "finance"
-        ]
-      },
-      {
-        "id": "1e760202-30d7-580b-a2bd-8332d1e324b1",
-        "event_date": "2026-12-09",
+        "id": "6c1bbac5-3f30-5d6f-b47c-941271cf5f3e",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜GDP by County and Personal Inco...",
         "one_sentence_summary": "国际金融｜GDP by County and Personal Inco...",
@@ -2538,8 +2542,8 @@
         ]
       },
       {
-        "id": "ef1b1bea-07d1-501e-80b8-0b50f98980fb",
-        "event_date": "2026-12-09",
+        "id": "98fce985-e13c-5901-9a02-9d834c86ca7c",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "美国一季度GDP二次估算和企业利润公布",
         "one_sentence_summary": "美国一季度GDP二次估算和企业利润公布",
@@ -2588,8 +2592,8 @@
         ]
       },
       {
-        "id": "00820431-3128-545c-ab61-17450157c601",
-        "event_date": "2026-12-09",
+        "id": "2c10e132-603f-59a4-94a8-94e56a94f7a1",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "欧洲央行启动保密统计数据研究访问试点",
         "one_sentence_summary": "欧洲央行启动保密统计数据研究访问试点",
@@ -2638,8 +2642,8 @@
         ]
       },
       {
-        "id": "02c838da-296f-5719-af45-5f498fb05334",
-        "event_date": "2026-12-09",
+        "id": "74478b09-2ae9-57be-b697-be76fd5185e9",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "美国4月国际货物和服务贸易数据发布",
         "one_sentence_summary": "美国4月国际货物和服务贸易数据发布",
@@ -2687,8 +2691,8 @@
         ]
       },
       {
-        "id": "8053fd45-d450-54f0-87da-aa6a5428a89f",
-        "event_date": "2026-12-09",
+        "id": "6e79cdf0-fb27-5c89-ab6d-69454724ca87",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "美国4月个人收入和支出数据发布",
         "one_sentence_summary": "美国4月个人收入和支出数据发布",
@@ -2737,8 +2741,8 @@
         ]
       },
       {
-        "id": "6a897858-5170-56e1-815b-9c0cb92ab807",
-        "event_date": "2026-12-09",
+        "id": "25ac6314-ec35-5bd3-b083-2a91a41adabc",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜Activities of U.S. Multinationa...",
         "one_sentence_summary": "国际金融｜Activities of U.S. Multinationa...",
@@ -2787,8 +2791,8 @@
         ]
       },
       {
-        "id": "2fca2248-cd90-5b3d-a603-7cd8aaeb4ba1",
-        "event_date": "2026-12-09",
+        "id": "2f0051ff-993d-563d-9a72-fcaf08e4e64c",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜October 7, 2026Coming Soon: 202...",
         "one_sentence_summary": "国际金融｜October 7, 2026Coming Soon: 202...",
@@ -2836,8 +2840,8 @@
         ]
       },
       {
-        "id": "6344f9a8-cda9-55e2-b375-df56a7c9b9de",
-        "event_date": "2026-12-09",
+        "id": "d0622f72-03e7-52b3-92b3-3f5ec24b5bf9",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜October 1, 2026Managing Directo...",
         "one_sentence_summary": "国际金融｜October 1, 2026Managing Directo...",
@@ -2885,8 +2889,8 @@
         ]
       },
       {
-        "id": "d33a21ce-ee92-5a47-93ea-6537048c547b",
-        "event_date": "2026-12-09",
+        "id": "7eb5259d-05de-5eff-8ce7-c28b7fd6fb3a",
+        "event_date": "2026-12-10",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Staff Con...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Staff Con...",
@@ -2937,8 +2941,8 @@
   },
   "top10": [
     {
-      "id": "e0e28110-d5c1-53c9-8a74-2b316880e362",
-      "event_date": "2026-12-09",
+      "id": "109c0911-b528-52b8-870e-4bd56c8a99e5",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜ResRound: Improving Native NVF...",
       "one_sentence_summary": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly...",
@@ -2960,14 +2964,14 @@
       "topic_angle": "从能力、成本和生态角度解读：ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 91.0,
+      "priority_score": 89.0,
       "confidence": 0.55,
       "tags": [
         "模型发布",
         "产品更新",
         "论文研究"
       ],
-      "signal_strength": 66.38,
+      "signal_strength": 65.02,
       "reading_links": [
         {
           "source_id": "arxiv_cs_lg",
@@ -2988,111 +2992,8 @@
       ]
     },
     {
-      "id": "d9505d03-55c9-5dbe-992c-8b26b59495bc",
-      "event_date": "2026-12-09",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Trustworthy LLMs for Healthcar...",
-      "one_sentence_summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
-      "detailed_summary": "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.11759 (cs) [Submitted on 9 Nov 2026] Title: Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Authors: Jikesh Thapa , Yazan Otoum , Wenjun Lin View a PDF of the paper titled Trustworthy LLMs for Healthcar...",
-      "key_points": [
-        "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main cont...",
-        "However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with...",
-        "To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework.",
-        "Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary...",
-        "We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5)..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 90.0,
-      "confidence": 0.55,
-      "tags": [
-        "评测榜单",
-        "产品更新",
-        "融资并购",
-        "论文研究"
-      ],
-      "signal_strength": 67.2,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-          "url": "https://arxiv.org/abs/2612.11759",
-          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "574b5243-4a9d-5240-a0d5-0a359b8c2933",
-      "event_date": "2026-12-09",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜The Statistical Complexity of...",
-      "one_sentence_summary": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
-      "detailed_summary": "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Machine Learning arXiv:2612.11727 (cs) [Submitted on 12 Aug 2026] Title: The Statistical Complexity of Selective State-Space Models Authors: Akmal Xodarev View a PDF of the paper titled The Statistical Complexity of Selective State-Space Models, by Akmal Xodarev View PDF HTML (experimental) Abstract: Se...",
-      "key_points": [
-        "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log...",
-        "The depth-$M$ recurrence is a feature map of known per-level rank $2^M$; a risk bound also needs a certified singular...",
-        "That decay gives a distribution-dependent minimax characterization (C2): near-parametric $N^{-1+o(1)}$ on the feature...",
-        "At fixed state size a non-selective linear recurrence keeps a positive excess-risk floor on Levy-area targets that a...",
-        "Random read-outs of width $N^{o(1)}$ reach that rate, leverage regularity proved rather than assumed (C4), and for fe..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 90.0,
-      "confidence": 0.55,
-      "tags": [
-        "产品更新",
-        "国际金融",
-        "论文研究"
-      ],
-      "signal_strength": 65.7,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_lg",
-          "source_name": "arXiv cs.LG",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "The Statistical Complexity of Selective State-Space Models",
-          "url": "https://arxiv.org/abs/2612.11727",
-          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.LG",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "126f30b9-4e36-54f4-a782-7b568cf55f9b",
-      "event_date": "2026-12-09",
+      "id": "80def462-085c-5dd2-a398-91712543d767",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
       "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -3144,18 +3045,18 @@
       ]
     },
     {
-      "id": "86582dac-cd0b-5f2c-bc07-ba7590fc54bc",
-      "event_date": "2026-12-09",
+      "id": "928384c6-59e2-55db-a960-f57035f7702e",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
-      "ai_title": "大模型动态｜Decomposing Where IC3 Gets Stu...",
-      "one_sentence_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
-      "detailed_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again.",
+      "ai_title": "大模型动态｜Trustworthy LLMs for Healthcar...",
+      "one_sentence_summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
+      "detailed_summary": "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.11759 (cs) [Submitted on 9 Nov 2026] Title: Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Authors: Jikesh Thapa , Yazan Otoum , Wenjun Lin View a PDF of the paper titled Trustworthy LLMs for Healthcar...",
       "key_points": [
-        "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame.",
-        "We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck.",
-        "An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties.",
-        "These auxiliaries guide the search of IC3 so that it makes progress again.",
-        "In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-..."
+        "[2612.11759] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy Skip to main cont...",
+        "However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with...",
+        "To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework.",
+        "Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary...",
+        "We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5)..."
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3164,25 +3065,26 @@
         "policy": "",
         "finance": ""
       },
-      "topic_angle": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "topic_angle": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 85.0,
+      "priority_score": 88.0,
       "confidence": 0.55,
       "tags": [
-        "智能体",
-        "编程工具",
+        "评测榜单",
+        "产品更新",
+        "融资并购",
         "论文研究"
       ],
-      "signal_strength": 62.3,
+      "signal_strength": 65.84,
       "reading_links": [
         {
           "source_id": "arxiv_cs_ai",
           "source_name": "arXiv cs.AI",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-          "url": "https://arxiv.org/abs/2612.11771",
+          "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+          "url": "https://arxiv.org/abs/2612.11759",
           "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
@@ -3195,8 +3097,59 @@
       ]
     },
     {
-      "id": "7d2186b7-07cc-5049-99c9-b8ad4a176f11",
-      "event_date": "2026-12-09",
+      "id": "d0cae1a4-bc84-5cc8-b5a9-52fe3097a6ba",
+      "event_date": "2026-12-10",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜The Statistical Complexity of...",
+      "one_sentence_summary": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
+      "detailed_summary": "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Machine Learning arXiv:2612.11727 (cs) [Submitted on 12 Aug 2026] Title: The Statistical Complexity of Selective State-Space Models Authors: Akmal Xodarev View a PDF of the paper titled The Statistical Complexity of Selective State-Space Models, by Akmal Xodarev View PDF HTML (experimental) Abstract: Se...",
+      "key_points": [
+        "[2612.11727] The Statistical Complexity of Selective State-Space Models Skip to main content Search Submit Donate Log...",
+        "The depth-$M$ recurrence is a feature map of known per-level rank $2^M$; a risk bound also needs a certified singular...",
+        "That decay gives a distribution-dependent minimax characterization (C2): near-parametric $N^{-1+o(1)}$ on the feature...",
+        "At fixed state size a non-selective linear recurrence keeps a positive excess-risk floor on Levy-area targets that a...",
+        "Random read-outs of width $N^{o(1)}$ reach that rate, leverage regularity proved rather than assumed (C4), and for fe..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 88.0,
+      "confidence": 0.55,
+      "tags": [
+        "产品更新",
+        "国际金融",
+        "论文研究"
+      ],
+      "signal_strength": 64.34,
+      "reading_links": [
+        {
+          "source_id": "arxiv_cs_lg",
+          "source_name": "arXiv cs.LG",
+          "source_type": "research",
+          "source_role": "primary",
+          "original_title": "The Statistical Complexity of Selective State-Space Models",
+          "url": "https://arxiv.org/abs/2612.11727",
+          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "link_label": "arXiv cs.LG",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "research"
+      ]
+    },
+    {
+      "id": "956b0138-03be-5d63-8f9c-85c1c4f4dae5",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Perplexity builds and secures...",
       "one_sentence_summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi...",
@@ -3241,8 +3194,8 @@
       ]
     },
     {
-      "id": "182c00ad-49e9-59c8-b7be-4df85e6d6369",
-      "event_date": "2026-12-09",
+      "id": "9f050fec-fc94-5dac-ae2a-19411d1e0282",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Millennium expands access to O...",
       "one_sentence_summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki...",
@@ -3289,18 +3242,18 @@
       ]
     },
     {
-      "id": "c5e32131-89f6-5aab-9553-50f6a746a095",
-      "event_date": "2026-12-09",
+      "id": "25754cf5-f00b-5c47-ad3b-6b356f8c5762",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
-      "ai_title": "大模型动态｜Where Decisions End and Genera...",
-      "one_sentence_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
-      "detailed_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such step pays for the generation and then parses the text back into a choice. We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list o...",
+      "ai_title": "大模型动态｜Decomposing Where IC3 Gets Stu...",
+      "one_sentence_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
+      "detailed_summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again.",
       "key_points": [
-        "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
-        "Each such step pays for the generation and then parses the text back into a choice.",
-        "We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list of options supp...",
-        "We test this in medicine, where we identify nine recurring steps and introduce MedDecisionBench, 18 tracks (9,310 ite...",
-        "Jev is statistically equivalent to the LLM on four tracks (three evidence-relation tracks and one relevance track) an..."
+        "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame.",
+        "We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck.",
+        "An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties.",
+        "These auxiliaries guide the search of IC3 so that it makes progress again.",
+        "In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-..."
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3309,27 +3262,27 @@
         "policy": "",
         "finance": ""
       },
-      "topic_angle": "从能力、成本和生态角度解读：Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "topic_angle": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 84.0,
+      "priority_score": 83.0,
       "confidence": 0.55,
       "tags": [
-        "模型发布",
         "智能体",
+        "编程工具",
         "论文研究"
       ],
-      "signal_strength": 61.62,
+      "signal_strength": 60.94,
       "reading_links": [
         {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
+          "source_id": "arxiv_cs_ai",
+          "source_name": "arXiv cs.AI",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-          "url": "https://arxiv.org/abs/2612.11744",
+          "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+          "url": "https://arxiv.org/abs/2612.11771",
           "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
+          "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3340,8 +3293,8 @@
       ]
     },
     {
-      "id": "dc396c8e-e386-5512-bad8-169cec75a4d7",
-      "event_date": "2026-12-09",
+      "id": "d833760d-8f5a-5d97-a8e9-d1ccff55d7a4",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜How we contAIn Claude across p...",
       "one_sentence_summary": "How we contain Claude across products",
@@ -3386,8 +3339,8 @@
       ]
     },
     {
-      "id": "758323d1-8fe7-5d16-ae3b-5efc5d44a76e",
-      "event_date": "2026-12-09",
+      "id": "6e65190a-3cfb-520a-9bb7-5ac7ab5299c2",
+      "event_date": "2026-12-10",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini Build intelligent agents",
       "one_sentence_summary": "Gemini Build intelligent agents",
@@ -3430,6 +3383,51 @@
       "source_types": [
         "official"
       ]
+    },
+    {
+      "id": "02017f07-0bfc-5559-a82b-7f6ed20c3509",
+      "event_date": "2026-12-10",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Gemini Omni Create anything fr...",
+      "one_sentence_summary": "Gemini Omni Create anything from anything",
+      "detailed_summary": "Gemini Omni Create anything from anything",
+      "key_points": [
+        "Gemini Omni Create anything from anything"
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Gemini Omni Create anything from anything",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 82.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息"
+      ],
+      "signal_strength": 62.26,
+      "reading_links": [
+        {
+          "source_id": "google_deepmind_blog",
+          "source_name": "Google DeepMind Blog",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Gemini Omni Create anything from anything",
+          "url": "https://deepmind.google/models/gemini-omni/",
+          "published_at": null,
+          "link_label": "Google DeepMind Blog",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
     }
   ],
   "topic_pool": [
@@ -3437,7 +3435,7 @@
       "rank": 1,
       "title": "从能力、成本和生态角度解读：ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
       "source_event_ids": [
-        "e0e28110-d5c1-53c9-8a74-2b316880e362"
+        "109c0911-b528-52b8-870e-4bd56c8a99e5"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly...",
@@ -3455,7 +3453,7 @@
       "source_types": [
         "research"
       ],
-      "signal_strength": 66.38,
+      "signal_strength": 65.02,
       "recommendation_reason": "标签：模型发布、产品更新、论文研究",
       "reading_links": [
         {
@@ -3474,88 +3472,9 @@
     },
     {
       "rank": 2,
-      "title": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "source_event_ids": [
-        "d9505d03-55c9-5dbe-992c-8b26b59495bc"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "评测榜单",
-        "产品更新",
-        "融资并购",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.AI"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 67.2,
-      "recommendation_reason": "标签：评测榜单、产品更新、融资并购",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-          "url": "https://arxiv.org/abs/2612.11759",
-          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
-      "source_event_ids": [
-        "574b5243-4a9d-5240-a0d5-0a359b8c2933"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "产品更新",
-        "国际金融",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.LG"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 65.7,
-      "recommendation_reason": "标签：产品更新、国际金融、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_lg",
-          "source_name": "arXiv cs.LG",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "The Statistical Complexity of Selective State-Space Models",
-          "url": "https://arxiv.org/abs/2612.11727",
-          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.LG",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "从能力、成本和生态角度解读：Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
       "source_event_ids": [
-        "126f30b9-4e36-54f4-a782-7b568cf55f9b"
+        "80def462-085c-5dd2-a398-91712543d767"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -3593,18 +3512,19 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "rank": 3,
+      "title": "从能力、成本和生态角度解读：Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
       "source_event_ids": [
-        "86582dac-cd0b-5f2c-bc07-ba7590fc54bc"
+        "928384c6-59e2-55db-a960-f57035f7702e"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
+      "why_today": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and re...",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
-        "智能体",
-        "编程工具",
+        "评测榜单",
+        "产品更新",
+        "融资并购",
         "论文研究"
       ],
       "source_count": 1,
@@ -3614,16 +3534,16 @@
       "source_types": [
         "research"
       ],
-      "signal_strength": 62.3,
-      "recommendation_reason": "标签：智能体、编程工具、论文研究",
+      "signal_strength": 65.84,
+      "recommendation_reason": "标签：评测榜单、产品更新、融资并购",
       "reading_links": [
         {
           "source_id": "arxiv_cs_ai",
           "source_name": "arXiv cs.AI",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-          "url": "https://arxiv.org/abs/2612.11771",
+          "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+          "url": "https://arxiv.org/abs/2612.11759",
           "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
@@ -3632,10 +3552,49 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "从能力、成本和生态角度解读：The Statistical Complexity of Selective State-Space Models",
+      "source_event_ids": [
+        "d0cae1a4-bc84-5cc8-b5a9-52fe3097a6ba"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "arXiv:2612.11727v1 Announce Type: new Abstract: Selective state-space models (SSMs) such as Mamba-style recurrences a...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "产品更新",
+        "国际金融",
+        "论文研究"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "arXiv cs.LG"
+      ],
+      "source_types": [
+        "research"
+      ],
+      "signal_strength": 64.34,
+      "recommendation_reason": "标签：产品更新、国际金融、论文研究",
+      "reading_links": [
+        {
+          "source_id": "arxiv_cs_lg",
+          "source_name": "arXiv cs.LG",
+          "source_type": "research",
+          "source_role": "primary",
+          "original_title": "The Statistical Complexity of Selective State-Space Models",
+          "url": "https://arxiv.org/abs/2612.11727",
+          "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+          "link_label": "arXiv cs.LG",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "从能力、成本和生态角度解读：Perplexity builds and secures AI search with Codex and Daybreak",
       "source_event_ids": [
-        "7d2186b7-07cc-5049-99c9-b8ad4a176f11"
+        "956b0138-03be-5d63-8f9c-85c1c4f4dae5"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software wi...",
@@ -3670,10 +3629,10 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "从能力、成本和生态角度解读：Millennium expands access to OpenAI models and expertise",
       "source_event_ids": [
-        "182c00ad-49e9-59c8-b7be-4df85e6d6369"
+        "9f050fec-fc94-5dac-ae2a-19411d1e0282"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue worki...",
@@ -3709,49 +3668,49 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "从能力、成本和生态角度解读：Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "rank": 7,
+      "title": "从能力、成本和生态角度解读：Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
       "source_event_ids": [
-        "c5e32131-89f6-5aab-9553-50f6a746a095"
+        "25754cf5-f00b-5c47-ad3b-6b356f8c5762"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every inte...",
+      "why_today": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates,...",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
-        "模型发布",
         "智能体",
+        "编程工具",
         "论文研究"
       ],
       "source_count": 1,
       "source_names": [
-        "arXiv cs.CL"
+        "arXiv cs.AI"
       ],
       "source_types": [
         "research"
       ],
-      "signal_strength": 61.62,
-      "recommendation_reason": "标签：模型发布、智能体、论文研究",
+      "signal_strength": 60.94,
+      "recommendation_reason": "标签：智能体、编程工具、论文研究",
       "reading_links": [
         {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
+          "source_id": "arxiv_cs_ai",
+          "source_name": "arXiv cs.AI",
           "source_type": "research",
           "source_role": "primary",
-          "original_title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-          "url": "https://arxiv.org/abs/2612.11744",
+          "original_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+          "url": "https://arxiv.org/abs/2612.11771",
           "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
+          "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "从能力、成本和生态角度解读：How we contain Claude across products",
       "source_event_ids": [
-        "dc396c8e-e386-5512-bad8-169cec75a4d7"
+        "d833760d-8f5a-5d97-a8e9-d1ccff55d7a4"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "How we contain Claude across products",
@@ -3786,10 +3745,10 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "从能力、成本和生态角度解读：Gemini Build intelligent agents",
       "source_event_ids": [
-        "758323d1-8fe7-5d16-ae3b-5efc5d44a76e"
+        "6e65190a-3cfb-520a-9bb7-5ac7ab5299c2"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini Build intelligent agents",
@@ -3822,9 +3781,55 @@
           "display_order": 1
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "从能力、成本和生态角度解读：Gemini Omni Create anything from anything",
+      "source_event_ids": [
+        "02017f07-0bfc-5559-a82b-7f6ed20c3509"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "Gemini Omni Create anything from anything",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind Blog"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 62.26,
+      "recommendation_reason": "含官方来源；标签：官方消息",
+      "reading_links": [
+        {
+          "source_id": "google_deepmind_blog",
+          "source_name": "Google DeepMind Blog",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Gemini Omni Create anything from anything",
+          "url": "https://deepmind.google/models/gemini-omni/",
+          "published_at": null,
+          "link_label": "Google DeepMind Blog",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
     }
   ],
   "archive_entries": [
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-09T17:54:20.780136+00:00",
+      "selected_event_count": 60,
+      "event_count": 147,
+      "top10_count": 10,
+      "url": "archive/2026-12-10/",
+      "json_url": "archive/2026-12-10/daily-digest.json"
+    },
     {
       "date": "2026-12-09",
       "generated_at": "2026-12-09T11:22:46.388888+00:00",
