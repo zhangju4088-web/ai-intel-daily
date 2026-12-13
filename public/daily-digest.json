@@ -1,6 +1,6 @@
 {
-  "digest_date": "2026-12-13",
-  "generated_at": "2026-12-12T16:53:15.916803+00:00",
+  "digest_date": "2026-12-14",
+  "generated_at": "2026-12-13T19:01:58.843789+00:00",
   "generated_by": "intelhub-local-pipeline",
   "settings": {
     "per_source": 5,
@@ -10,20 +10,20 @@
     "summarize_with": "deepseek"
   },
   "stats": {
-    "fetched_candidate_count": 145,
-    "unique_candidate_count": 134,
-    "analysis_count": 134,
+    "fetched_candidate_count": 140,
+    "unique_candidate_count": 129,
+    "analysis_count": 129,
     "deepseek_analysis_count": 0,
-    "local_analysis_count": 134,
+    "local_analysis_count": 129,
     "extracted_text_count": 16,
     "extraction_error_count": 0,
-    "event_count": 133,
+    "event_count": 128,
     "selected_event_count": 60,
     "fetch_error_count": 4,
     "title_localized_count": 0,
-    "supporting_link_count": 0,
-    "multi_source_event_count": 0,
-    "tag_count": 12
+    "supporting_link_count": 2,
+    "multi_source_event_count": 2,
+    "tag_count": 13
   },
   "fetch_errors": [
     {
@@ -50,8 +50,8 @@
   "categories": {
     "大模型动态": [
       {
-        "id": "b72fdd87-c605-5998-9420-e4a07d09d9ea",
-        "event_date": "2026-12-13",
+        "id": "6d224c80-7e3c-534b-9d2d-b62750c6a232",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
         "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -103,8 +103,62 @@
         ]
       },
       {
-        "id": "bcdde08e-fb2a-5fd3-a8d9-9c55210bb8f9",
-        "event_date": "2026-12-13",
+        "id": "7e73a78b-faad-5353-a107-c96d7751ce25",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜How we contAIn Claude across p...",
+        "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+        "detailed_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Three types of risk, three components of defense How we contain Claude across products 01 Three types of risk, three components of defense 02 Patterns for containing agents 03 Trusting what the agent reads 04 Looking ahead 05 Summary Published May 25, 2026 Team Engineering Topics Safeguards Agents Claude Code Cybersecurity Jailbreaks Reward hacking See more... Related...",
+        "key_points": [
+          "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+          "Related articles Frontier Red Team Apr 9, 2026 Trustworthy agents in practice View more Twelve months ago, we'd have...",
+          "Today that level of access is routine, and Anthropic developers are more productive for it.",
+          "The risk of these deployments has two components: how likely a failure is, and how much damage one could do.",
+          "Progress on safeguards and model training has steadily driven down the first; the second—the theoretical blast radius..."
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：How we contain Claude across products",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 82.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息",
+          "智能体",
+          "编程工具",
+          "产品更新",
+          "政策监管",
+          "论文研究"
+        ],
+        "signal_strength": 66.76,
+        "reading_links": [
+          {
+            "source_id": "anthropic_engineering",
+            "source_name": "Anthropic Engineering",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "How we contain Claude across products",
+            "url": "https://www.anthropic.com/research/how-we-contain-claude",
+            "published_at": null,
+            "link_label": "Anthropic Engineering",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "c877a2b9-671c-5a73-9fa2-cfa52b8caec8",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing GPT‑6.3 Astra",
         "one_sentence_summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -126,7 +180,7 @@
         "topic_angle": "从能力、成本和生态角度解读：Introducing GPT‑6.3 Astra",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 87.0,
+        "priority_score": 81.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
@@ -134,7 +188,7 @@
           "产品更新",
           "论文研究"
         ],
-        "signal_strength": 70.16,
+        "signal_strength": 66.08,
         "reading_links": [
           {
             "source_id": "openai_news",
@@ -155,8 +209,8 @@
         ]
       },
       {
-        "id": "0ffebbe1-164a-5291-a227-0afb0eb4d521",
-        "event_date": "2026-12-13",
+        "id": "b890a7b1-0845-54d5-ba04-0f0246adc081",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜How Mozilla used GPT-6 Cyber t...",
         "one_sentence_summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass...",
@@ -178,7 +232,7 @@
         "topic_angle": "从能力、成本和生态角度解读：How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 84.0,
+        "priority_score": 81.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
@@ -187,7 +241,7 @@
           "产品更新",
           "商业化"
         ],
-        "signal_strength": 68.12,
+        "signal_strength": 66.08,
         "reading_links": [
           {
             "source_id": "openai_news",
@@ -208,154 +262,8 @@
         ]
       },
       {
-        "id": "70138610-64ac-5fc8-b93c-784a3226c86d",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Qwen-SVG: Unified Vision-Langu...",
-        "one_sentence_summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos captur...",
-        "detailed_summary": "[2612.15631] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.15631 (cs) [Submitted on 9 Dec 2026] Title: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Authors: Zekai Zhang , Yanran Zhang , Shengming Yin , Kun Yan , Xiao Xu , Dayiheng Liu , Bo Zheng , Chenfei Wu View a PDF of...",
-        "key_points": [
-          "[2612.15631] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Skip to main content Sea...",
-          "Of these representations, only language has explicit semantics at the level of words and phrases.",
-          "Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align...",
-          "To bridge this semantic gap in different representations, we propose executable code as a shared representation.",
-          "Its elements specify what to render and expose the parameters that control the result."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 83.0,
-        "confidence": 0.55,
-        "tags": [
-          "编程工具",
-          "论文研究"
-        ],
-        "signal_strength": 59.44,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_ai",
-            "source_name": "arXiv cs.AI",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-            "url": "https://arxiv.org/abs/2612.15631",
-            "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "190106f8-0877-5ec3-8d9a-51cad48cf8c9",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜How we contAIn Claude across p...",
-        "one_sentence_summary": "How we contain Claude across products",
-        "detailed_summary": "How we contain Claude across products",
-        "key_points": [
-          "How we contain Claude across products"
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：How we contain Claude across products",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 82.0,
-        "confidence": 0.55,
-        "tags": [
-          "官方消息",
-          "产品更新"
-        ],
-        "signal_strength": 63.76,
-        "reading_links": [
-          {
-            "source_id": "anthropic_engineering",
-            "source_name": "Anthropic Engineering",
-            "source_type": "official",
-            "source_role": "primary",
-            "original_title": "How we contain Claude across products",
-            "url": "https://www.anthropic.com/research/how-we-contain-claude",
-            "published_at": null,
-            "link_label": "Anthropic Engineering",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "official"
-        ]
-      },
-      {
-        "id": "a5b974d0-819d-57b1-b2f6-d708f8d3bb12",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜ChEBI2Logic: Natural Language...",
-        "one_sentence_summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Inter...",
-        "detailed_summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses...",
-        "key_points": [
-          "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Inter...",
-          "We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in...",
-          "ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical d...",
-          "As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP with gringo syntax.",
-          "The result is a classification system that is by design modular (auxiliary predicates are automatically generated and..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 81.0,
-        "confidence": 0.55,
-        "tags": [
-          "国际金融",
-          "论文研究"
-        ],
-        "signal_strength": 58.08,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_ai",
-            "source_name": "arXiv cs.AI",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-            "url": "https://arxiv.org/abs/2612.15625",
-            "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-            "link_label": "arXiv cs.AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "3f917495-6a9a-5372-a759-80cadc43efe7",
-        "event_date": "2026-12-13",
+        "id": "5a9546eb-569d-5c01-bb64-8000c34865c1",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini models",
         "one_sentence_summary": "Gemini models",
@@ -399,8 +307,8 @@
         ]
       },
       {
-        "id": "cdf05a10-c184-5a6a-ab69-dcb2c4b2a250",
-        "event_date": "2026-12-13",
+        "id": "38447d69-4fef-59c5-ab27-88706c7cc37c",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "Joint statement from Anthropic and O...",
         "one_sentence_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
@@ -446,145 +354,8 @@
         ]
       },
       {
-        "id": "75cc09c2-164c-5e5d-918c-1ce31fd8aad6",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Investing in San Francisco",
-        "one_sentence_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing...",
-        "detailed_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-        "key_points": [
-          "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
-          "The goal is to help stalled housing projects in San Francisco break ground."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Investing in San Francisco",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 67.0,
-        "confidence": 0.55,
-        "tags": [
-          "官方消息"
-        ],
-        "signal_strength": 52.06,
-        "reading_links": [
-          {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
-            "source_type": "official",
-            "source_role": "primary",
-            "original_title": "Investing in San Francisco",
-            "url": "https://openai.com/index/investing-in-san-francisco-housing",
-            "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
-            "link_label": "OpenAI News",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "official"
-        ]
-      },
-      {
-        "id": "b91160d4-d569-5b7a-b84c-a07d5ceb10ec",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Honoring human rights defenders",
-        "one_sentence_summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account,...",
-        "detailed_summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-        "key_points": [
-          "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
-          "Learn how to secure your account, manage data, and report concerns."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Honoring human rights defenders",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 67.0,
-        "confidence": 0.55,
-        "tags": [
-          "官方消息"
-        ],
-        "signal_strength": 52.06,
-        "reading_links": [
-          {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
-            "source_type": "official",
-            "source_role": "primary",
-            "original_title": "Honoring human rights defenders",
-            "url": "https://openai.com/index/honoring-human-rights-defenders",
-            "published_at": "Thu, 10 Dec 2026 14:00:00 GMT",
-            "link_label": "OpenAI News",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "official"
-        ]
-      },
-      {
-        "id": "642e20fd-6243-5ceb-accd-df220541f9e6",
-        "event_date": "2026-12-13",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Additional privacy information...",
-        "one_sentence_summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Au...",
-        "detailed_summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-        "key_points": [
-          "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Au..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Additional privacy information for Australian users",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 67.0,
-        "confidence": 0.55,
-        "tags": [
-          "官方消息"
-        ],
-        "signal_strength": 52.06,
-        "reading_links": [
-          {
-            "source_id": "openai_news",
-            "source_name": "OpenAI News",
-            "source_type": "official",
-            "source_role": "primary",
-            "original_title": "Additional privacy information for Australian users",
-            "url": "https://openai.com/policies/au-privacy-information",
-            "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
-            "link_label": "OpenAI News",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "official"
-        ]
-      },
-      {
-        "id": "913f5b02-c6b7-5bc9-9919-9646c5f8309b",
-        "event_date": "2026-12-13",
+        "id": "79f89b8b-7e9f-567e-bc71-85160b40d8b7",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Announcements",
         "one_sentence_summary": "Announcements",
@@ -628,8 +399,8 @@
         ]
       },
       {
-        "id": "b89041e4-322d-5552-a6a4-99eb948f66a1",
-        "event_date": "2026-12-13",
+        "id": "a0d9fd41-762d-52cc-a586-47ff2f420ebd",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Scaling laws",
         "one_sentence_summary": "Scaling laws",
@@ -673,8 +444,8 @@
         ]
       },
       {
-        "id": "5729f997-8e43-5d5e-b649-a6d23260f34b",
-        "event_date": "2026-12-13",
+        "id": "2799bea5-4df6-55ce-9735-c55330d95b06",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Measuring model capabilities f...",
         "one_sentence_summary": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weig...",
@@ -718,8 +489,8 @@
         ]
       },
       {
-        "id": "ccd45810-e134-5732-a277-e38c577be28b",
-        "event_date": "2026-12-13",
+        "id": "5afcc781-fac4-55d2-91c9-3eb765aef7bf",
+        "event_date": "2026-12-14",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Migrating our Messages API to...",
         "one_sentence_summary": "Migrating our Messages API to Rust",
@@ -761,53 +532,44 @@
         "source_types": [
           "official"
         ]
-      }
-    ],
-    "AI行业资讯": [
+      },
       {
-        "id": "77f19475-e5a4-5aa3-af04-27fbf91cf909",
-        "event_date": "2026-12-13",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Into the Omniverse: How Devel...",
-        "one_sentence_summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c...",
-        "detailed_summary": "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements. December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video....",
+        "id": "9df88d9b-8676-5925-98b5-bc5ee5d591be",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜The components of agent memory",
+        "one_sentence_summary": "The components of agent memory",
+        "detailed_summary": "The components of agent memory",
         "key_points": [
-          "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse:...",
-          "December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied!",
-          "Your browser doesn't support HTML5 video.",
-          "Here is a link to the video instead.",
-          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c..."
+          "The components of agent memory"
         ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
           "technology": "需结合原文判断技术路线和能力边界。",
           "business": "可关注对企业采购、产品竞争和商业模式的影响。",
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "topic_angle": "从能力、成本和生态角度解读：The components of agent memory",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 69.0,
+        "priority_score": 65.0,
         "confidence": 0.55,
         "tags": [
           "官方消息",
-          "智能体",
-          "编程工具",
-          "产品更新",
-          "算力芯片"
+          "智能体"
         ],
-        "signal_strength": 57.92,
+        "signal_strength": 52.2,
         "reading_links": [
           {
-            "source_id": "nvidia_blog",
-            "source_name": "NVIDIA Blog",
+            "source_id": "anthropic_engineering",
+            "source_name": "Anthropic Engineering",
             "source_type": "official",
             "source_role": "primary",
-            "original_title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-            "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-            "published_at": "Thu, 10 Dec 2026 17:00:35 +0000",
-            "link_label": "NVIDIA Blog",
+            "original_title": "The components of agent memory",
+            "url": "https://www.anthropic.com/research/components-of-agent-memory",
+            "published_at": null,
+            "link_label": "Anthropic Engineering",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -818,8 +580,192 @@
         ]
       },
       {
-        "id": "98b7534e-be45-5d36-b956-5998b829b2f4",
-        "event_date": "2026-12-13",
+        "id": "578cd653-cb53-58ea-bcb5-f827e38767ef",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Redesigning source control at...",
+        "one_sentence_summary": "Redesigning source control at Anthropic",
+        "detailed_summary": "Redesigning source control at Anthropic",
+        "key_points": [
+          "Redesigning source control at Anthropic"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Redesigning source control at Anthropic",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.7,
+        "reading_links": [
+          {
+            "source_id": "anthropic_engineering",
+            "source_name": "Anthropic Engineering",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Redesigning source control at Anthropic",
+            "url": "https://www.anthropic.com/research/redesigning-source-control",
+            "published_at": null,
+            "link_label": "Anthropic Engineering",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "d6477b7b-f9de-596d-85ce-cea139a1e45f",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Building strong safety evaluat...",
+        "one_sentence_summary": "Building strong safety evaluations",
+        "detailed_summary": "Building strong safety evaluations",
+        "key_points": [
+          "Building strong safety evaluations"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Building strong safety evaluations",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息",
+          "融资并购"
+        ],
+        "signal_strength": 52.2,
+        "reading_links": [
+          {
+            "source_id": "anthropic_engineering",
+            "source_name": "Anthropic Engineering",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Building strong safety evaluations",
+            "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+            "published_at": null,
+            "link_label": "Anthropic Engineering",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "5cd4f083-86c1-5af0-b739-210ee59d7e10",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Google DeepMind",
+        "one_sentence_summary": "Google DeepMind",
+        "detailed_summary": "Google DeepMind",
+        "key_points": [
+          "Google DeepMind"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Google DeepMind",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 64.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.02,
+        "reading_links": [
+          {
+            "source_id": "google_ai_blog",
+            "source_name": "Google AI Blog",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Google DeepMind",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
+            "published_at": null,
+            "link_label": "Google AI Blog",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "e55a45c8-f37d-56d0-ac5e-8e9f1992522c",
+        "event_date": "2026-12-14",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜FEATURED",
+        "one_sentence_summary": "FEATURED",
+        "detailed_summary": "FEATURED",
+        "key_points": [
+          "FEATURED"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：FEATURED",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 64.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息",
+          "产品更新"
+        ],
+        "signal_strength": 51.52,
+        "reading_links": [
+          {
+            "source_id": "meta_ai_blog",
+            "source_name": "Meta AI Blog",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "FEATURED",
+            "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+            "published_at": null,
+            "link_label": "Meta AI Blog",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      }
+    ],
+    "AI行业资讯": [
+      {
+        "id": "c6bb4019-f00d-55ae-b750-4eb545963516",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "Qwen-SVG离大谱，连声音都能Coding了",
         "one_sentence_summary": "Qwen-SVG离大谱，连声音都能Coding了 – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 < img id=\"wx_img\" src=\"https://www.qbitai.com/wp-c...",
@@ -867,8 +813,8 @@
         ]
       },
       {
-        "id": "b06c7bbe-4bce-594c-8249-2a66ae675bfa",
-        "event_date": "2026-12-13",
+        "id": "417466d6-e75c-518d-9615-035a702cc534",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Microsoft On The Issues",
         "one_sentence_summary": "Microsoft On the Issues - News and perspectives on legal, public policy and citizenship topics Skip to content Micros...",
@@ -919,8 +865,8 @@
         ]
       },
       {
-        "id": "00296a9a-ec56-5275-a75d-715a9d98e716",
-        "event_date": "2026-12-13",
+        "id": "18b3cf55-2821-58d6-a0f3-1e29e2543325",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "Perplexity Computer Runs on NVIDIA A...",
         "one_sentence_summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accel...",
@@ -972,14 +918,18 @@
         ]
       },
       {
-        "id": "b2aaa52d-8ea8-51fd-9890-e108789a9eb3",
-        "event_date": "2026-12-13",
+        "id": "1e619613-c4f8-55b8-b824-91fa5636dd4c",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Jensen Huang was unsure if he...",
-        "one_sentence_summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-        "detailed_summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "ai_title": "AI行业资讯｜Into the Omniverse: How Devel...",
+        "one_sentence_summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c...",
+        "detailed_summary": "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements. December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video....",
         "key_points": [
-          "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+          "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse:...",
+          "December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied!",
+          "Your browser doesn't support HTML5 video.",
+          "Here is a link to the video instead.",
+          "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -988,38 +938,41 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "topic_angle": "从商业化和产业竞争角度解读：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 63.5,
+        "priority_score": 62.0,
         "confidence": 0.55,
         "tags": [
+          "官方消息",
+          "智能体",
+          "编程工具",
           "产品更新",
           "算力芯片"
         ],
-        "signal_strength": 46.18,
+        "signal_strength": 53.16,
         "reading_links": [
           {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
+            "source_id": "nvidia_blog",
+            "source_name": "NVIDIA Blog",
+            "source_type": "official",
             "source_role": "primary",
-            "original_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-            "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 11 Dec 2026 21:49:15 GMT",
-            "link_label": "BBC Technology",
+            "original_title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+            "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+            "published_at": "Thu, 10 Dec 2026 17:00:35 +0000",
+            "link_label": "NVIDIA Blog",
             "is_primary_reading_link": true,
             "display_order": 1
           }
         ],
         "source_count": 1,
         "source_types": [
-          "media"
+          "official"
         ]
       },
       {
-        "id": "f9884746-1899-5076-a7c9-75f9c24b7258",
-        "event_date": "2026-12-13",
+        "id": "8726f7fb-b966-5147-83c9-7d544fcedb19",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜American Manufacturing Needs...",
         "one_sentence_summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulati...",
@@ -1067,8 +1020,8 @@
         ]
       },
       {
-        "id": "8862668d-79f2-5d89-a541-e597819eb28b",
-        "event_date": "2026-12-13",
+        "id": "215114b8-50f0-5045-8f32-13d13112cee4",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA Open Models Invite Res...",
         "one_sentence_summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world...",
@@ -1117,8 +1070,97 @@
         ]
       },
       {
-        "id": "c3a1eec5-1759-520c-8963-1ad6d08663cb",
-        "event_date": "2026-12-13",
+        "id": "229c3a8c-12c3-5c0b-9596-6f0da4fcbf4d",
+        "event_date": "2026-12-14",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Google may have paused its wo...",
+        "one_sentence_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "detailed_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "key_points": [
+          "The news is ostensibly unrelated to accusations about Mercor's business in China."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Google may have paused its work with data labeling startup Mercor",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 61.5,
+        "confidence": 0.55,
+        "tags": [],
+        "signal_strength": 41.82,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Google may have paused its work with data labeling startup Mercor",
+            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+            "published_at": "Sat, 12 Dec 2026 20:50:56 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "415c8deb-c9ef-5f8a-b353-861382b2870c",
+        "event_date": "2026-12-14",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Jensen Huang was unsure if he...",
+        "one_sentence_summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "detailed_summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "key_points": [
+          "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 60.5,
+        "confidence": 0.55,
+        "tags": [
+          "产品更新",
+          "算力芯片"
+        ],
+        "signal_strength": 44.14,
+        "reading_links": [
+          {
+            "source_id": "bbc_technology",
+            "source_name": "BBC Technology",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+            "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 11 Dec 2026 21:49:15 GMT",
+            "link_label": "BBC Technology",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "dbf1078f-7321-51d4-9c2d-aa3f46c7168e",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA’s Gilad ShAIner: The N...",
         "one_sentence_summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligenc...",
@@ -1164,16 +1206,14 @@
         ]
       },
       {
-        "id": "b5f0d158-6607-5777-8713-32bd9286a030",
-        "event_date": "2026-12-13",
+        "id": "6458cf2e-444e-5560-90ac-879ea720f22d",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Jensen Huang had another bad...",
-        "one_sentence_summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just no...",
-        "detailed_summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+        "ai_title": "AI行业资讯｜Ex-OpenAI and Anthropic safet...",
+        "one_sentence_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing conc...",
+        "detailed_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
         "key_points": [
-          "\"I don't know if it's criminal activity or just incredible negligence,\" Rep.",
-          "Pat Fallon told reporters.",
-          "\"It's just nothing good.\""
+          "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing conc..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1182,22 +1222,22 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Jensen Huang had another bad day in Congress",
+        "topic_angle": "从商业化和产业竞争角度解读：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 58.5,
+        "priority_score": 58.0,
         "confidence": 0.55,
         "tags": [],
-        "signal_strength": 39.78,
+        "signal_strength": 39.44,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Jensen Huang had another bad day in Congress",
-            "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-            "published_at": "Fri, 11 Dec 2026 15:59:27 +0000",
+            "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+            "published_at": "Sat, 12 Dec 2026 18:00:00 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1209,15 +1249,14 @@
         ]
       },
       {
-        "id": "ad9761e9-9712-5dd5-bf19-b76bc20cad18",
-        "event_date": "2026-12-13",
+        "id": "2477b676-2f57-54d1-bfcf-aac25d886ae6",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜SpaceX is building a 64-foot...",
-        "one_sentence_summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will f...",
-        "detailed_summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "ai_title": "AI行业资讯｜There’s more to the AI viking...",
+        "one_sentence_summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "detailed_summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
         "key_points": [
-          "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.",
-          "Maybe a wall will fix things?"
+          "These videos echo Viking-inspired imagery that lingers around far-right political movements."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1226,13 +1265,56 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "topic_angle": "从商业化和产业竞争角度解读：There’s more to the AI viking slop that’s circulating the internet",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.0,
+        "confidence": 0.55,
+        "tags": [],
+        "signal_strength": 38.76,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "There’s more to the AI viking slop that’s circulating the internet",
+            "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+            "published_at": "Sun, 13 Dec 2026 16:00:00 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "ea8b9e1c-1942-5626-8a84-415824f4a036",
+        "event_date": "2026-12-14",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Researchers found that video...",
+        "one_sentence_summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "detailed_summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "key_points": [
+          "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Researchers found that video games like Tetris can hinder AI cyberattacks",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 57.0,
         "confidence": 0.55,
         "tags": [
-          "算力芯片"
+          "论文研究"
         ],
         "signal_strength": 40.26,
         "reading_links": [
@@ -1241,9 +1323,9 @@
             "source_name": "TechCrunch AI",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "published_at": "Fri, 11 Dec 2026 20:57:05 +0000",
+            "original_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "published_at": "Sun, 13 Dec 2026 15:00:00 +0000",
             "link_label": "TechCrunch AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1255,8 +1337,100 @@
         ]
       },
       {
-        "id": "8235ef1f-425e-55f9-bdc8-0bef8ccce0bc",
-        "event_date": "2026-12-13",
+        "id": "57ceb7a3-2437-5bd9-895b-cd4a59094d47",
+        "event_date": "2026-12-14",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜OpenAI reportedly sees major...",
+        "one_sentence_summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "detailed_summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "key_points": [
+          "OpenAI reportedly missed most of its revenue targets in November."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：OpenAI reportedly sees major revenue slowdown",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.0,
+        "confidence": 0.55,
+        "tags": [
+          "商业化"
+        ],
+        "signal_strength": 40.26,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "OpenAI reportedly sees major revenue slowdown",
+            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+            "published_at": "Sat, 12 Dec 2026 17:27:55 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "1f3fc8ea-73fa-55e7-8953-53b4ddb78882",
+        "event_date": "2026-12-14",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜Nearly every scenario in Anth...",
+        "one_sentence_summary": "<p>Article URL: <a href=\"https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosio...",
+        "detailed_summary": "<p>Article URL: <a href=\"https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/\">https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879445\">https://news.ycombinator.com/item?id=50879445</a></p> <p>Points: 2</p> <p># Comments: 0</p>",
+        "key_points": [
+          "<p>Article URL: <a href=\"https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosio..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": false,
+        "priority_score": 54.0,
+        "confidence": 0.55,
+        "tags": [
+          "社区讨论",
+          "编程工具",
+          "论文研究"
+        ],
+        "signal_strength": 45.22,
+        "reading_links": [
+          {
+            "source_id": "hackernews_ai",
+            "source_name": "Hacker News AI",
+            "source_type": "social",
+            "source_role": "primary",
+            "original_title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+            "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+            "published_at": "Sun, 13 Dec 2026 18:24:28 +0000",
+            "link_label": "Hacker News AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "social"
+        ]
+      },
+      {
+        "id": "3a639453-41b5-5531-b84f-5b93b19f4c26",
+        "event_date": "2026-12-14",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜RyanAIr and Jet2 hit by data...",
         "one_sentence_summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited pers...",
@@ -1273,11 +1447,11 @@
         },
         "topic_angle": "从商业化和产业竞争角度解读：Ryanair and Jet2 hit by data breach on 575,000 passengers",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
+        "recommended": false,
+        "priority_score": 51.0,
         "confidence": 0.55,
         "tags": [],
-        "signal_strength": 38.08,
+        "signal_strength": 34.68,
         "reading_links": [
           {
             "source_id": "bbc_technology",
@@ -1296,201 +1470,20 @@
         "source_types": [
           "media"
         ]
-      },
-      {
-        "id": "59c26896-c94e-5525-814a-8895d0c5e7f9",
-        "event_date": "2026-12-13",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Zoox co-founder’s newest proj...",
-        "one_sentence_summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates deliver...",
-        "detailed_summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-        "key_points": [
-          "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates deliver..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 55.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 37.4,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-            "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-            "published_at": "Sat, 12 Dec 2026 00:11:21 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "973160bf-63cf-5a53-b647-8fec14e9dbb0",
-        "event_date": "2026-12-13",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Harry, Meghan and ex-PMs' pas...",
-        "one_sentence_summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allow...",
-        "detailed_summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-        "key_points": [
-          "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allow..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": false,
-        "priority_score": 54.0,
-        "confidence": 0.55,
-        "tags": [
-          "产品更新",
-          "论文研究"
-        ],
-        "signal_strength": 39.72,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 11 Dec 2026 20:56:01 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "8df3e3a5-c6d8-53bd-9477-506575c74819",
-        "event_date": "2026-12-13",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜SpaceX-inspired heat pump sta...",
-        "one_sentence_summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 1...",
-        "detailed_summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-        "key_points": [
-          "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 1..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": false,
-        "priority_score": 52.0,
-        "confidence": 0.55,
-        "tags": [
-          "算力芯片"
-        ],
-        "signal_strength": 36.86,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-            "published_at": "Fri, 11 Dec 2026 16:10:27 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "ed9f07c9-0d6d-54c6-8175-3ddca97c2539",
-        "event_date": "2026-12-13",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Sex, drugs, and security clea...",
-        "one_sentence_summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional life...",
-        "detailed_summary": "officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-        "key_points": [
-          "officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyle..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": false,
-        "priority_score": 52.0,
-        "confidence": 0.55,
-        "tags": [
-          "论文研究"
-        ],
-        "signal_strength": 36.86,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-            "published_at": "Fri, 11 Dec 2026 16:05:06 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
       }
     ],
     "国际形势影响": [
       {
-        "id": "ee251876-a2d8-5f0e-9e66-45f3bdd824b2",
-        "event_date": "2026-12-13",
+        "id": "228c1ee9-af7e-50be-8075-96249a43c6b9",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜US lawmakers give Trump great...",
-        "one_sentence_summary": "A provision added to a funding bill could allow the US president to reshape copyright policy in favour of AI companies.",
-        "detailed_summary": "US lawmakers give Trump greater control over copyright office | Technology News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation...",
+        "ai_title": "国际形势影响｜Republicans win final two sea...",
+        "one_sentence_summary": "Republicans have secured the final congressional runoffs.",
+        "detailed_summary": "Republicans win final two seats in US Congress | Newsfeed | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation menu US-Israel war on...",
         "key_points": [
-          "US lawmakers give Trump greater control over copyright office | Technology News | Al Jazeera Skip links Skip to Conte...",
-          "Trump-Xi-Putin summit: Key takeaways Can Trump find a way to work with Democrats?",
-          "News | Technology US lawmakers give Trump greater control over copyright office A provision added to a funding bill c...",
-          "Listen (3 mins) Save Share US lawmakers give Trump greater control over copyright office on social media Share Add Al...",
-          "The Republican-led chamber wrapped the legislation into a stopgap funding measure , which passed on Friday with signi..."
+          "Republicans win final two seats in US Congress | Newsfeed | Al Jazeera Skip links Skip to Content Live Sign up Naviga...",
+          "Published On 13 Dec 2026 13 Dec 2026 Save Share Republicans win final two seats in US Congress on social media Share...",
+          "Video Duration 01 minutes 52 seconds 01:52 Lapid says Gaza suffering contributes nothing to Israel’s security Video D..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1499,49 +1492,60 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：US lawmakers give Trump greater control over copyright office",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Republicans win final two seats in US Congress",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 58.0,
+        "priority_score": 62.5,
         "confidence": 0.55,
         "tags": [
           "产品更新",
-          "融资并购",
-          "政策监管"
+          "地缘影响"
         ],
-        "signal_strength": 43.94,
+        "signal_strength": 53.0,
         "reading_links": [
           {
             "source_id": "aljazeera_all",
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "US lawmakers give Trump greater control over copyright office",
-            "url": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office?traffic_source=rss",
-            "published_at": "Sat, 12 Dec 2026 16:04:26 +0000",
+            "original_title": "Republicans win final two seats in US Congress",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 17:29:40 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
+          },
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "related",
+            "original_title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+            "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 11:33:40 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": false,
+            "display_order": 2
           }
         ],
-        "source_count": 1,
+        "source_count": 2,
         "source_types": [
           "media"
         ]
       },
       {
-        "id": "ea503dbf-ccd9-5fa9-a4c0-a5bc302e4375",
-        "event_date": "2026-12-13",
+        "id": "d486ed7d-035e-501f-86d5-fe2a53faef77",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜'It's a catastrophe': Moment...",
-        "one_sentence_summary": "A number of people are dead and hundreds injured, local officials say.",
-        "detailed_summary": "Video shows moment blast rips through Serbia explosives factory - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia Au...",
+        "ai_title": "国际形势影响｜Smoke rises from site of Serb...",
+        "one_sentence_summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+        "detailed_summary": "Smoke rises from site of Serbia blast as cause remains unclear - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia Aus...",
         "key_points": [
-          "Video shows moment blast rips through Serbia explosives factory - BBC News BBC Homepage Skip to content Accessibility...",
-          "Thousands of residents in the town of Baric, south-west of the capital, have been urged to evacuate from their homes...",
-          "A senior official at Serbia's interior ministry says \"a very large part of the town\" has been damaged following the b...",
-          "Follow this story live Subsection Europe Published 5 hours ago Share close panel Share page Copy link About sharing R...",
-          "Video, 00:01:06 'It's a catastrophe': Moment blast rips through Serbia explosives factory Subsection Europe Published..."
+          "Smoke rises from site of Serbia blast as cause remains unclear - BBC News BBC Homepage Skip to content Accessibility...",
+          "The cause of the explosion has not yet been determined, but Serbia's acting defence minister said he has not ruled ou...",
+          "The country's security council is set to meet later on Sunday while residents have not yet been allowed to return to...",
+          "The BBC's Europe correspondent Nick Beake reports from near the scene.",
+          "More on this story."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1550,7 +1554,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Smoke rises from site of Serbia blast as cause remains unclear",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 57.0,
@@ -1565,9 +1569,9 @@
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-            "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Sat, 12 Dec 2026 11:33:13 GMT",
+            "original_title": "Smoke rises from site of Serbia blast as cause remains unclear",
+            "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 10:38:08 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1579,18 +1583,18 @@
         ]
       },
       {
-        "id": "1b8480fc-e2ca-5eeb-a01f-4fc46e508413",
-        "event_date": "2026-12-13",
+        "id": "72d3e94c-8f34-59f6-9654-cd804e77bc46",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Serbia explosion survivors de...",
-        "one_sentence_summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official...",
-        "detailed_summary": "Serbia explosion: Survivors describe waking to screams and blasts rocking homes - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Worl...",
+        "ai_title": "国际形势影响｜Republicans win last two Hous...",
+        "one_sentence_summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+        "detailed_summary": "Republicans win last two House seats of midterms following Louisiana runoffs - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & Ca...",
         "key_points": [
-          "Serbia explosion: Survivors describe waking to screams and blasts rocking homes - BBC News BBC Homepage Skip to conte...",
-          "A witness has told the BBC how he survived blasts from a nearby explosives factory in Serbia that have killed at leas...",
-          "Vukašin Djurovic, who lives near Belgrade, said he initially thought there had been an earthquake before another blas...",
-          "When he called his grandmother, who lives in Barič, the town where the explosions happened, to check she was safe, sh...",
-          "Image caption, Vukašin Djurovic lives in the nearby town of Obrenovac Live updates on Serbia explosions The massive b..."
+          "Republicans win last two House seats of midterms following Louisiana runoffs - BBC News BBC Homepage Skip to content...",
+          "Gabe Firment and Blake Miguez were both elected to the House on Saturday, in a runoff which was triggered after no ca...",
+          "The Democrats had already secured control of the House following the national vote, with Saturday's result leaving th...",
+          "President Donald Trump congratulated both candidates in a post on Truth Social, saying they would be \"fantastic membe...",
+          "The Democratic Party's win was the largest majority victory in the US House of Representatives since 1992."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1599,103 +1603,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Serbia explosion survivors describe waking to screams and blasts rocking homes",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "产品更新",
-          "地缘影响"
-        ],
-        "signal_strength": 41.76,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-            "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Sat, 12 Dec 2026 16:46:40 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "16fab416-0fae-54a0-827f-26c0588538c7",
-        "event_date": "2026-12-13",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Gaza doctors save baby delive...",
-        "one_sentence_summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eis...",
-        "detailed_summary": "Gaza doctors save baby delivered from mother killed in Israeli air strike - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Afri...",
-        "key_points": [
-          "Gaza doctors save baby delivered from mother killed in Israeli air strike - BBC News BBC Homepage Skip to content Acc...",
-          "A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency...",
-          "Her husband, 38-year-old Tawfiq Abu Musa, was also killed.",
-          "He is believed to have been the target of the attack.",
-          "It comes as Israel has launched a series of strikes across Gaza on Gadi Eisenkot's first two full days as Israeli pri..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "模型发布",
-          "地缘影响"
-        ],
-        "signal_strength": 41.76,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-            "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Sat, 12 Dec 2026 12:44:39 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "12cccdcf-6e57-597e-a6f2-132d1b2e8f3f",
-        "event_date": "2026-12-13",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Belgium's prime minister resi...",
-        "one_sentence_summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-        "detailed_summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-        "key_points": [
-          "Bart De Wever quits after months of failed negotiations over the country's budget."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Belgium's prime minister resigns after failed budget negotiations",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Republicans win last two House seats of midterms following Louisiana runoffs",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 57.0,
@@ -1703,125 +1611,50 @@
         "tags": [
           "地缘影响"
         ],
-        "signal_strength": 40.26,
+        "signal_strength": 47.76,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Belgium's prime minister resigns after failed budget negotiations",
-            "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Sat, 12 Dec 2026 16:41:05 GMT",
+            "original_title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+            "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 11:33:40 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "d7abbe4e-eeb1-5162-b57b-c10b6cfa60a4",
-        "event_date": "2026-12-13",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Ex-Catalan president renews i...",
-        "one_sentence_summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum...",
-        "detailed_summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-        "key_points": [
-          "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Ex-Catalan president renews independence call after returning to Spain from exile",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 40.26,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-            "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-            "published_at": "Sat, 12 Dec 2026 13:56:31 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "fb492a86-8110-521f-8dc9-113910074500",
-        "event_date": "2026-12-13",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Four killed in drone attack o...",
-        "one_sentence_summary": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
-        "detailed_summary": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
-        "key_points": [
-          "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 56.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 39.58,
-        "reading_links": [
+          },
           {
             "source_id": "aljazeera_all",
             "source_name": "Al Jazeera",
             "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-            "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-            "published_at": "Sat, 12 Dec 2026 16:27:37 +0000",
+            "source_role": "related",
+            "original_title": "Republicans win final two seats in US Congress",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 17:29:40 +0000",
             "link_label": "Al Jazeera",
-            "is_primary_reading_link": true,
-            "display_order": 1
+            "is_primary_reading_link": false,
+            "display_order": 2
           }
         ],
-        "source_count": 1,
+        "source_count": 2,
         "source_types": [
           "media"
         ]
       },
       {
-        "id": "23022efa-e2d6-5df7-b267-960978fbc3f4",
-        "event_date": "2026-12-13",
+        "id": "f9e96e0f-be33-5f69-9bf8-02627c0f078e",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Arsenal vs Bournemouth: Premi...",
-        "one_sentence_summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
-        "detailed_summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
+        "ai_title": "国际形势影响｜AId pours in for survivors of...",
+        "one_sentence_summary": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+        "detailed_summary": "Aid pours in for survivors of Serbia’s deadly factory blasts | Manufacturing | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation men...",
         "key_points": [
-          "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates."
+          "Aid pours in for survivors of Serbia’s deadly factory blasts | Manufacturing | Al Jazeera Skip links Skip to Content...",
+          "Al Jazeera’s Aksel Zaimovic reports from Baric, where donations are piling up as displaced residents face an uncertai...",
+          "Published On 13 Dec 2026 13 Dec 2026 Save Share Aid pours in for survivors of Serbia’s deadly factory blasts on socia...",
+          "Video Duration 01 minutes 52 seconds 01:52 Lapid says Gaza suffering contributes nothing to Israel’s security Video D..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1830,13 +1663,13 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Aid pours in for survivors of Serbia’s deadly factory blasts",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
         "confidence": 0.55,
         "tags": [
-          "国际金融",
+          "产品更新",
           "地缘影响"
         ],
         "signal_strength": 41.08,
@@ -1846,9 +1679,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
-            "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
-            "published_at": "Sat, 12 Dec 2026 16:19:13 +0000",
+            "original_title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 18:21:32 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1860,14 +1693,14 @@
         ]
       },
       {
-        "id": "1bea2ad2-3cbb-5f71-85d9-8b3278850d73",
-        "event_date": "2026-12-13",
+        "id": "4f1b6128-625d-52c3-af77-c2badc6c0bbc",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Fans mourn Punch, the lonely...",
-        "one_sentence_summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
-        "detailed_summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+        "ai_title": "国际形势影响｜Somalia relaunches national A...",
+        "one_sentence_summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
+        "detailed_summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
         "key_points": [
-          "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch."
+          "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1876,7 +1709,53 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Somalia relaunches national airline after 35-year absence from the skies",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 56.0,
+        "confidence": 0.55,
+        "tags": [
+          "模型发布",
+          "地缘影响"
+        ],
+        "signal_strength": 41.08,
+        "reading_links": [
+          {
+            "source_id": "aljazeera_all",
+            "source_name": "Al Jazeera",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Somalia relaunches national airline after 35-year absence from the skies",
+            "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 16:58:28 +0000",
+            "link_label": "Al Jazeera",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "31c1dfb4-9372-5cb8-9fae-3e032976ff00",
+        "event_date": "2026-12-14",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜India and Canada strike landm...",
+        "one_sentence_summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+        "detailed_summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+        "key_points": [
+          "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：India and Canada strike landmark trade deal after years of tensions",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1891,9 +1770,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-            "published_at": "Sat, 12 Dec 2026 16:10:54 +0000",
+            "original_title": "India and Canada strike landmark trade deal after years of tensions",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 16:55:58 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1905,14 +1784,14 @@
         ]
       },
       {
-        "id": "7be45b6e-0e61-5d4c-8283-dfd23ae8d73a",
-        "event_date": "2026-12-13",
+        "id": "224004c6-f4ff-511a-af2e-472c5a8fb160",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Serbia factory blast: What we...",
-        "one_sentence_summary": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
-        "detailed_summary": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+        "ai_title": "国际形势影响｜France’s Greens vote to back...",
+        "one_sentence_summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+        "detailed_summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
         "key_points": [
-          "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility."
+          "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1921,7 +1800,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Serbia factory blast: What we know about the disaster and its implications",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：France’s Greens vote to back Melenchon for president",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1936,9 +1815,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Serbia factory blast: What we know about the disaster and its implications",
-            "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
-            "published_at": "Sat, 12 Dec 2026 16:09:54 +0000",
+            "original_title": "France’s Greens vote to back Melenchon for president",
+            "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+            "published_at": "Sun, 13 Dec 2026 16:47:06 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1950,8 +1829,143 @@
         ]
       },
       {
-        "id": "7f64fff7-cc2b-5a6e-8a1a-2321a70c188f",
-        "event_date": "2026-12-13",
+        "id": "75f7dabc-18a8-5a98-b6b7-14f8b6f65ba8",
+        "event_date": "2026-12-14",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜What we know about the deadly...",
+        "one_sentence_summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and i...",
+        "detailed_summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+        "key_points": [
+          "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and i..."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：What we know about the deadly Serbia factory blast",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "What we know about the deadly Serbia factory blast",
+            "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 06:34:05 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "e92979f3-60ba-5895-bff2-12e93ceb4c4a",
+        "event_date": "2026-12-14",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Canada and India will cut or...",
+        "one_sentence_summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+        "detailed_summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+        "key_points": [
+          "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 03:36:30 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "bd2c7838-a48a-528f-a948-5caca56dbdc1",
+        "event_date": "2026-12-14",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Family of slAIn chef Liang Ji...",
+        "one_sentence_summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killi...",
+        "detailed_summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+        "key_points": [
+          "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killi..."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+            "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Sun, 13 Dec 2026 00:13:23 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "72de4b29-24e2-512a-8827-8a2f06d62669",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Support CFR",
         "one_sentence_summary": "Support CFR",
@@ -1995,8 +2009,8 @@
         ]
       },
       {
-        "id": "d372981c-1002-575d-b65b-ed93490396cb",
-        "event_date": "2026-12-13",
+        "id": "af7818f6-9bec-57d1-aecc-daabc6d3d15b",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Member Login",
         "one_sentence_summary": "Member Login",
@@ -2040,8 +2054,8 @@
         ]
       },
       {
-        "id": "acfa21a7-e2b5-5642-bbb4-03e57856346e",
-        "event_date": "2026-12-13",
+        "id": "f0d27a90-c50b-5f61-bed9-bf83e6d0f4ce",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Regions",
         "one_sentence_summary": "Regions",
@@ -2085,8 +2099,8 @@
         ]
       },
       {
-        "id": "a0aa613f-c26b-5e18-927a-6a854472bd44",
-        "event_date": "2026-12-13",
+        "id": "93951044-4dc9-52ef-97f2-553e02afad73",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Topics",
         "one_sentence_summary": "Topics",
@@ -2130,8 +2144,8 @@
         ]
       },
       {
-        "id": "45fa030d-5b80-575b-bb94-a1b6a1b763b9",
-        "event_date": "2026-12-13",
+        "id": "6973935c-b819-5310-8e58-bb7ca0c0b2ca",
+        "event_date": "2026-12-14",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Research",
         "one_sentence_summary": "Research",
@@ -2178,8 +2192,8 @@
     ],
     "国际金融": [
       {
-        "id": "814bbd01-7831-52f3-8923-427230a79f4c",
-        "event_date": "2026-12-13",
+        "id": "6f7a4e60-46c5-51c1-929c-31eb12ba314d",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜Financial Stability Oversight C...",
         "one_sentence_summary": "国际金融｜Financial Stability Oversight C...",
@@ -2227,8 +2241,8 @@
         ]
       },
       {
-        "id": "43e51bd1-929d-5490-b924-465661a00446",
-        "event_date": "2026-12-13",
+        "id": "2e9c47cd-a514-5f6d-a9cb-8e3db095e227",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "Operation 经济 Outcast Targets Major O...",
         "one_sentence_summary": "Operation 经济 Outcast Targets Major O...",
@@ -2276,8 +2290,8 @@
         ]
       },
       {
-        "id": "6297ec0d-ad1a-56c5-8daf-c0f0a14c8b86",
-        "event_date": "2026-12-13",
+        "id": "605cbf20-f9d4-5e44-9dda-79a212b43a4f",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Executive...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Executive...",
@@ -2337,8 +2351,8 @@
         ]
       },
       {
-        "id": "0494a132-0594-5d36-9ad7-862c5ef73fff",
-        "event_date": "2026-12-13",
+        "id": "ba6b9d14-4ddc-51be-9a93-b975743a3368",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜FATF Report Recognizes U.S. Lea...",
         "one_sentence_summary": "国际金融｜FATF Report Recognizes U.S. Lea...",
@@ -2386,8 +2400,8 @@
         ]
       },
       {
-        "id": "26855b52-808e-5c0d-a074-7a544ad0fcdc",
-        "event_date": "2026-12-13",
+        "id": "96bfc91c-4720-53af-9419-cef808ca93da",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "美国财政部 Targets Senior Cartel de Jalis...",
         "one_sentence_summary": "美国财政部 Targets Senior Cartel de Jalis...",
@@ -2435,8 +2449,8 @@
         ]
       },
       {
-        "id": "335a0def-21b3-527c-ae05-33fcab27733c",
-        "event_date": "2026-12-13",
+        "id": "20953b3e-5d2a-5517-9086-9e905aee2ff6",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "Remarks from Secretary of the 美国财政部...",
         "one_sentence_summary": "Remarks from Secretary of the 美国财政部...",
@@ -2484,8 +2498,8 @@
         ]
       },
       {
-        "id": "6cdd78a0-0d88-53fa-83b2-d1e624965133",
-        "event_date": "2026-12-13",
+        "id": "887e83a4-f11e-5570-8a7b-259d594b3200",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜GDP by County and Personal Inco...",
         "one_sentence_summary": "国际金融｜GDP by County and Personal Inco...",
@@ -2533,8 +2547,8 @@
         ]
       },
       {
-        "id": "58f208bb-0fbd-5d3a-9399-7b926e666476",
-        "event_date": "2026-12-13",
+        "id": "df8048ab-6108-58a7-aa74-bc4d10ee56c3",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "美国一季度GDP二次估算和企业利润公布",
         "one_sentence_summary": "美国一季度GDP二次估算和企业利润公布",
@@ -2583,8 +2597,8 @@
         ]
       },
       {
-        "id": "349fda99-31c1-5809-bd3b-2d1b35729364",
-        "event_date": "2026-12-13",
+        "id": "0f7003f4-1ec5-5272-8d5b-e74035b49e5e",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "欧洲央行启动保密统计数据研究访问试点",
         "one_sentence_summary": "欧洲央行启动保密统计数据研究访问试点",
@@ -2633,8 +2647,8 @@
         ]
       },
       {
-        "id": "579c0192-8db2-5693-aca9-3c87d8f2875a",
-        "event_date": "2026-12-13",
+        "id": "f37cfd04-f33b-5287-90fe-cd7aef1f99db",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜Real Personal Consumption Expen...",
         "one_sentence_summary": "国际金融｜Real Personal Consumption Expen...",
@@ -2682,8 +2696,8 @@
         ]
       },
       {
-        "id": "ed954146-0e34-560e-a474-32cd06d8d8a1",
-        "event_date": "2026-12-13",
+        "id": "a9c0c823-1ff5-52e4-9318-1f73985ddd87",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "美国4月国际货物和服务贸易数据发布",
         "one_sentence_summary": "美国4月国际货物和服务贸易数据发布",
@@ -2731,8 +2745,8 @@
         ]
       },
       {
-        "id": "f9dcb06d-bed1-56a2-855b-ddfb8fdb751c",
-        "event_date": "2026-12-13",
+        "id": "0a11223e-18d1-5d7d-ac45-f568152921c7",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "美国4月个人收入和支出数据发布",
         "one_sentence_summary": "美国4月个人收入和支出数据发布",
@@ -2781,8 +2795,8 @@
         ]
       },
       {
-        "id": "f6e35c78-0107-5a5c-a8fe-7e65c65a1050",
-        "event_date": "2026-12-13",
+        "id": "625cf4f7-7e1d-5801-becc-33d0878f5b49",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜October 7, 2026Coming Soon: 202...",
         "one_sentence_summary": "国际金融｜October 7, 2026Coming Soon: 202...",
@@ -2830,8 +2844,8 @@
         ]
       },
       {
-        "id": "74c20cce-582c-5750-8633-199c0d5c156f",
-        "event_date": "2026-12-13",
+        "id": "03e4b9d4-a9f3-5e01-b90a-39e01bfc660f",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜October 1, 2026Managing Directo...",
         "one_sentence_summary": "国际金融｜October 1, 2026Managing Directo...",
@@ -2879,8 +2893,8 @@
         ]
       },
       {
-        "id": "47bc6b07-6bfa-5ce6-b2ba-7964ec37abde",
-        "event_date": "2026-12-13",
+        "id": "f0f47ef6-a8f5-5b56-b74f-df3c52467b09",
+        "event_date": "2026-12-14",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Staff Con...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Staff Con...",
@@ -2931,8 +2945,8 @@
   },
   "top10": [
     {
-      "id": "b72fdd87-c605-5998-9420-e4a07d09d9ea",
-      "event_date": "2026-12-13",
+      "id": "6d224c80-7e3c-534b-9d2d-b62750c6a232",
+      "event_date": "2026-12-14",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing Claude Fable 5.2 a...",
       "one_sentence_summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -2984,8 +2998,62 @@
       ]
     },
     {
-      "id": "bcdde08e-fb2a-5fd3-a8d9-9c55210bb8f9",
-      "event_date": "2026-12-13",
+      "id": "7e73a78b-faad-5353-a107-c96d7751ce25",
+      "event_date": "2026-12-14",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜How we contAIn Claude across p...",
+      "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+      "detailed_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Three types of risk, three components of defense How we contain Claude across products 01 Three types of risk, three components of defense 02 Patterns for containing agents 03 Trusting what the agent reads 04 Looking ahead 05 Summary Published May 25, 2026 Team Engineering Topics Safeguards Agents Claude Code Cybersecurity Jailbreaks Reward hacking See more... Related...",
+      "key_points": [
+        "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+        "Related articles Frontier Red Team Apr 9, 2026 Trustworthy agents in practice View more Twelve months ago, we'd have...",
+        "Today that level of access is routine, and Anthropic developers are more productive for it.",
+        "The risk of these deployments has two components: how likely a failure is, and how much damage one could do.",
+        "Progress on safeguards and model training has steadily driven down the first; the second—the theoretical blast radius..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：How we contain Claude across products",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 82.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息",
+        "智能体",
+        "编程工具",
+        "产品更新",
+        "政策监管",
+        "论文研究"
+      ],
+      "signal_strength": 66.76,
+      "reading_links": [
+        {
+          "source_id": "anthropic_engineering",
+          "source_name": "Anthropic Engineering",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "How we contain Claude across products",
+          "url": "https://www.anthropic.com/research/how-we-contain-claude",
+          "published_at": null,
+          "link_label": "Anthropic Engineering",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
+    },
+    {
+      "id": "c877a2b9-671c-5a73-9fa2-cfa52b8caec8",
+      "event_date": "2026-12-14",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing GPT‑6.3 Astra",
       "one_sentence_summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -3007,7 +3075,7 @@
       "topic_angle": "从能力、成本和生态角度解读：Introducing GPT‑6.3 Astra",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 87.0,
+      "priority_score": 81.0,
       "confidence": 0.55,
       "tags": [
         "官方消息",
@@ -3015,7 +3083,7 @@
         "产品更新",
         "论文研究"
       ],
-      "signal_strength": 70.16,
+      "signal_strength": 66.08,
       "reading_links": [
         {
           "source_id": "openai_news",
@@ -3036,8 +3104,8 @@
       ]
     },
     {
-      "id": "0ffebbe1-164a-5291-a227-0afb0eb4d521",
-      "event_date": "2026-12-13",
+      "id": "b890a7b1-0845-54d5-ba04-0f0246adc081",
+      "event_date": "2026-12-14",
       "category": "大模型动态",
       "ai_title": "大模型动态｜How Mozilla used GPT-6 Cyber t...",
       "one_sentence_summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass...",
@@ -3059,7 +3127,7 @@
       "topic_angle": "从能力、成本和生态角度解读：How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 84.0,
+      "priority_score": 81.0,
       "confidence": 0.55,
       "tags": [
         "官方消息",
@@ -3068,7 +3136,7 @@
         "产品更新",
         "商业化"
       ],
-      "signal_strength": 68.12,
+      "signal_strength": 66.08,
       "reading_links": [
         {
           "source_id": "openai_news",
@@ -3089,154 +3157,8 @@
       ]
     },
     {
-      "id": "70138610-64ac-5fc8-b93c-784a3226c86d",
-      "event_date": "2026-12-13",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Qwen-SVG: Unified Vision-Langu...",
-      "one_sentence_summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos captur...",
-      "detailed_summary": "[2612.15631] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Artificial Intelligence arXiv:2612.15631 (cs) [Submitted on 9 Dec 2026] Title: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Authors: Zekai Zhang , Yanran Zhang , Shengming Yin , Kun Yan , Xiao Xu , Dayiheng Liu , Bo Zheng , Chenfei Wu View a PDF of...",
-      "key_points": [
-        "[2612.15631] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation Skip to main content Sea...",
-        "Of these representations, only language has explicit semantics at the level of words and phrases.",
-        "Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align...",
-        "To bridge this semantic gap in different representations, we propose executable code as a shared representation.",
-        "Its elements specify what to render and expose the parameters that control the result."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 83.0,
-      "confidence": 0.55,
-      "tags": [
-        "编程工具",
-        "论文研究"
-      ],
-      "signal_strength": 59.44,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-          "url": "https://arxiv.org/abs/2612.15631",
-          "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "190106f8-0877-5ec3-8d9a-51cad48cf8c9",
-      "event_date": "2026-12-13",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜How we contAIn Claude across p...",
-      "one_sentence_summary": "How we contain Claude across products",
-      "detailed_summary": "How we contain Claude across products",
-      "key_points": [
-        "How we contain Claude across products"
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：How we contain Claude across products",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 82.0,
-      "confidence": 0.55,
-      "tags": [
-        "官方消息",
-        "产品更新"
-      ],
-      "signal_strength": 63.76,
-      "reading_links": [
-        {
-          "source_id": "anthropic_engineering",
-          "source_name": "Anthropic Engineering",
-          "source_type": "official",
-          "source_role": "primary",
-          "original_title": "How we contain Claude across products",
-          "url": "https://www.anthropic.com/research/how-we-contain-claude",
-          "published_at": null,
-          "link_label": "Anthropic Engineering",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "official"
-      ]
-    },
-    {
-      "id": "a5b974d0-819d-57b1-b2f6-d708f8d3bb12",
-      "event_date": "2026-12-13",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜ChEBI2Logic: Natural Language...",
-      "one_sentence_summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Inter...",
-      "detailed_summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses...",
-      "key_points": [
-        "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Inter...",
-        "We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in...",
-        "ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical d...",
-        "As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP with gringo syntax.",
-        "The result is a classification system that is by design modular (auxiliary predicates are automatically generated and..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 81.0,
-      "confidence": 0.55,
-      "tags": [
-        "国际金融",
-        "论文研究"
-      ],
-      "signal_strength": 58.08,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-          "url": "https://arxiv.org/abs/2612.15625",
-          "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "3f917495-6a9a-5372-a759-80cadc43efe7",
-      "event_date": "2026-12-13",
+      "id": "5a9546eb-569d-5c01-bb64-8000c34865c1",
+      "event_date": "2026-12-14",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini models",
       "one_sentence_summary": "Gemini models",
@@ -3280,61 +3202,8 @@
       ]
     },
     {
-      "id": "77f19475-e5a4-5aa3-af04-27fbf91cf909",
-      "event_date": "2026-12-13",
-      "category": "AI行业资讯",
-      "ai_title": "AI行业资讯｜Into the Omniverse: How Devel...",
-      "one_sentence_summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c...",
-      "detailed_summary": "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements. December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video....",
-      "key_points": [
-        "How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Blog Skip to content Into the Omniverse:...",
-        "December 10, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied!",
-        "Your browser doesn't support HTML5 video.",
-        "Here is a link to the video instead.",
-        "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c..."
-      ],
-      "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从商业化和产业竞争角度解读：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 69.0,
-      "confidence": 0.55,
-      "tags": [
-        "官方消息",
-        "智能体",
-        "编程工具",
-        "产品更新",
-        "算力芯片"
-      ],
-      "signal_strength": 57.92,
-      "reading_links": [
-        {
-          "source_id": "nvidia_blog",
-          "source_name": "NVIDIA Blog",
-          "source_type": "official",
-          "source_role": "primary",
-          "original_title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-          "published_at": "Thu, 10 Dec 2026 17:00:35 +0000",
-          "link_label": "NVIDIA Blog",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "official"
-      ]
-    },
-    {
-      "id": "cdf05a10-c184-5a6a-ab69-dcb2c4b2a250",
-      "event_date": "2026-12-13",
+      "id": "38447d69-4fef-59c5-ab27-88706c7cc37c",
+      "event_date": "2026-12-14",
       "category": "大模型动态",
       "ai_title": "Joint statement from Anthropic and O...",
       "one_sentence_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
@@ -3380,15 +3249,63 @@
       ]
     },
     {
-      "id": "75cc09c2-164c-5e5d-918c-1ce31fd8aad6",
-      "event_date": "2026-12-13",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Investing in San Francisco",
-      "one_sentence_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing...",
-      "detailed_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "id": "c6bb4019-f00d-55ae-b750-4eb545963516",
+      "event_date": "2026-12-14",
+      "category": "AI行业资讯",
+      "ai_title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "one_sentence_summary": "Qwen-SVG离大谱，连声音都能Coding了 – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 < img id=\"wx_img\" src=\"https://www.qbitai.com/wp-c...",
+      "detailed_summary": "Qwen-SVG离大谱，连声音都能Coding了 – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 < img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"> Qwen-SVG离大谱，连声音都能Coding了 闻乐 2026-12-12 14:51:10 来源： 量子位 纯代码Coding出有声视频 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI 这帮搞AI的，是真能整活儿啊！！！ 来，先把音量调大，看段视频。 视频地址：https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA 猜猜，这里面哪些东西是AI写代码生成的？ 从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。",
       "key_points": [
-        "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
-        "The goal is to help stalled housing projects in San Francisco break ground."
+        "Qwen-SVG离大谱，连声音都能Coding了 – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 < img id=\"wx_img\" src=\"https://www.qbitai.com/wp-c...",
+        "来，先把音量调大，看段视频。",
+        "视频地址：https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA 猜猜，这里面哪些东西是AI写代码生成的？",
+        "从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。",
+        "没有调用外部音视频生成模型，也没有嵌入现成的音视频素材—— 纯Coding！"
+      ],
+      "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从商业化和产业竞争角度解读：Qwen-SVG离大谱，连声音都能Coding了",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 67.0,
+      "confidence": 0.55,
+      "tags": [
+        "编程工具"
+      ],
+      "signal_strength": 47.06,
+      "reading_links": [
+        {
+          "source_id": "qbitai_site",
+          "source_name": "量子位",
+          "source_type": "media",
+          "source_role": "primary",
+          "original_title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "published_at": null,
+          "link_label": "量子位",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "media"
+      ]
+    },
+    {
+      "id": "79f89b8b-7e9f-567e-bc71-85160b40d8b7",
+      "event_date": "2026-12-14",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Announcements",
+      "one_sentence_summary": "Announcements",
+      "detailed_summary": "Announcements",
+      "key_points": [
+        "Announcements"
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3397,25 +3314,115 @@
         "policy": "",
         "finance": ""
       },
-      "topic_angle": "从能力、成本和生态角度解读：Investing in San Francisco",
+      "topic_angle": "从能力、成本和生态角度解读：Announcements",
       "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "recommended": true,
-      "priority_score": 67.0,
+      "priority_score": 65.0,
       "confidence": 0.55,
       "tags": [
         "官方消息"
       ],
-      "signal_strength": 52.06,
+      "signal_strength": 50.7,
       "reading_links": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI News",
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
           "source_type": "official",
           "source_role": "primary",
-          "original_title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
-          "link_label": "OpenAI News",
+          "original_title": "Announcements",
+          "url": "https://www.anthropic.com/news/announcements",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
+    },
+    {
+      "id": "a0d9fd41-762d-52cc-a586-47ff2f420ebd",
+      "event_date": "2026-12-14",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Scaling laws",
+      "one_sentence_summary": "Scaling laws",
+      "detailed_summary": "Scaling laws",
+      "key_points": [
+        "Scaling laws"
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Scaling laws",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 65.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息"
+      ],
+      "signal_strength": 50.7,
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Scaling laws",
+          "url": "https://www.anthropic.com/search?topic=scaling-laws",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
+    },
+    {
+      "id": "2799bea5-4df6-55ce-9735-c55330d95b06",
+      "event_date": "2026-12-14",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Measuring model capabilities f...",
+      "one_sentence_summary": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weig...",
+      "detailed_summary": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "key_points": [
+        "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weig..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 65.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息"
+      ],
+      "signal_strength": 50.7,
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "published_at": null,
+          "link_label": "Anthropic News",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3431,7 +3438,7 @@
       "rank": 1,
       "title": "从能力、成本和生态角度解读：Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
       "source_event_ids": [
-        "b72fdd87-c605-5998-9420-e4a07d09d9ea"
+        "6d224c80-7e3c-534b-9d2d-b62750c6a232"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic Skip to main content News Research Policy Commitments...",
@@ -3470,9 +3477,51 @@
     },
     {
       "rank": 2,
+      "title": "从能力、成本和生态角度解读：How we contain Claude across products",
+      "source_event_ids": [
+        "7e73a78b-faad-5353-a107-c96d7751ce25"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息",
+        "智能体",
+        "编程工具",
+        "产品更新",
+        "政策监管",
+        "论文研究"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Anthropic Engineering"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 66.76,
+      "recommendation_reason": "含官方来源；标签：官方消息、智能体、编程工具",
+      "reading_links": [
+        {
+          "source_id": "anthropic_engineering",
+          "source_name": "Anthropic Engineering",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "How we contain Claude across products",
+          "url": "https://www.anthropic.com/research/how-we-contain-claude",
+          "published_at": null,
+          "link_label": "Anthropic Engineering",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "从能力、成本和生态角度解读：Introducing GPT‑6.3 Astra",
       "source_event_ids": [
-        "bcdde08e-fb2a-5fd3-a8d9-9c55210bb8f9"
+        "c877a2b9-671c-5a73-9fa2-cfa52b8caec8"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -3491,7 +3540,7 @@
       "source_types": [
         "official"
       ],
-      "signal_strength": 70.16,
+      "signal_strength": 66.08,
       "recommendation_reason": "含官方来源；标签：官方消息、编程工具、产品更新",
       "reading_links": [
         {
@@ -3509,10 +3558,10 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "从能力、成本和生态角度解读：How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "source_event_ids": [
-        "0ffebbe1-164a-5291-a227-0afb0eb4d521"
+        "b890a7b1-0845-54d5-ba04-0f0246adc081"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers ass...",
@@ -3532,7 +3581,7 @@
       "source_types": [
         "official"
       ],
-      "signal_strength": 68.12,
+      "signal_strength": 66.08,
       "recommendation_reason": "含官方来源；标签：官方消息、智能体、编程工具",
       "reading_links": [
         {
@@ -3550,124 +3599,10 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "从能力、成本和生态角度解读：Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "source_event_ids": [
-        "70138610-64ac-5fc8-b93c-784a3226c86d"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos captur...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "编程工具",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.AI"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 59.44,
-      "recommendation_reason": "标签：编程工具、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-          "url": "https://arxiv.org/abs/2612.15631",
-          "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "从能力、成本和生态角度解读：How we contain Claude across products",
-      "source_event_ids": [
-        "190106f8-0877-5ec3-8d9a-51cad48cf8c9"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "How we contain Claude across products",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "官方消息",
-        "产品更新"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Anthropic Engineering"
-      ],
-      "source_types": [
-        "official"
-      ],
-      "signal_strength": 63.76,
-      "recommendation_reason": "含官方来源；标签：官方消息、产品更新",
-      "reading_links": [
-        {
-          "source_id": "anthropic_engineering",
-          "source_name": "Anthropic Engineering",
-          "source_type": "official",
-          "source_role": "primary",
-          "original_title": "How we contain Claude across products",
-          "url": "https://www.anthropic.com/research/how-we-contain-claude",
-          "published_at": null,
-          "link_label": "Anthropic Engineering",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "从能力、成本和生态角度解读：ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "source_event_ids": [
-        "a5b974d0-819d-57b1-b2f6-d708f8d3bb12"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Inter...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "国际金融",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.AI"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 58.08,
-      "recommendation_reason": "标签：国际金融、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_ai",
-          "source_name": "arXiv cs.AI",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-          "url": "https://arxiv.org/abs/2612.15625",
-          "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
-          "link_label": "arXiv cs.AI",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "从能力、成本和生态角度解读：Gemini models",
       "source_event_ids": [
-        "3f917495-6a9a-5372-a759-80cadc43efe7"
+        "5a9546eb-569d-5c01-bb64-8000c34865c1"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini models",
@@ -3701,51 +3636,10 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "从商业化和产业竞争角度解读：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "source_event_ids": [
-        "77f19475-e5a4-5aa3-af04-27fbf91cf909"
-      ],
-      "core_argument": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-      "why_today": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "官方消息",
-        "智能体",
-        "编程工具",
-        "产品更新",
-        "算力芯片"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "NVIDIA Blog"
-      ],
-      "source_types": [
-        "official"
-      ],
-      "signal_strength": 57.92,
-      "recommendation_reason": "含官方来源；标签：官方消息、智能体、编程工具",
-      "reading_links": [
-        {
-          "source_id": "nvidia_blog",
-          "source_name": "NVIDIA Blog",
-          "source_type": "official",
-          "source_role": "primary",
-          "original_title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-          "published_at": "Thu, 10 Dec 2026 17:00:35 +0000",
-          "link_label": "NVIDIA Blog",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "title": "从能力、成本和生态角度解读：Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
       "source_event_ids": [
-        "cdf05a10-c184-5a6a-ab69-dcb2c4b2a250"
+        "38447d69-4fef-59c5-ab27-88706c7cc37c"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
@@ -3781,13 +3675,50 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "从能力、成本和生态角度解读：Investing in San Francisco",
+      "rank": 7,
+      "title": "从商业化和产业竞争角度解读：Qwen-SVG离大谱，连声音都能Coding了",
       "source_event_ids": [
-        "75cc09c2-164c-5e5d-918c-1ce31fd8aad6"
+        "c6bb4019-f00d-55ae-b750-4eb545963516"
+      ],
+      "core_argument": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+      "why_today": "Qwen-SVG离大谱，连声音都能Coding了 – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 < img id=\"wx_img\" src=\"https://www.qbitai.com/wp-c...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "编程工具"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "量子位"
+      ],
+      "source_types": [
+        "media"
+      ],
+      "signal_strength": 47.06,
+      "recommendation_reason": "标签：编程工具",
+      "reading_links": [
+        {
+          "source_id": "qbitai_site",
+          "source_name": "量子位",
+          "source_type": "media",
+          "source_role": "primary",
+          "original_title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "published_at": null,
+          "link_label": "量子位",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "从能力、成本和生态角度解读：Announcements",
+      "source_event_ids": [
+        "79f89b8b-7e9f-567e-bc71-85160b40d8b7"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing...",
+      "why_today": "Announcements",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
@@ -3795,23 +3726,97 @@
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Anthropic News"
       ],
       "source_types": [
         "official"
       ],
-      "signal_strength": 52.06,
+      "signal_strength": 50.7,
       "recommendation_reason": "含官方来源；标签：官方消息",
       "reading_links": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI News",
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
           "source_type": "official",
           "source_role": "primary",
-          "original_title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
-          "link_label": "OpenAI News",
+          "original_title": "Announcements",
+          "url": "https://www.anthropic.com/news/announcements",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "从能力、成本和生态角度解读：Scaling laws",
+      "source_event_ids": [
+        "a0d9fd41-762d-52cc-a586-47ff2f420ebd"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "Scaling laws",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Anthropic News"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 50.7,
+      "recommendation_reason": "含官方来源；标签：官方消息",
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Scaling laws",
+          "url": "https://www.anthropic.com/search?topic=scaling-laws",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "从能力、成本和生态角度解读：Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "source_event_ids": [
+        "2799bea5-4df6-55ce-9735-c55330d95b06"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weig...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Anthropic News"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 50.7,
+      "recommendation_reason": "含官方来源；标签：官方消息",
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "published_at": null,
+          "link_label": "Anthropic News",
           "is_primary_reading_link": true,
           "display_order": 1
         }
@@ -3819,6 +3824,15 @@
     }
   ],
   "archive_entries": [
+    {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-13T19:01:58.843789+00:00",
+      "selected_event_count": 60,
+      "event_count": 128,
+      "top10_count": 10,
+      "url": "archive/2026-12-14/",
+      "json_url": "archive/2026-12-14/daily-digest.json"
+    },
     {
       "date": "2026-12-13",
       "generated_at": "2026-12-12T16:53:15.916803+00:00",
