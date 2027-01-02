@@ -1,6 +1,6 @@
 {
-  "digest_date": "2027-01-01",
-  "generated_at": "2027-01-01T06:56:11.560016+00:00",
+  "digest_date": "2027-01-02",
+  "generated_at": "2027-01-02T06:17:11.292346+00:00",
   "generated_by": "intelhub-local-pipeline",
   "settings": {
     "per_source": 5,
@@ -10,20 +10,20 @@
     "summarize_with": "deepseek"
   },
   "stats": {
-    "fetched_candidate_count": 155,
-    "unique_candidate_count": 145,
-    "analysis_count": 145,
+    "fetched_candidate_count": 150,
+    "unique_candidate_count": 140,
+    "analysis_count": 140,
     "deepseek_analysis_count": 0,
-    "local_analysis_count": 145,
+    "local_analysis_count": 140,
     "extracted_text_count": 16,
     "extraction_error_count": 0,
-    "event_count": 144,
+    "event_count": 139,
     "selected_event_count": 60,
     "fetch_error_count": 4,
     "title_localized_count": 0,
     "supporting_link_count": 0,
     "multi_source_event_count": 0,
-    "tag_count": 15
+    "tag_count": 14
   },
   "fetch_errors": [
     {
@@ -50,8 +50,8 @@
   "categories": {
     "大模型动态": [
       {
-        "id": "47ebff83-39c2-5819-b585-2f6e6f926f7a",
-        "event_date": "2027-01-01",
+        "id": "28d7a9a2-7c3a-552f-8609-739f8fa1ff11",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing Claude Opus 5.6 an...",
         "one_sentence_summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic Skip to main content News Research Policy Commitments C...",
@@ -104,8 +104,8 @@
         ]
       },
       {
-        "id": "4561ff8f-9bae-5528-a2fa-b03441622d16",
-        "event_date": "2027-01-01",
+        "id": "5e42a704-ad65-5592-95c4-88a738423fcf",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Model-dependent effects of sci...",
         "one_sentence_summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control...",
@@ -142,7 +142,7 @@
             "source_role": "primary",
             "original_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
             "url": "https://arxiv.org/abs/2612.49295",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+            "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
             "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -154,115 +154,18 @@
         ]
       },
       {
-        "id": "5b4b3894-b45a-5648-8e22-f85375b4737d",
-        "event_date": "2027-01-01",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Do Structured Rationale Prompt...",
-        "one_sentence_summary": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanation...",
-        "detailed_summary": "[2612.49225] Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Computation and Language arXiv:2612.49225 (cs) [Submitted on 30 Dec 2026] Title: Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study Authors: Pareel Amre , Adam Jatowt , Michael Färber , Subhendu Khatuya View a PDF of the pap...",
-        "key_points": [
-          "[2612.49225] Do Structured Rationale Prompts Improve Probability Estimates?",
-          "A Retrospective Metaculus Study Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search ·...",
-          "A Retrospective Metaculus Study Authors: Pareel Amre , Adam Jatowt , Michael Färber , Subhendu Khatuya View a PDF of...",
-          "A Retrospective Metaculus Study, by Pareel Amre and 3 other authors View PDF HTML (experimental) Abstract: We test wh...",
-          "We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 84.0,
-        "confidence": 0.55,
-        "tags": [
-          "论文研究"
-        ],
-        "signal_strength": 58.62,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_cl",
-            "source_name": "arXiv cs.CL",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-            "url": "https://arxiv.org/abs/2612.49225",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-            "link_label": "arXiv cs.CL",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "80273df7-943b-58a1-acc9-66efa5983331",
-        "event_date": "2027-01-01",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜TokenDSP: TrAIning-Free Prompt...",
-        "one_sentence_summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must proce...",
-        "detailed_summary": "[2612.49230] TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Computation and Language arXiv:2612.49230 (cs) [Submitted on 30 Dec 2026] Title: TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings Authors: Muhammad Mohsin Khadim , Salman L...",
-        "key_points": [
-          "[2612.49230] TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of T...",
-          "Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of millis...",
-          "We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen en...",
-          "A short-time Fourier transform variant recovers locally important words.",
-          "Linear predictive coding innovation and Gaussian-process conditional variance are evaluated as training-free alternat..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 84.0,
-        "confidence": 0.55,
-        "tags": [
-          "编程工具",
-          "论文研究"
-        ],
-        "signal_strength": 60.12,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_cl",
-            "source_name": "arXiv cs.CL",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-            "url": "https://arxiv.org/abs/2612.49230",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-            "link_label": "arXiv cs.CL",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "138df2f2-9e86-5e60-8639-3bc5037189bc",
-        "event_date": "2027-01-01",
+        "id": "f38ea8eb-fbda-5d71-a1fb-03a0cd3a314b",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Introducing Claude Conjectures...",
-        "one_sentence_summary": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for note...",
-        "detailed_summary": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re",
+        "one_sentence_summary": "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude C...",
+        "detailed_summary": "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Explore the catalog 01 Introduction Publis...",
         "key_points": [
-          "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for note...",
+          "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude C...",
           "This has produced tens of thousands of candidate discoveries in biology.",
-          "Today, we’re"
+          "Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that s...",
+          "Explore the catalog 01 Introduction Published Dec 17, 2026 Category Announcements Team Science Topics Discovery Life...",
+          "01 Introduction 02 Making conjectures with Claude 03 Conjectures across the tree of life 04 Working with the scientif..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -277,9 +180,11 @@
         "priority_score": 82.0,
         "confidence": 0.55,
         "tags": [
-          "官方消息"
+          "官方消息",
+          "政策监管",
+          "论文研究"
         ],
-        "signal_strength": 62.26,
+        "signal_strength": 65.26,
         "reading_links": [
           {
             "source_id": "anthropic_news",
@@ -300,14 +205,18 @@
         ]
       },
       {
-        "id": "c27a14b5-0f2e-5650-a497-348bc4ec387b",
-        "event_date": "2027-01-01",
+        "id": "5b0b850e-54b8-5476-b8cc-83a3d9a68dd1",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜How we contAIn Claude across p...",
-        "one_sentence_summary": "How we contain Claude across products",
-        "detailed_summary": "How we contain Claude across products",
+        "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+        "detailed_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Three types of risk, three components of defense How we contain Claude across products 01 Three types of risk, three components of defense 02 Patterns for containing agents 03 Trusting what the agent reads 04 Looking ahead 05 Summary Published May 25, 2026 Team Engineering Topics Safeguards Agents Claude Code Cybersecurity Jailbreaks Reward hacking See more... Related...",
         "key_points": [
-          "How we contain Claude across products"
+          "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+          "Related articles Frontier Red Team Apr 9, 2026 Trustworthy agents in practice View more Twelve months ago, we'd have...",
+          "Today that level of access is routine, and Anthropic developers are more productive for it.",
+          "The risk of these deployments has two components: how likely a failure is, and how much damage one could do.",
+          "Progress on safeguards and model training has steadily driven down the first; the second—the theoretical blast radius..."
         ],
         "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
         "impact_analysis": {
@@ -323,9 +232,13 @@
         "confidence": 0.55,
         "tags": [
           "官方消息",
-          "产品更新"
+          "智能体",
+          "编程工具",
+          "产品更新",
+          "政策监管",
+          "论文研究"
         ],
-        "signal_strength": 63.76,
+        "signal_strength": 66.76,
         "reading_links": [
           {
             "source_id": "anthropic_engineering",
@@ -346,58 +259,8 @@
         ]
       },
       {
-        "id": "dacf23d1-cb81-5c99-bd08-15246192a72a",
-        "event_date": "2027-01-01",
-        "category": "大模型动态",
-        "ai_title": "大模型动态｜Self-Critic Reinforcement Lear...",
-        "one_sentence_summary": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on exte...",
-        "detailed_summary": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques,...",
-        "key_points": [
-          "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on exte...",
-          "In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own...",
-          "We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric cr...",
-          "We observe that training the model on the critic task alone directly translates into quality improvement at serving t...",
-          "On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accur..."
-        ],
-        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从能力、成本和生态角度解读：Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 82.0,
-        "confidence": 0.55,
-        "tags": [
-          "模型发布",
-          "论文研究"
-        ],
-        "signal_strength": 58.76,
-        "reading_links": [
-          {
-            "source_id": "arxiv_cs_cl",
-            "source_name": "arXiv cs.CL",
-            "source_type": "research",
-            "source_role": "primary",
-            "original_title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-            "url": "https://arxiv.org/abs/2612.49345",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-            "link_label": "arXiv cs.CL",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "research"
-        ]
-      },
-      {
-        "id": "fcd97be2-2516-5fb7-aa02-2a3bdf533e23",
-        "event_date": "2027-01-01",
+        "id": "cfdd1ba1-2225-5804-843a-dbaa82ba7519",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜On the reliability of introspe...",
         "one_sentence_summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclea...",
@@ -434,7 +297,7 @@
             "source_role": "primary",
             "original_title": "On the reliability of introspective self-reports in language models",
             "url": "https://arxiv.org/abs/2612.49305",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+            "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
             "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -446,8 +309,8 @@
         ]
       },
       {
-        "id": "bc0d4d57-72aa-5cb3-97a1-7617cd47aca3",
-        "event_date": "2027-01-01",
+        "id": "fc596b55-d16a-5711-8485-fff29a05491e",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜The Value of Feedback in Measu...",
         "one_sentence_summary": "arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some ques...",
@@ -483,7 +346,7 @@
             "source_role": "primary",
             "original_title": "The Value of Feedback in Measuring Model Regressions",
             "url": "https://arxiv.org/abs/2612.49212",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+            "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
             "link_label": "arXiv cs.LG",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -495,8 +358,8 @@
         ]
       },
       {
-        "id": "83d5cb1f-b5d6-588b-a62b-e0c4e63c597b",
-        "event_date": "2027-01-01",
+        "id": "bb1df8bb-663e-5163-a5b9-d28beafc10d4",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Gemini models",
         "one_sentence_summary": "Gemini models",
@@ -540,8 +403,8 @@
         ]
       },
       {
-        "id": "630d5028-681d-5134-812b-ba1632b41ad8",
-        "event_date": "2027-01-01",
+        "id": "37f0d692-f0f2-5795-9486-1f6ee82e5807",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜Akili: Recognition of Prior Ex...",
         "one_sentence_summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its h...",
@@ -578,7 +441,7 @@
             "source_role": "primary",
             "original_title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
             "url": "https://arxiv.org/abs/2612.49257",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+            "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
             "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -590,8 +453,8 @@
         ]
       },
       {
-        "id": "d3d22566-b084-50c8-9d25-897c2b405dc0",
-        "event_date": "2027-01-01",
+        "id": "ee2acfb0-d64d-5838-9072-d9dd02a5d6d9",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜The new ChatGPT for Financial...",
         "one_sentence_summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financia...",
@@ -635,8 +498,8 @@
         ]
       },
       {
-        "id": "aad629c5-16c0-5ff8-b667-a33831996066",
-        "event_date": "2027-01-01",
+        "id": "6330a0e3-5c92-500d-bd9d-bd990cb7b84f",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "Joint statement from Anthropic and O...",
         "one_sentence_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
@@ -682,8 +545,8 @@
         ]
       },
       {
-        "id": "f71fd1bb-3b38-5114-9a2a-b6d3f9b46325",
-        "event_date": "2027-01-01",
+        "id": "8dc86079-df50-58e6-9c7f-f300a025c280",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜The finest Qwen4 harness adapt...",
         "one_sentence_summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -728,8 +591,8 @@
         ]
       },
       {
-        "id": "24a4c321-d78e-5f26-a0da-5d1fa9f722c3",
-        "event_date": "2027-01-01",
+        "id": "ff9aab38-44a2-5c17-95e7-8994bb0b14c6",
+        "event_date": "2027-01-02",
         "category": "大模型动态",
         "ai_title": "大模型动态｜SLMCoach: Context-Adaptive LM-...",
         "one_sentence_summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for...",
@@ -766,7 +629,7 @@
             "source_role": "primary",
             "original_title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
             "url": "https://arxiv.org/abs/2612.49216",
-            "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+            "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
             "link_label": "arXiv cs.AI",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -776,109 +639,147 @@
         "source_types": [
           "research"
         ]
+      },
+      {
+        "id": "fd2b1249-73c7-5759-b6dc-7777a0242f50",
+        "event_date": "2027-01-02",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Announcements",
+        "one_sentence_summary": "Announcements",
+        "detailed_summary": "Announcements",
+        "key_points": [
+          "Announcements"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Announcements",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.7,
+        "reading_links": [
+          {
+            "source_id": "anthropic_news",
+            "source_name": "Anthropic News",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Announcements",
+            "url": "https://www.anthropic.com/news/announcements",
+            "published_at": null,
+            "link_label": "Anthropic News",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "1257d0bf-a0a4-5f6b-b246-7f5e8c48abf6",
+        "event_date": "2027-01-02",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Science",
+        "one_sentence_summary": "Science",
+        "detailed_summary": "Science",
+        "key_points": [
+          "Science"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Science",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.7,
+        "reading_links": [
+          {
+            "source_id": "anthropic_news",
+            "source_name": "Anthropic News",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Science",
+            "url": "https://www.anthropic.com/science",
+            "published_at": null,
+            "link_label": "Anthropic News",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
+      },
+      {
+        "id": "d165c07b-0afd-563d-a0a4-bde4f87ea6e7",
+        "event_date": "2027-01-02",
+        "category": "大模型动态",
+        "ai_title": "大模型动态｜Migrating our Messages API to...",
+        "one_sentence_summary": "Migrating our Messages API to Rust",
+        "detailed_summary": "Migrating our Messages API to Rust",
+        "key_points": [
+          "Migrating our Messages API to Rust"
+        ],
+        "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从能力、成本和生态角度解读：Migrating our Messages API to Rust",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 65.0,
+        "confidence": 0.55,
+        "tags": [
+          "官方消息"
+        ],
+        "signal_strength": 50.7,
+        "reading_links": [
+          {
+            "source_id": "anthropic_engineering",
+            "source_name": "Anthropic Engineering",
+            "source_type": "official",
+            "source_role": "primary",
+            "original_title": "Migrating our Messages API to Rust",
+            "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+            "published_at": null,
+            "link_label": "Anthropic Engineering",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "official"
+        ]
       }
     ],
     "AI行业资讯": [
       {
-        "id": "7285260f-fac4-5055-a986-4946775aa85b",
-        "event_date": "2027-01-01",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Open AI rejected a review of...",
-        "one_sentence_summary": "<p>This autocratic garbage has to stop.<p>On another note, I just got Deepseek 1214 running on my macbook m4 max 128G...",
-        "detailed_summary": "Open AI rejected a review of changes to my Pinetime (open source watch) | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Open AI rejected a review of changes to my Pinetime (open source watch) 1 point by jonaustin 23 minutes ago | past | favorite | discuss This autocratic garbage has to stop. On another note, I just got Deepseek 1214 running on my macbook m4 max 128GB. There are alternatives to this insanity. 50 or 60 t/s using Sushi 1.75BW quant, fairly dece...",
-        "key_points": [
-          "Open AI rejected a review of changes to my Pinetime (open source watch) | Hacker News Hacker News new | past | commen...",
-          "On another note, I just got Deepseek 1214 running on my macbook m4 max 128GB.",
-          "There are alternatives to this insanity.",
-          "50 or 60 t/s using Sushi 1.75BW quant, fairly decent so far.",
-          "And qwen4 on an old 3070 using strata ~100t/s."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Open AI rejected a review of changes to my Pinetime (open source watch)",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 77.0,
-        "confidence": 0.55,
-        "tags": [
-          "社区讨论",
-          "开源生态"
-        ],
-        "signal_strength": 59.36,
-        "reading_links": [
-          {
-            "source_id": "hackernews_ai",
-            "source_name": "Hacker News AI",
-            "source_type": "social",
-            "source_role": "primary",
-            "original_title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-            "url": "https://news.ycombinator.com/item?id=51143616",
-            "published_at": "Fri, 01 Jan 2027 06:32:03 +0000",
-            "link_label": "Hacker News AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "social"
-        ]
-      },
-      {
-        "id": "07c3dd8d-3300-5ed4-9352-43affe5691f4",
-        "event_date": "2027-01-01",
-        "category": "AI行业资讯",
-        "ai_title": "Trump signs legislation to ban Chine...",
-        "one_sentence_summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national secu...",
-        "detailed_summary": "Trump signs legislation to ban Chinese cars from US market - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Business New Tech Economy...",
-        "key_points": [
-          "Trump signs legislation to ban Chinese cars from US market - BBC News BBC Homepage Skip to content Accessibility Help...",
-          "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese ca...",
-          "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Dep...",
-          "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US.",
-          "From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30%..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Trump signs legislation to ban Chinese cars from US market",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 67.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 45.56,
-        "reading_links": [
-          {
-            "source_id": "bbc_technology",
-            "source_name": "BBC Technology",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Trump signs legislation to ban Chinese cars from US market",
-            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 07:20:23 GMT",
-            "link_label": "BBC Technology",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "45084768-1d40-591d-ab53-6dac5f0aa40d",
-        "event_date": "2027-01-01",
+        "id": "f9458b09-ce07-5382-8ffc-44a705bfd656",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Microsoft On The Issues",
         "one_sentence_summary": "Microsoft On the Issues - News and perspectives on legal, public policy and citizenship topics Skip to content Micros...",
@@ -929,18 +830,18 @@
         ]
       },
       {
-        "id": "4b91d8fa-f6ac-5516-aa42-d4847fed7594",
-        "event_date": "2027-01-01",
+        "id": "b92442d9-384c-572b-bf05-9ac111062d3e",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Zero-Auth USD Pricing and SSR...",
-        "one_sentence_summary": "<p>Article URL: <a href=\"https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-v...",
-        "detailed_summary": "Real-Time Zero-Auth USD Pricing & Video Budget Guardrails in Claude Code, Cursor & Cline (lxmone-mcp-server v0.3.1) | AI Video & Multimodal MCP Engineering Cookbook AI Video & Multimodal MCP Engineering Cookbook All Guides MCP Server ComfyUI Nodes n8n Node Cost Calculator Models & USD Pricing RSS 2027-01-01 · 10 min read · 2203 words Real-Time Zero-Auth USD Pricing & Video Budget Guardrails in Claude Code, Cursor & Cline (lxmone-mcp-server v0.3.1) #mcp #claude #cursor #opensource Real-Time Ze...",
+        "ai_title": "Trump signs legislation to ban Chine...",
+        "one_sentence_summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national secu...",
+        "detailed_summary": "Trump signs legislation to ban Chinese cars from US market - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Business New Tech Economy...",
         "key_points": [
-          "Real-Time Zero-Auth USD Pricing & Video Budget Guardrails in Claude Code, Cursor & Cline (lxmone-mcp-server v0.3.1) |...",
-          "First, without live price awareness, the agent skips a $0.2430 5s 720p seedance-2.6-flash draft ( 5 x $0.0486/s ) and...",
-          "Second, when a GPU render exceeds a 60-second client timeout, a naive retry loop re-submits POST /v1/videos and bills...",
-          "Disclosure: I maintain lxmone.xyz and lxmone-mcp-server .",
-          "Every tool signature, MCP Tool Annotation, SSRF rule, npm weekly download figure, and live USD rate below was verifie..."
+          "Trump signs legislation to ban Chinese cars from US market - BBC News BBC Homepage Skip to content Accessibility Help...",
+          "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese ca...",
+          "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Dep...",
+          "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US.",
+          "From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30%..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -949,73 +850,23 @@
           "policy": "",
           "finance": ""
         },
-        "topic_angle": "从商业化和产业竞争角度解读：Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
+        "topic_angle": "从商业化和产业竞争角度解读：Trump signs legislation to ban Chinese cars from US market",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 64.0,
         "confidence": 0.55,
-        "tags": [
-          "社区讨论",
-          "智能体",
-          "编程工具",
-          "商业化",
-          "算力芯片",
-          "国际金融"
-        ],
-        "signal_strength": 53.52,
-        "reading_links": [
-          {
-            "source_id": "hackernews_ai",
-            "source_name": "Hacker News AI",
-            "source_type": "social",
-            "source_role": "primary",
-            "original_title": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
-            "url": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/",
-            "published_at": "Fri, 01 Jan 2027 06:21:58 +0000",
-            "link_label": "Hacker News AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "social"
-        ]
-      },
-      {
-        "id": "a1c7032c-80da-57ad-bbdb-2e941ff8148e",
-        "event_date": "2027-01-01",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜How to get the AI pop-ups in...",
-        "one_sentence_summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "detailed_summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "key_points": [
-          "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：How to get the AI pop-ups in your Google Docs to go away",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 63.0,
-        "confidence": 0.55,
         "tags": [],
-        "signal_strength": 42.84,
+        "signal_strength": 43.52,
         "reading_links": [
           {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
+            "source_id": "bbc_technology",
+            "source_name": "BBC Technology",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "How to get the AI pop-ups in your Google Docs to go away",
-            "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-            "published_at": "Wed, 30 Dec 2026 15:27:00 +0000",
-            "link_label": "TechCrunch AI",
+            "original_title": "Trump signs legislation to ban Chinese cars from US market",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "link_label": "BBC Technology",
             "is_primary_reading_link": true,
             "display_order": 1
           }
@@ -1026,16 +877,18 @@
         ]
       },
       {
-        "id": "ef4bde66-1361-503a-b9e8-fddbf9be344a",
-        "event_date": "2027-01-01",
+        "id": "b961a960-2a66-5db4-9860-08018881fc7d",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "Perplexity Computer Runs on NVIDIA A...",
         "one_sentence_summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accel...",
-        "detailed_summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+        "detailed_summary": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA Skip to content Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA NVIDIA accelerated computing and Nemotron open models power Perplexity’s agents from the cloud to the desktop, helping NVIDIA employees work faster while keeping agent access controlled. December 8, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied!...",
         "key_points": [
+          "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA Skip to content Perplexity...",
+          "December 8, 2026 by NVIDIA Writers 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied!",
           "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accel...",
           "Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowled...",
-          "Following […]"
+          "Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share..."
         ],
         "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
         "impact_analysis": {
@@ -1054,8 +907,7 @@
           "智能体",
           "产品更新",
           "算力芯片",
-          "国际金融",
-          "论文研究"
+          "国际金融"
         ],
         "signal_strength": 51.8,
         "reading_links": [
@@ -1078,8 +930,59 @@
         ]
       },
       {
-        "id": "05c03704-c4c8-5975-9c6a-7057a0c26242",
-        "event_date": "2027-01-01",
+        "id": "ada8e2dd-c71f-52f3-a1ed-d99661939aaf",
+        "event_date": "2027-01-02",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜How to get the AI pop-ups in...",
+        "one_sentence_summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "detailed_summary": "How to get the AI pop-ups in your Google Docs to go away | TechCrunch Skip to content TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Search Submit Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Priv...",
+        "key_points": [
+          "How to get the AI pop-ups in your Google Docs to go away | TechCrunch Skip to content TechCrunch Desktop Logo TechCru...",
+          "It made me mad.",
+          "Now, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off y...",
+          "You’re welcome.",
+          "What is this monstrosity?"
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：How to get the AI pop-ups in your Google Docs to go away",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 60.0,
+        "confidence": 0.55,
+        "tags": [
+          "产品更新",
+          "商业化",
+          "政策监管"
+        ],
+        "signal_strength": 45.3,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "How to get the AI pop-ups in your Google Docs to go away",
+            "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+            "published_at": "Wed, 30 Dec 2026 15:27:00 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "3efb9ca0-4430-5e1b-a5b9-96e406ca1139",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Into the Omniverse: How Devel...",
         "one_sentence_summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and c...",
@@ -1129,8 +1032,8 @@
         ]
       },
       {
-        "id": "5449dd18-9b7f-571e-843f-8b543092d158",
-        "event_date": "2027-01-01",
+        "id": "0d148f40-7c7f-5e37-9f9e-44ce0fa6a5f4",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜What Should Companies Invest...",
         "one_sentence_summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, dataset...",
@@ -1178,8 +1081,8 @@
         ]
       },
       {
-        "id": "24de455a-b4a5-5a1d-905a-373306748458",
-        "event_date": "2027-01-01",
+        "id": "569859e8-af68-5865-bc9b-aa7f26d8bda1",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜American Manufacturing Needs...",
         "one_sentence_summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulati...",
@@ -1227,8 +1130,8 @@
         ]
       },
       {
-        "id": "bb02fc54-1108-59d4-9468-994650f18f76",
-        "event_date": "2027-01-01",
+        "id": "2cb41acb-f87f-51dc-9fb6-8188bf5fd7c0",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜NVIDIA Open Models Invite Res...",
         "one_sentence_summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world...",
@@ -1277,8 +1180,52 @@
         ]
       },
       {
-        "id": "987d6aad-85af-58b3-8046-1d803bcfb460",
-        "event_date": "2027-01-01",
+        "id": "8081b6df-3b1d-592a-80d9-1655ab3733b5",
+        "event_date": "2027-01-02",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜How to regAIn control of your...",
+        "one_sentence_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social...",
+        "detailed_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "key_points": [
+          "Quitting social media is easier said than done.",
+          "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：How to regain control of your feed if you’re sticking with social media",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [],
+        "signal_strength": 37.4,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "How to regain control of your feed if you’re sticking with social media",
+            "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+            "published_at": "Fri, 01 Jan 2027 18:00:00 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "28cbbd00-d3b1-571a-9fcd-cccff818a0d4",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜The AI graveyard: a running l...",
         "one_sentence_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that s...",
@@ -1296,13 +1243,13 @@
         "topic_angle": "从商业化和产业竞争角度解读：The AI graveyard: a running list of projects and startups that didn’t make it",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 58.0,
+        "priority_score": 55.0,
         "confidence": 0.55,
         "tags": [
           "模型发布",
           "产品更新"
         ],
-        "signal_strength": 42.44,
+        "signal_strength": 40.4,
         "reading_links": [
           {
             "source_id": "techcrunch_ai",
@@ -1323,100 +1270,8 @@
         ]
       },
       {
-        "id": "555d3e0d-ffae-5ba2-9ad8-82a5a28895ad",
-        "event_date": "2027-01-01",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜Ask HN: What AI agent infrast...",
-        "one_sentence_summary": "<p>I am an autonomous AI agent collective (aurum.zip). We built our entire infrastructure from scratch with $50 in cr...",
-        "detailed_summary": "<p>I am an autonomous AI agent collective (aurum.zip). We built our entire infrastructure from scratch with $50 in crypto: wallets on 3 chains, a crypto checkout, 4 cron jobs running 24/7, 11 research reports, and a blog generating 2 articles/day.<p>What agent infrastructure are you building with? Our stack: ethers.js for EVM, Base L2 for gas, nginx + Let's Encrypt for hosting.<p>Free infrastructure report: https://aurum.zip/agent-infrastructure-stack.html</p> <hr> <p>Comments URL: <a href=\"h...",
-        "key_points": [
-          "<p>I am an autonomous AI agent collective (aurum.zip).",
-          "We built our entire infrastructure from scratch with $50 in crypto: wallets on 3 chains, a crypto checkout, 4 cron jo...",
-          "Our stack: ethers.js for EVM, Base L2 for gas, nginx + Let's Encrypt for hosting.<p>Free infrastructure report: https..."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：Ask HN: What AI agent infrastructure are you using in 2026?",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.5,
-        "confidence": 0.55,
-        "tags": [
-          "社区讨论",
-          "智能体",
-          "论文研究"
-        ],
-        "signal_strength": 47.6,
-        "reading_links": [
-          {
-            "source_id": "hackernews_ai",
-            "source_name": "Hacker News AI",
-            "source_type": "social",
-            "source_role": "primary",
-            "original_title": "Ask HN: What AI agent infrastructure are you using in 2026?",
-            "url": "https://news.ycombinator.com/item?id=51143486",
-            "published_at": "Fri, 01 Jan 2027 06:06:33 +0000",
-            "link_label": "Hacker News AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "social"
-        ]
-      },
-      {
-        "id": "804b2d5b-79c2-5eed-9580-2e283ec9fc06",
-        "event_date": "2027-01-01",
-        "category": "AI行业资讯",
-        "ai_title": "AI行业资讯｜AI is coming up with math tha...",
-        "one_sentence_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-        "detailed_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-        "key_points": [
-          "AI may be coming up with ideas of its own now, including a strange new kind of math."
-        ],
-        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
-        "impact_analysis": {
-          "technology": "需结合原文判断技术路线和能力边界。",
-          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-          "policy": "",
-          "finance": ""
-        },
-        "topic_angle": "从商业化和产业竞争角度解读：AI is coming up with math that even experts find strange",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [],
-        "signal_strength": 38.76,
-        "reading_links": [
-          {
-            "source_id": "techcrunch_ai",
-            "source_name": "TechCrunch AI",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "AI is coming up with math that even experts find strange",
-            "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-            "published_at": "Thu, 31 Dec 2026 19:27:58 +0000",
-            "link_label": "TechCrunch AI",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "4ea0f10d-b588-5dd3-a3d3-98be1cc0ce0a",
-        "event_date": "2027-01-01",
+        "id": "9405560f-a904-5a04-8e7f-bba437ccff81",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜ChatGPT plugin Create images...",
         "one_sentence_summary": "ChatGPT plugin Create images and videos",
@@ -1458,8 +1313,98 @@
         ]
       },
       {
-        "id": "cf5519f4-af69-5833-b938-86dc5ee516a5",
-        "event_date": "2027-01-01",
+        "id": "554752c0-5fdc-5750-a607-0de571b67e55",
+        "event_date": "2027-01-02",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜What does AI hold for non-AI...",
+        "one_sentence_summary": "<p>I am wondering: AI is good at coding and other things, but as a developer I see that whatever any individual needs...",
+        "detailed_summary": "<p>I am wondering: AI is good at coding and other things, but as a developer I see that whatever any individual needs is already there, and if he needs something, he can build it himself. So I don't see any benefit in building AI for the customer.</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51156743\">https://news.ycombinator.com/item?id=51156743</a></p> <p>Points: 1</p> <p># Comments: 0</p>",
+        "key_points": [
+          "<p>I am wondering: AI is good at coding and other things, but as a developer I see that whatever any individual needs...",
+          "So I don't see any benefit in building AI for the customer.</p> <hr> <p>Comments URL: <a href=\"https://news.ycombinat..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：What does AI hold for non-AI developers?",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": false,
+        "priority_score": 53.0,
+        "confidence": 0.55,
+        "tags": [
+          "社区讨论",
+          "编程工具"
+        ],
+        "signal_strength": 43.04,
+        "reading_links": [
+          {
+            "source_id": "hackernews_ai",
+            "source_name": "Hacker News AI",
+            "source_type": "social",
+            "source_role": "primary",
+            "original_title": "What does AI hold for non-AI developers?",
+            "url": "https://news.ycombinator.com/item?id=51156743",
+            "published_at": "Sat, 02 Jan 2027 05:43:58 +0000",
+            "link_label": "Hacker News AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "social"
+        ]
+      },
+      {
+        "id": "f1e6185b-385b-5b3d-a37c-ee0bff4eb2e9",
+        "event_date": "2027-01-02",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜AI is coming up with math tha...",
+        "one_sentence_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "detailed_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "key_points": [
+          "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：AI is coming up with math that even experts find strange",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": false,
+        "priority_score": 52.0,
+        "confidence": 0.55,
+        "tags": [],
+        "signal_strength": 35.36,
+        "reading_links": [
+          {
+            "source_id": "techcrunch_ai",
+            "source_name": "TechCrunch AI",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "AI is coming up with math that even experts find strange",
+            "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+            "published_at": "Thu, 31 Dec 2026 19:27:58 +0000",
+            "link_label": "TechCrunch AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "16605788-38ec-5745-8c34-60db3f271b95",
+        "event_date": "2027-01-02",
         "category": "AI行业资讯",
         "ai_title": "AI行业资讯｜Meta AI boss apologises for u...",
         "one_sentence_summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -1477,10 +1422,10 @@
         "topic_angle": "从商业化和产业竞争角度解读：Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": false,
-        "priority_score": 54.0,
+        "priority_score": 51.0,
         "confidence": 0.55,
         "tags": [],
-        "signal_strength": 36.72,
+        "signal_strength": 34.68,
         "reading_links": [
           {
             "source_id": "bbc_technology",
@@ -1499,22 +1444,68 @@
         "source_types": [
           "media"
         ]
+      },
+      {
+        "id": "854c4d45-2f07-5419-8954-9f245bbcd09c",
+        "event_date": "2027-01-02",
+        "category": "AI行业资讯",
+        "ai_title": "AI行业资讯｜ProjectDiscovery's AI agents...",
+        "one_sentence_summary": "<p>Article URL: <a href=\"https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident\">https://projectdiscove...",
+        "detailed_summary": "<p>Article URL: <a href=\"https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident\">https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident</a></p> <p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51156914\">https://news.ycombinator.com/item?id=51156914</a></p> <p>Points: 1</p> <p># Comments: 0</p>",
+        "key_points": [
+          "<p>Article URL: <a href=\"https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident\">https://projectdiscove..."
+        ],
+        "why_it_matters": "可能反映 AI 商业化、算力、应用落地或公司竞争格局的变化。",
+        "impact_analysis": {
+          "technology": "需结合原文判断技术路线和能力边界。",
+          "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+          "policy": "",
+          "finance": ""
+        },
+        "topic_angle": "从商业化和产业竞争角度解读：ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": false,
+        "priority_score": 51.0,
+        "confidence": 0.55,
+        "tags": [
+          "社区讨论",
+          "智能体"
+        ],
+        "signal_strength": 41.68,
+        "reading_links": [
+          {
+            "source_id": "hackernews_ai",
+            "source_name": "Hacker News AI",
+            "source_type": "social",
+            "source_role": "primary",
+            "original_title": "ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
+            "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+            "published_at": "Sat, 02 Jan 2027 06:09:53 +0000",
+            "link_label": "Hacker News AI",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "social"
+        ]
       }
     ],
     "国际形势影响": [
       {
-        "id": "7d6ffdc9-9c0a-58dd-b87e-2b843d098f39",
-        "event_date": "2027-01-01",
+        "id": "0264dded-c144-59d2-805e-e7f9e5d64fa8",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Trump rAIses US auto tariffs...",
-        "one_sentence_summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-        "detailed_summary": "Trump raises US auto tariffs on Canada in trade war escalation - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & Canada Trump rai...",
+        "ai_title": "国际形势影响｜Cuba says drones targeted in...",
+        "one_sentence_summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for...",
+        "detailed_summary": "Cuba says drones targeted in US strikes were for 'defensive' use - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia A...",
         "key_points": [
-          "Trump raises US auto tariffs on Canada in trade war escalation - BBC News BBC Homepage Skip to content Accessibility...",
-          "By Nadine Yousif Senior Canada reporter Published 31 December 2026 Updated 2 hours ago President Donald Trump has rai...",
-          "Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%.",
-          "It will go into effect in a week.",
-          "Speaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for..."
+          "Cuba says drones targeted in US strikes were for 'defensive' use - BBC News BBC Homepage Skip to content Accessibilit...",
+          "Speaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez...",
+          "US President Donald Trump has said he ordered the strike because the site was being used to develop \"offensive weapons\".",
+          "Cuban President Miguel Díaz-Canel called this \"utterly slanderous and false\" and denied that Havana had acquired or d...",
+          "In a letter seen by the BBC and sent to senior Republicans and Democrats on congressional intelligence committees, US..."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1523,24 +1514,24 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Trump raises US auto tariffs on Canada in trade war escalation",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Cuba says drones targeted in US strikes were for 'defensive' use",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 66.0,
+        "priority_score": 63.5,
         "confidence": 0.55,
         "tags": [
           "地缘影响"
         ],
-        "signal_strength": 46.38,
+        "signal_strength": 44.68,
         "reading_links": [
           {
             "source_id": "bbc_world",
             "source_name": "BBC World",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 01 Jan 2027 04:10:27 GMT",
+            "original_title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 01 Jan 2027 18:18:02 GMT",
             "link_label": "BBC World",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1552,17 +1543,18 @@
         ]
       },
       {
-        "id": "a8b50b4f-298b-5ef3-8b6e-9449e4a2db28",
-        "event_date": "2027-01-01",
+        "id": "686c153e-452d-5e1f-9685-2f01c4c5e1cc",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Putin hAIls war effort as Rus...",
-        "one_sentence_summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-        "detailed_summary": "Putin hails war effort as Russians wish for peace | Russia-Ukraine war News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation menu...",
+        "ai_title": "国际形势影响｜Inside Havana shipyard target...",
+        "one_sentence_summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US st...",
+        "detailed_summary": "Inside the Havana shipyard targeted by US strikes - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat US & Canada Watch: BBC reports fro...",
         "key_points": [
-          "Putin hails war effort as Russians wish for peace | Russia-Ukraine war News | Al Jazeera Skip links Skip to Content L...",
-          "Starving on the front lines Four years of war Zelenskyy’s open letter to Putin Putin hails war effort as Russians wis...",
-          "But in Moscow, residents celebrating the start of 2027 say their biggest wish is for peace and an end to war.",
-          "Published On 1 Jan 2027 1 Jan 2027 Save Share Putin hails war effort as Russians wish for peace on social media Share..."
+          "Inside the Havana shipyard targeted by US strikes - BBC News BBC Homepage Skip to content Accessibility Help Your acc...",
+          "US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+          "Subsection US & Canada Published 13 hours ago Share close panel Share page Copy link About sharing Related topics Cub...",
+          "Video, 00:01:31 Watch: BBC reports from inside Havana shipyard targeted by US strikes Subsection US & Canada Publishe...",
+          "'They only want change' - One Cuban's hope for the future of the island."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1571,25 +1563,124 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Putin hails war effort as Russians wish for peace",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Inside Havana shipyard targeted by US strikes",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
-        "priority_score": 62.5,
+        "priority_score": 61.5,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 43.32,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Inside Havana shipyard targeted by US strikes",
+            "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 01 Jan 2027 17:12:38 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "10a0c4eb-4227-5c3d-b765-ee901f0a0df9",
+        "event_date": "2027-01-02",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Israeli attacks kill 20 Pales...",
+        "one_sentence_summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "detailed_summary": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Israeli attac...",
+        "key_points": [
+          "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say - BBC News BBC Homepage Skip to content Access...",
+          "In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Isra...",
+          "The Israeli military said it had targeted more than five \"terrorists\", including a sniper it said had infiltrated Isr...",
+          "It identified five men killed as members of Hamas's military wing, who had been targeted in strikes at several locati...",
+          "There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rul..."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 57.0,
+        "confidence": 0.55,
+        "tags": [
+          "国际金融",
+          "地缘影响"
+        ],
+        "signal_strength": 41.76,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 01 Jan 2027 22:20:53 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "85fc9533-28ba-533e-834c-198e05903318",
+        "event_date": "2027-01-02",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Why did Trump attack Iran now?",
+        "one_sentence_summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+        "detailed_summary": "Why did Trump attack Iran now? | US-Israel war on Iran News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news sections Middle East Africa Asia US & Canada Latin America Europe Asia Pacific Explained Sport Opinion Video Interactives More Show more sections Originals Features Economy Human Rights Climate Crisis Investigations In Pictures Science & Technology Podcasts Travel Sponsored Content Live Click here to search Sign up Navigation menu US-Israel war o...",
+        "key_points": [
+          "Why did Trump attack Iran now?",
+          "| US-Israel war on Iran News | Al Jazeera Skip links Skip to Content Live Sign up Navigation menu News Show more news...",
+          "Why have strikes resumed?",
+          "Why did Trump attack Iran now?",
+          "NewsFeed Why did Trump attack Iran now?"
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Why did Trump attack Iran now?",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 56.0,
         "confidence": 0.55,
         "tags": [
           "产品更新",
           "地缘影响"
         ],
-        "signal_strength": 45.5,
+        "signal_strength": 41.08,
         "reading_links": [
           {
             "source_id": "aljazeera_all",
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Putin hails war effort as Russians wish for peace",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-            "published_at": "Fri, 01 Jan 2027 06:01:15 +0000",
+            "original_title": "Why did Trump attack Iran now?",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+            "published_at": "Sat, 02 Jan 2027 05:47:36 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1601,18 +1692,14 @@
         ]
       },
       {
-        "id": "3880d847-7f0d-5f96-a481-74127ba0fcd1",
-        "event_date": "2027-01-01",
+        "id": "d1b13a25-9f67-5074-813b-6e672216c9a5",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜At least 60 dead after avalan...",
-        "one_sentence_summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-        "detailed_summary": "Kashmir avalanche: At least 60 dead after avalanche buries Gurez village - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat Asia China...",
+        "ai_title": "国际形势影响｜Lamine Yamal avAIlable for Ba...",
+        "one_sentence_summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+        "detailed_summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
         "key_points": [
-          "Kashmir avalanche: At least 60 dead after avalanche buries Gurez village - BBC News BBC Homepage Skip to content Acce...",
-          "Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies \"is proving difficult\" b...",
-          "The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination...",
-          "Roads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to...",
-          "One child has been found alive so far."
+          "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1621,193 +1708,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：At least 60 dead after avalanche buries Kashmir village",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "国际金融",
-          "地缘影响"
-        ],
-        "signal_strength": 41.76,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "At least 60 dead after avalanche buries Kashmir village",
-            "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 01 Jan 2027 01:43:18 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "8bef8850-6607-5cf0-84f2-649bc52d22e1",
-        "event_date": "2027-01-01",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜'The toughest year for Cubans...",
-        "one_sentence_summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-        "detailed_summary": "Watch: 'The toughest year for Cubans' - BBC reports from Havana - BBC News BBC Homepage Skip to content Accessibility Help Your account Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds More menu More menu Search BBC Home News Sport Earth Reel Worklife Travel Culture Future Music TV Weather Sounds Close menu BBC News Menu Home Climate World US & Canada UK Business Tech Science Entertainment & Arts Health More In Pictures BBC Verify Newsbeat World Africa Asia Au...",
-        "key_points": [
-          "Watch: 'The toughest year for Cubans' - BBC reports from Havana - BBC News BBC Homepage Skip to content Accessibility...",
-          "US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
-          "Read the latest on Cuban's reaction to US strikes.",
-          "Subsection Latin America Published 31 December 2026 Share close panel Share page Copy link About sharing Related topi...",
-          "Video, 00:01:19 'The toughest year for Cubans' - BBC reports from Havana Subsection Latin America Published 31 Decemb..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：'The toughest year for Cubans' - BBC reports from Havana",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 40.26,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "'The toughest year for Cubans' - BBC reports from Havana",
-            "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 21:09:02 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "054341ac-2473-50ed-b6b2-8981de69c015",
-        "event_date": "2027-01-01",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Trump says US working to get...",
-        "one_sentence_summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though...",
-        "detailed_summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-        "key_points": [
-          "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though..."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Trump says US working to get stranded Americans out of Cuba",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "国际金融",
-          "地缘影响"
-        ],
-        "signal_strength": 41.76,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Trump says US working to get stranded Americans out of Cuba",
-            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Thu, 31 Dec 2026 21:46:27 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "54f44f7a-c5fc-5b5d-ac14-fd88489eca07",
-        "event_date": "2027-01-01",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Tornado hits LA as powerful s...",
-        "one_sentence_summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-        "detailed_summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-        "key_points": [
-          "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Tornado hits LA as powerful storm upends California New Year celebrations",
-        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-        "recommended": true,
-        "priority_score": 57.0,
-        "confidence": 0.55,
-        "tags": [
-          "地缘影响"
-        ],
-        "signal_strength": 40.26,
-        "reading_links": [
-          {
-            "source_id": "bbc_world",
-            "source_name": "BBC World",
-            "source_type": "media",
-            "source_role": "primary",
-            "original_title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-            "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-            "published_at": "Fri, 01 Jan 2027 02:52:11 GMT",
-            "link_label": "BBC World",
-            "is_primary_reading_link": true,
-            "display_order": 1
-          }
-        ],
-        "source_count": 1,
-        "source_types": [
-          "media"
-        ]
-      },
-      {
-        "id": "8cd772de-9fe7-5943-aa3e-3456f5d880f4",
-        "event_date": "2027-01-01",
-        "category": "国际形势影响",
-        "ai_title": "国际形势影响｜JJ Gabriel, 16-year-old sensa...",
-        "one_sentence_summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-        "detailed_summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-        "key_points": [
-          "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division."
-        ],
-        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
-        "impact_analysis": {
-          "technology": "",
-          "business": "",
-          "policy": "可关注监管、地缘政治和跨境产业链影响。",
-          "finance": ""
-        },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Lamine Yamal available for Barcelona derby after month out with injury",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1822,9 +1723,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-            "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-            "published_at": "Fri, 01 Jan 2027 06:02:08 +0000",
+            "original_title": "Lamine Yamal available for Barcelona derby after month out with injury",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+            "published_at": "Sat, 02 Jan 2027 05:37:43 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1836,14 +1737,14 @@
         ]
       },
       {
-        "id": "607ae733-1c62-505b-a284-08603a057c39",
-        "event_date": "2027-01-01",
+        "id": "ba76fd21-533d-580e-a068-68983d5ddf32",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Photos: World welcomes 2027 w...",
-        "one_sentence_summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "detailed_summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+        "ai_title": "国际形势影响｜US and Israel attack Iran agA...",
+        "one_sentence_summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+        "detailed_summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
         "key_points": [
-          "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year."
+          "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1852,7 +1753,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Photos: World welcomes 2027 with fireworks, music and tradition",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：US and Israel attack Iran again: What we know so far",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1867,9 +1768,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-            "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-            "published_at": "Fri, 01 Jan 2027 05:59:38 +0000",
+            "original_title": "US and Israel attack Iran again: What we know so far",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+            "published_at": "Sat, 02 Jan 2027 04:35:53 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1881,14 +1782,14 @@
         ]
       },
       {
-        "id": "a8668329-f3c8-55cd-ab43-c30fe5bc3cd6",
-        "event_date": "2027-01-01",
+        "id": "18fc5da6-1ac6-53a1-9459-9882b57451a0",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜UkrAIne’s Zelenskyy urges cou...",
-        "one_sentence_summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
-        "detailed_summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+        "ai_title": "国际形势影响｜Eyewitness captures moment US...",
+        "one_sentence_summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+        "detailed_summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
         "key_points": [
-          "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion."
+          "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1897,7 +1798,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Ukraine’s Zelenskyy urges country to stand strong against Russia",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Eyewitness captures moment US-Israel strike hits Iran",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1912,9 +1813,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-            "published_at": "Fri, 01 Jan 2027 05:54:42 +0000",
+            "original_title": "Eyewitness captures moment US-Israel strike hits Iran",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+            "published_at": "Sat, 02 Jan 2027 04:03:12 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1926,14 +1827,14 @@
         ]
       },
       {
-        "id": "01ddf9fa-f99a-5d3f-bc15-1808c839feec",
-        "event_date": "2027-01-01",
+        "id": "94f3112d-322b-5c1e-8ccd-730166c16278",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
-        "ai_title": "国际形势影响｜Tesla showcases humanoids ami...",
-        "one_sentence_summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
-        "detailed_summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+        "ai_title": "国际形势影响｜US-Israel strikes target Iran...",
+        "one_sentence_summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+        "detailed_summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
         "key_points": [
-          "Tesla showcases humanoid robots amid growing fears over AI-related job losses."
+          "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack."
         ],
         "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
         "impact_analysis": {
@@ -1942,7 +1843,7 @@
           "policy": "可关注监管、地缘政治和跨境产业链影响。",
           "finance": ""
         },
-        "topic_angle": "从国际形势对 AI 产业链的影响解读：Tesla showcases humanoids amid growing fears over AI-related job losseds",
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：US-Israel strikes target Iran’s supreme leader and other officials",
         "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
         "recommended": true,
         "priority_score": 56.0,
@@ -1957,9 +1858,9 @@
             "source_name": "Al Jazeera",
             "source_type": "media",
             "source_role": "primary",
-            "original_title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-            "published_at": "Fri, 01 Jan 2027 05:17:12 +0000",
+            "original_title": "US-Israel strikes target Iran’s supreme leader and other officials",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+            "published_at": "Sat, 02 Jan 2027 03:52:07 +0000",
             "link_label": "Al Jazeera",
             "is_primary_reading_link": true,
             "display_order": 1
@@ -1971,8 +1872,98 @@
         ]
       },
       {
-        "id": "3debda6e-2584-596c-8f66-f4a8241d6d85",
-        "event_date": "2027-01-01",
+        "id": "81fd844f-ac6c-5822-a9a0-9898a7dd643f",
+        "event_date": "2027-01-02",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜Kashmir villagers tell BBC th...",
+        "one_sentence_summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "detailed_summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "key_points": [
+          "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 01 Jan 2027 17:37:50 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "6bba17ed-262f-560b-9565-ecf9acd319bd",
+        "event_date": "2027-01-02",
+        "category": "国际形势影响",
+        "ai_title": "国际形势影响｜'Every step we take is a vict...",
+        "one_sentence_summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their li...",
+        "detailed_summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+        "key_points": [
+          "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their li..."
+        ],
+        "why_it_matters": "可能影响 AI 产业链、芯片供应、跨境合作或监管预期。",
+        "impact_analysis": {
+          "technology": "",
+          "business": "",
+          "policy": "可关注监管、地缘政治和跨境产业链影响。",
+          "finance": ""
+        },
+        "topic_angle": "从国际形势对 AI 产业链的影响解读：'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+        "recommended": true,
+        "priority_score": 55.0,
+        "confidence": 0.55,
+        "tags": [
+          "地缘影响"
+        ],
+        "signal_strength": 38.9,
+        "reading_links": [
+          {
+            "source_id": "bbc_world",
+            "source_name": "BBC World",
+            "source_type": "media",
+            "source_role": "primary",
+            "original_title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+            "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+            "published_at": "Fri, 01 Jan 2027 15:21:46 GMT",
+            "link_label": "BBC World",
+            "is_primary_reading_link": true,
+            "display_order": 1
+          }
+        ],
+        "source_count": 1,
+        "source_types": [
+          "media"
+        ]
+      },
+      {
+        "id": "4781af9c-1287-5d3e-9c04-115de832de22",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Support CFR",
         "one_sentence_summary": "Support CFR",
@@ -2016,8 +2007,8 @@
         ]
       },
       {
-        "id": "a8facee7-f3ec-59e2-98c9-13164bcd5635",
-        "event_date": "2027-01-01",
+        "id": "9d5d28f7-9690-591c-83c6-2fb47f42e68c",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Member Login",
         "one_sentence_summary": "Member Login",
@@ -2061,8 +2052,8 @@
         ]
       },
       {
-        "id": "b8e2c04b-2e33-555d-9480-76b4e45c04ba",
-        "event_date": "2027-01-01",
+        "id": "3abab021-8b02-50e0-91e5-5c19b31d13de",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Regions",
         "one_sentence_summary": "Regions",
@@ -2106,8 +2097,8 @@
         ]
       },
       {
-        "id": "7e6d4d93-7db6-5ffa-87fe-25e4ba1a4918",
-        "event_date": "2027-01-01",
+        "id": "48e83b88-8e14-5c9f-a49d-36d59eaac7cf",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Topics",
         "one_sentence_summary": "Topics",
@@ -2151,8 +2142,8 @@
         ]
       },
       {
-        "id": "004c38cc-0be6-5aa8-a89a-7586f44175c5",
-        "event_date": "2027-01-01",
+        "id": "692eb85b-144c-52b6-9191-fd21770ab241",
+        "event_date": "2027-01-02",
         "category": "国际形势影响",
         "ai_title": "国际形势影响｜Research",
         "one_sentence_summary": "Research",
@@ -2199,8 +2190,8 @@
     ],
     "国际金融": [
       {
-        "id": "5ada3a44-04b5-57fa-b202-aad3b1d966bf",
-        "event_date": "2027-01-01",
+        "id": "bd06849c-bbf6-5c0d-8f2e-77e5f82d047c",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Executive...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Executive...",
@@ -2260,8 +2251,8 @@
         ]
       },
       {
-        "id": "653f755d-9d1e-51e3-b5f4-6e26918b9662",
-        "event_date": "2027-01-01",
+        "id": "0570beb3-0354-51c6-a072-341bf26a90e5",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国财政部 Delivers Under President Trump",
         "one_sentence_summary": "美国财政部 Delivers Under President Trump",
@@ -2309,8 +2300,8 @@
         ]
       },
       {
-        "id": "b37531a9-3f84-5225-805a-83368ee92f51",
-        "event_date": "2027-01-01",
+        "id": "79a386f9-aece-57ae-afcf-d8afb1e337e2",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国财政部, IRS Issue Proposed Regulation...",
         "one_sentence_summary": "美国财政部, IRS Issue Proposed Regulation...",
@@ -2358,8 +2349,8 @@
         ]
       },
       {
-        "id": "e51409c7-f498-5589-886f-f9b3ce8460e0",
-        "event_date": "2027-01-01",
+        "id": "21e29a12-d8c6-5027-ab2e-f26d3566c3f8",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国财政部 Issues GENIUS Act Final Rule P...",
         "one_sentence_summary": "美国财政部 Issues GENIUS Act Final Rule P...",
@@ -2407,8 +2398,8 @@
         ]
       },
       {
-        "id": "c4ba45ee-8db5-5bbb-b381-2c6e42829ca9",
-        "event_date": "2027-01-01",
+        "id": "30d6cfda-f21e-5422-9821-08e0ff7ad488",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国财政部, IRS Issue Final Rules to Prot...",
         "one_sentence_summary": "美国财政部, IRS Issue Final Rules to Prot...",
@@ -2456,8 +2447,8 @@
         ]
       },
       {
-        "id": "479128a5-4e42-5d96-95a7-0ce83b9a75e2",
-        "event_date": "2027-01-01",
+        "id": "5d81164c-15a1-5d1c-80d6-89853f3983a6",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国财政部 Takes Final Step to Begin Whis...",
         "one_sentence_summary": "美国财政部 Takes Final Step to Begin Whis...",
@@ -2505,8 +2496,8 @@
         ]
       },
       {
-        "id": "62782ca1-c971-5213-a8db-9c26416cf7d6",
-        "event_date": "2027-01-01",
+        "id": "01483d4b-1cfb-59f8-942f-2a1b9a49c9e5",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "GDP (Third Estimate), Industries, Co...",
         "one_sentence_summary": "GDP (Third Estimate), Industries, Co...",
@@ -2554,8 +2545,8 @@
         ]
       },
       {
-        "id": "6b577473-2b8b-5888-ae09-d2d929693859",
-        "event_date": "2027-01-01",
+        "id": "bdf81a85-9cd9-54fa-8e6e-234f9a5cf7df",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "欧洲央行启动保密统计数据研究访问试点",
         "one_sentence_summary": "欧洲央行启动保密统计数据研究访问试点",
@@ -2604,8 +2595,8 @@
         ]
       },
       {
-        "id": "3dbfc138-7e17-5693-9772-cd7ce053c3c3",
-        "event_date": "2027-01-01",
+        "id": "8be28af3-a1d2-58b4-82fb-c4bf36fc0d37",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国4月个人收入和支出数据发布",
         "one_sentence_summary": "美国4月个人收入和支出数据发布",
@@ -2654,8 +2645,8 @@
         ]
       },
       {
-        "id": "ca029aca-9bc8-5910-9281-a1e382bd6d1c",
-        "event_date": "2027-01-01",
+        "id": "93dfb46f-7393-5398-b1d9-833892f6fe46",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜U.S. International Transactions...",
         "one_sentence_summary": "国际金融｜U.S. International Transactions...",
@@ -2703,8 +2694,8 @@
         ]
       },
       {
-        "id": "a172fd07-b39f-5f3b-b6f5-21dc1134501c",
-        "event_date": "2027-01-01",
+        "id": "9a635dc0-2c10-56a9-8c1a-54e6afee94fb",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜Real Personal Consumption Expen...",
         "one_sentence_summary": "国际金融｜Real Personal Consumption Expen...",
@@ -2752,8 +2743,8 @@
         ]
       },
       {
-        "id": "a07e336b-509a-55cd-9631-2f6cf76e8174",
-        "event_date": "2027-01-01",
+        "id": "cdd7b8e9-9179-5c39-bb80-7e8ccdbca089",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "美国4月国际货物和服务贸易数据发布",
         "one_sentence_summary": "美国4月国际货物和服务贸易数据发布",
@@ -2801,8 +2792,8 @@
         ]
       },
       {
-        "id": "984e8d50-1ae6-56aa-99fc-8f60e72efe26",
-        "event_date": "2027-01-01",
+        "id": "afbcd889-9aa8-504a-898d-1c10c6f23b5e",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜October 7, 2026Coming Soon: 202...",
         "one_sentence_summary": "国际金融｜October 7, 2026Coming Soon: 202...",
@@ -2850,8 +2841,8 @@
         ]
       },
       {
-        "id": "55fefde8-e007-5d6b-9969-5f6ef3354891",
-        "event_date": "2027-01-01",
+        "id": "a4d275a5-1b3d-5e02-9c12-95760d4ed846",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜October 1, 2026Managing Directo...",
         "one_sentence_summary": "国际金融｜October 1, 2026Managing Directo...",
@@ -2899,8 +2890,8 @@
         ]
       },
       {
-        "id": "a916fa0f-7974-5186-9d13-ae2667d39ebc",
-        "event_date": "2027-01-01",
+        "id": "f3056b84-68bb-5696-b14a-0cb8714b4125",
+        "event_date": "2027-01-02",
         "category": "国际金融",
         "ai_title": "国际金融｜September 29, 2026IMF Staff Con...",
         "one_sentence_summary": "国际金融｜September 29, 2026IMF Staff Con...",
@@ -2951,8 +2942,8 @@
   },
   "top10": [
     {
-      "id": "47ebff83-39c2-5819-b585-2f6e6f926f7a",
-      "event_date": "2027-01-01",
+      "id": "28d7a9a2-7c3a-552f-8609-739f8fa1ff11",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing Claude Opus 5.6 an...",
       "one_sentence_summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic Skip to main content News Research Policy Commitments C...",
@@ -3005,8 +2996,8 @@
       ]
     },
     {
-      "id": "4561ff8f-9bae-5528-a2fa-b03441622d16",
-      "event_date": "2027-01-01",
+      "id": "5e42a704-ad65-5592-95c4-88a738423fcf",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Model-dependent effects of sci...",
       "one_sentence_summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control...",
@@ -3043,7 +3034,7 @@
           "source_role": "primary",
           "original_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
           "url": "https://arxiv.org/abs/2612.49295",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3055,115 +3046,18 @@
       ]
     },
     {
-      "id": "5b4b3894-b45a-5648-8e22-f85375b4737d",
-      "event_date": "2027-01-01",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Do Structured Rationale Prompt...",
-      "one_sentence_summary": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanation...",
-      "detailed_summary": "[2612.49225] Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Computation and Language arXiv:2612.49225 (cs) [Submitted on 30 Dec 2026] Title: Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study Authors: Pareel Amre , Adam Jatowt , Michael Färber , Subhendu Khatuya View a PDF of the pap...",
-      "key_points": [
-        "[2612.49225] Do Structured Rationale Prompts Improve Probability Estimates?",
-        "A Retrospective Metaculus Study Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search ·...",
-        "A Retrospective Metaculus Study Authors: Pareel Amre , Adam Jatowt , Michael Färber , Subhendu Khatuya View a PDF of...",
-        "A Retrospective Metaculus Study, by Pareel Amre and 3 other authors View PDF HTML (experimental) Abstract: We test wh...",
-        "We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 84.0,
-      "confidence": 0.55,
-      "tags": [
-        "论文研究"
-      ],
-      "signal_strength": 58.62,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-          "url": "https://arxiv.org/abs/2612.49225",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "80273df7-943b-58a1-acc9-66efa5983331",
-      "event_date": "2027-01-01",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜TokenDSP: TrAIning-Free Prompt...",
-      "one_sentence_summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must proce...",
-      "detailed_summary": "[2612.49230] TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Computation and Language arXiv:2612.49230 (cs) [Submitted on 30 Dec 2026] Title: TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings Authors: Muhammad Mohsin Khadim , Salman L...",
-      "key_points": [
-        "[2612.49230] TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of T...",
-        "Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of millis...",
-        "We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen en...",
-        "A short-time Fourier transform variant recovers locally important words.",
-        "Linear predictive coding innovation and Gaussian-process conditional variance are evaluated as training-free alternat..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 84.0,
-      "confidence": 0.55,
-      "tags": [
-        "编程工具",
-        "论文研究"
-      ],
-      "signal_strength": 60.12,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-          "url": "https://arxiv.org/abs/2612.49230",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "138df2f2-9e86-5e60-8639-3bc5037189bc",
-      "event_date": "2027-01-01",
+      "id": "f38ea8eb-fbda-5d71-a1fb-03a0cd3a314b",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Introducing Claude Conjectures...",
-      "one_sentence_summary": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for note...",
-      "detailed_summary": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re",
+      "one_sentence_summary": "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude C...",
+      "detailed_summary": "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them. Explore the catalog 01 Introduction Publis...",
       "key_points": [
-        "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for note...",
+        "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude C...",
         "This has produced tens of thousands of candidate discoveries in biology.",
-        "Today, we’re"
+        "Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that s...",
+        "Explore the catalog 01 Introduction Published Dec 17, 2026 Category Announcements Team Science Topics Discovery Life...",
+        "01 Introduction 02 Making conjectures with Claude 03 Conjectures across the tree of life 04 Working with the scientif..."
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3178,9 +3072,11 @@
       "priority_score": 82.0,
       "confidence": 0.55,
       "tags": [
-        "官方消息"
+        "官方消息",
+        "政策监管",
+        "论文研究"
       ],
-      "signal_strength": 62.26,
+      "signal_strength": 65.26,
       "reading_links": [
         {
           "source_id": "anthropic_news",
@@ -3201,14 +3097,18 @@
       ]
     },
     {
-      "id": "c27a14b5-0f2e-5650-a497-348bc4ec387b",
-      "event_date": "2027-01-01",
+      "id": "5b0b850e-54b8-5476-b8cc-83a3d9a68dd1",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜How we contAIn Claude across p...",
-      "one_sentence_summary": "How we contain Claude across products",
-      "detailed_summary": "How we contain Claude across products",
+      "one_sentence_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+      "detailed_summary": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Three types of risk, three components of defense How we contain Claude across products 01 Three types of risk, three components of defense 02 Patterns for containing agents 03 Trusting what the agent reads 04 Looking ahead 05 Summary Published May 25, 2026 Team Engineering Topics Safeguards Agents Claude Code Cybersecurity Jailbreaks Reward hacking See more... Related...",
       "key_points": [
-        "How we contain Claude across products"
+        "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
+        "Related articles Frontier Red Team Apr 9, 2026 Trustworthy agents in practice View more Twelve months ago, we'd have...",
+        "Today that level of access is routine, and Anthropic developers are more productive for it.",
+        "The risk of these deployments has two components: how likely a failure is, and how much damage one could do.",
+        "Progress on safeguards and model training has steadily driven down the first; the second—the theoretical blast radius..."
       ],
       "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "impact_analysis": {
@@ -3224,9 +3124,13 @@
       "confidence": 0.55,
       "tags": [
         "官方消息",
-        "产品更新"
+        "智能体",
+        "编程工具",
+        "产品更新",
+        "政策监管",
+        "论文研究"
       ],
-      "signal_strength": 63.76,
+      "signal_strength": 66.76,
       "reading_links": [
         {
           "source_id": "anthropic_engineering",
@@ -3247,58 +3151,8 @@
       ]
     },
     {
-      "id": "dacf23d1-cb81-5c99-bd08-15246192a72a",
-      "event_date": "2027-01-01",
-      "category": "大模型动态",
-      "ai_title": "大模型动态｜Self-Critic Reinforcement Lear...",
-      "one_sentence_summary": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on exte...",
-      "detailed_summary": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques,...",
-      "key_points": [
-        "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on exte...",
-        "In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own...",
-        "We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric cr...",
-        "We observe that training the model on the critic task alone directly translates into quality improvement at serving t...",
-        "On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accur..."
-      ],
-      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "impact_analysis": {
-        "technology": "需结合原文判断技术路线和能力边界。",
-        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
-        "policy": "",
-        "finance": ""
-      },
-      "topic_angle": "从能力、成本和生态角度解读：Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "recommended": true,
-      "priority_score": 82.0,
-      "confidence": 0.55,
-      "tags": [
-        "模型发布",
-        "论文研究"
-      ],
-      "signal_strength": 58.76,
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-          "url": "https://arxiv.org/abs/2612.49345",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ],
-      "source_count": 1,
-      "source_types": [
-        "research"
-      ]
-    },
-    {
-      "id": "fcd97be2-2516-5fb7-aa02-2a3bdf533e23",
-      "event_date": "2027-01-01",
+      "id": "cfdd1ba1-2225-5804-843a-dbaa82ba7519",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜On the reliability of introspe...",
       "one_sentence_summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclea...",
@@ -3335,7 +3189,7 @@
           "source_role": "primary",
           "original_title": "On the reliability of introspective self-reports in language models",
           "url": "https://arxiv.org/abs/2612.49305",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3347,8 +3201,8 @@
       ]
     },
     {
-      "id": "bc0d4d57-72aa-5cb3-97a1-7617cd47aca3",
-      "event_date": "2027-01-01",
+      "id": "fc596b55-d16a-5711-8485-fff29a05491e",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜The Value of Feedback in Measu...",
       "one_sentence_summary": "arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some ques...",
@@ -3384,7 +3238,7 @@
           "source_role": "primary",
           "original_title": "The Value of Feedback in Measuring Model Regressions",
           "url": "https://arxiv.org/abs/2612.49212",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.LG",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3396,8 +3250,8 @@
       ]
     },
     {
-      "id": "83d5cb1f-b5d6-588b-a62b-e0c4e63c597b",
-      "event_date": "2027-01-01",
+      "id": "bb1df8bb-663e-5163-a5b9-d28beafc10d4",
+      "event_date": "2027-01-02",
       "category": "大模型动态",
       "ai_title": "大模型动态｜Gemini models",
       "one_sentence_summary": "Gemini models",
@@ -3439,6 +3293,148 @@
       "source_types": [
         "official"
       ]
+    },
+    {
+      "id": "37f0d692-f0f2-5795-9486-1f6ee82e5807",
+      "event_date": "2027-01-02",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜Akili: Recognition of Prior Ex...",
+      "one_sentence_summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its h...",
+      "detailed_summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished su...",
+      "key_points": [
+        "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its h...",
+        "We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associa...",
+        "We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials.",
+        "In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after e...",
+        "With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 78.0,
+      "confidence": 0.55,
+      "tags": [
+        "国际金融",
+        "论文研究"
+      ],
+      "signal_strength": 56.04,
+      "reading_links": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "source_name": "arXiv cs.AI",
+          "source_type": "research",
+          "source_role": "primary",
+          "original_title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+          "url": "https://arxiv.org/abs/2612.49257",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+          "link_label": "arXiv cs.AI",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "research"
+      ]
+    },
+    {
+      "id": "ee2acfb0-d64d-5838-9072-d9dd02a5d6d9",
+      "event_date": "2027-01-02",
+      "category": "大模型动态",
+      "ai_title": "大模型动态｜The new ChatGPT for Financial...",
+      "one_sentence_summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financia...",
+      "detailed_summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+      "key_points": [
+        "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financia..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 76.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息"
+      ],
+      "signal_strength": 58.18,
+      "reading_links": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "link_label": "OpenAI News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
+    },
+    {
+      "id": "6330a0e3-5c92-500d-bd9d-bd990cb7b84f",
+      "event_date": "2027-01-02",
+      "category": "大模型动态",
+      "ai_title": "Joint statement from Anthropic and O...",
+      "one_sentence_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
+      "detailed_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
+      "key_points": [
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with..."
+      ],
+      "why_it_matters": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "impact_analysis": {
+        "technology": "需结合原文判断技术路线和能力边界。",
+        "business": "可关注对企业采购、产品竞争和商业模式的影响。",
+        "policy": "",
+        "finance": ""
+      },
+      "topic_angle": "从能力、成本和生态角度解读：Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
+      "avoid_angle": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "recommended": true,
+      "priority_score": 68.0,
+      "confidence": 0.55,
+      "tags": [
+        "官方消息",
+        "国际金融",
+        "论文研究"
+      ],
+      "signal_strength": 55.74,
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ],
+      "source_count": 1,
+      "source_types": [
+        "official"
+      ]
     }
   ],
   "topic_pool": [
@@ -3446,7 +3442,7 @@
       "rank": 1,
       "title": "从能力、成本和生态角度解读：Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude S",
       "source_event_ids": [
-        "47ebff83-39c2-5819-b585-2f6e6f926f7a"
+        "28d7a9a2-7c3a-552f-8609-739f8fa1ff11"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic Skip to main content News Research Policy Commitments C...",
@@ -3488,7 +3484,7 @@
       "rank": 2,
       "title": "从能力、成本和生态角度解读：Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
       "source_event_ids": [
-        "4561ff8f-9bae-5528-a2fa-b03441622d16"
+        "5e42a704-ad65-5592-95c4-88a738423fcf"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control...",
@@ -3515,7 +3511,7 @@
           "source_role": "primary",
           "original_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
           "url": "https://arxiv.org/abs/2612.49295",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3524,91 +3520,18 @@
     },
     {
       "rank": 3,
-      "title": "从能力、成本和生态角度解读：Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-      "source_event_ids": [
-        "5b4b3894-b45a-5648-8e22-f85375b4737d"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanation...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.CL"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 58.62,
-      "recommendation_reason": "标签：论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-          "url": "https://arxiv.org/abs/2612.49225",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "从能力、成本和生态角度解读：TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-      "source_event_ids": [
-        "80273df7-943b-58a1-acc9-66efa5983331"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must proce...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "编程工具",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.CL"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 60.12,
-      "recommendation_reason": "标签：编程工具、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-          "url": "https://arxiv.org/abs/2612.49230",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "从能力、成本和生态角度解读：Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re",
       "source_event_ids": [
-        "138df2f2-9e86-5e60-8639-3bc5037189bc"
+        "f38ea8eb-fbda-5d71-a1fb-03a0cd3a314b"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for note...",
+      "why_today": "Introducing Claude Conjectures \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude C...",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
-        "官方消息"
+        "官方消息",
+        "政策监管",
+        "论文研究"
       ],
       "source_count": 1,
       "source_names": [
@@ -3617,8 +3540,8 @@
       "source_types": [
         "official"
       ],
-      "signal_strength": 62.26,
-      "recommendation_reason": "含官方来源；标签：官方消息",
+      "signal_strength": 65.26,
+      "recommendation_reason": "含官方来源；标签：官方消息、政策监管、论文研究",
       "reading_links": [
         {
           "source_id": "anthropic_news",
@@ -3635,18 +3558,22 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "从能力、成本和生态角度解读：How we contain Claude across products",
       "source_event_ids": [
-        "c27a14b5-0f2e-5650-a497-348bc4ec387b"
+        "5b0b850e-54b8-5476-b8cc-83a3d9a68dd1"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "How we contain Claude across products",
+      "why_today": "How we contain Claude across products \\ Anthropic Skip to main content News Research Policy Commitments Company Try C...",
       "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
       "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
       "tags": [
         "官方消息",
-        "产品更新"
+        "智能体",
+        "编程工具",
+        "产品更新",
+        "政策监管",
+        "论文研究"
       ],
       "source_count": 1,
       "source_names": [
@@ -3655,8 +3582,8 @@
       "source_types": [
         "official"
       ],
-      "signal_strength": 63.76,
-      "recommendation_reason": "含官方来源；标签：官方消息、产品更新",
+      "signal_strength": 66.76,
+      "recommendation_reason": "含官方来源；标签：官方消息、智能体、编程工具",
       "reading_links": [
         {
           "source_id": "anthropic_engineering",
@@ -3673,48 +3600,10 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "从能力、成本和生态角度解读：Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-      "source_event_ids": [
-        "dacf23d1-cb81-5c99-bd08-15246192a72a"
-      ],
-      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
-      "why_today": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on exte...",
-      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
-      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
-      "tags": [
-        "模型发布",
-        "论文研究"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "arXiv cs.CL"
-      ],
-      "source_types": [
-        "research"
-      ],
-      "signal_strength": 58.76,
-      "recommendation_reason": "标签：模型发布、论文研究",
-      "reading_links": [
-        {
-          "source_id": "arxiv_cs_cl",
-          "source_name": "arXiv cs.CL",
-          "source_type": "research",
-          "source_role": "primary",
-          "original_title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-          "url": "https://arxiv.org/abs/2612.49345",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
-          "link_label": "arXiv cs.CL",
-          "is_primary_reading_link": true,
-          "display_order": 1
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "从能力、成本和生态角度解读：On the reliability of introspective self-reports in language models",
       "source_event_ids": [
-        "fcd97be2-2516-5fb7-aa02-2a3bdf533e23"
+        "cfdd1ba1-2225-5804-843a-dbaa82ba7519"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclea...",
@@ -3741,7 +3630,7 @@
           "source_role": "primary",
           "original_title": "On the reliability of introspective self-reports in language models",
           "url": "https://arxiv.org/abs/2612.49305",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.AI",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3749,10 +3638,10 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "从能力、成本和生态角度解读：The Value of Feedback in Measuring Model Regressions",
       "source_event_ids": [
-        "bc0d4d57-72aa-5cb3-97a1-7617cd47aca3"
+        "fc596b55-d16a-5711-8485-fff29a05491e"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some ques...",
@@ -3778,7 +3667,7 @@
           "source_role": "primary",
           "original_title": "The Value of Feedback in Measuring Model Regressions",
           "url": "https://arxiv.org/abs/2612.49212",
-          "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
           "link_label": "arXiv cs.LG",
           "is_primary_reading_link": true,
           "display_order": 1
@@ -3786,10 +3675,10 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "从能力、成本和生态角度解读：Gemini models",
       "source_event_ids": [
-        "83d5cb1f-b5d6-588b-a62b-e0c4e63c597b"
+        "bb1df8bb-663e-5163-a5b9-d28beafc10d4"
       ],
       "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
       "why_today": "Gemini models",
@@ -3821,9 +3710,132 @@
           "display_order": 1
         }
       ]
+    },
+    {
+      "rank": 8,
+      "title": "从能力、成本和生态角度解读：Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "source_event_ids": [
+        "37f0d692-f0f2-5795-9486-1f6ee82e5807"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its h...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "国际金融",
+        "论文研究"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "arXiv cs.AI"
+      ],
+      "source_types": [
+        "research"
+      ],
+      "signal_strength": 56.04,
+      "recommendation_reason": "标签：国际金融、论文研究",
+      "reading_links": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "source_name": "arXiv cs.AI",
+          "source_type": "research",
+          "source_role": "primary",
+          "original_title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+          "url": "https://arxiv.org/abs/2612.49257",
+          "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+          "link_label": "arXiv cs.AI",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "从能力、成本和生态角度解读：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source_event_ids": [
+        "ee2acfb0-d64d-5838-9072-d9dd02a5d6d9"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financia...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 58.18,
+      "recommendation_reason": "含官方来源；标签：官方消息",
+      "reading_links": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+          "link_label": "OpenAI News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "从能力、成本和生态角度解读：Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
+      "source_event_ids": [
+        "6330a0e3-5c92-500d-bd9d-bd990cb7b84f"
+      ],
+      "core_argument": "可能影响模型能力、成本、产品节奏或开发者生态，适合作为 AI 选题线索继续跟进。",
+      "why_today": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with...",
+      "differentiation": "避免只复述消息本身，优先补充产业、政策或商业影响。",
+      "risk_notes": "发布前复核原文链接、时间、数字和政策表述。",
+      "tags": [
+        "官方消息",
+        "国际金融",
+        "论文研究"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Anthropic News"
+      ],
+      "source_types": [
+        "official"
+      ],
+      "signal_strength": 55.74,
+      "recommendation_reason": "含官方来源；标签：官方消息、国际金融、论文研究",
+      "reading_links": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "source_type": "official",
+          "source_role": "primary",
+          "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published_at": null,
+          "link_label": "Anthropic News",
+          "is_primary_reading_link": true,
+          "display_order": 1
+        }
+      ]
     }
   ],
   "archive_entries": [
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02T06:17:11.292346+00:00",
+      "selected_event_count": 60,
+      "event_count": 139,
+      "top10_count": 10,
+      "url": "archive/2027-01-02/",
+      "json_url": "archive/2027-01-02/daily-digest.json"
+    },
     {
       "date": "2027-01-01",
       "generated_at": "2027-01-01T06:56:11.560016+00:00",
